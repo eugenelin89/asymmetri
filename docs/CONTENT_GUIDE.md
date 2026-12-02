@@ -865,3 +865,7 @@ Shared product facts and contact are in `openMP3` in `content/site.ts`. The prod
 
 The overview's existing availability line reads “App Store review pending”,
 reflecting the submitted iPhone app while Apple approval remains outstanding.
+
+## Creekside Courier resources
+
+Keep `/creekside-courier/support.html` and `/creekside-courier/privacy.html` directly accessible. Both pages live under `public/creekside-courier/` and share a stylesheet. The support page covers touch controls, deliveries, offline play, the support inbox and map attribution. When the shipped map changes, update the adjacent download and its notice with the corresponding data. Keep the privacy policy aligned with the iPhone app's data handling and the separate website and email practices.

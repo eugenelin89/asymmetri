@@ -1494,3 +1494,7 @@ No image alt text is emitted by the Labs social preview.
 ## Court Damage waterfront marquee
 
 `/images/court-damage/waterfront-poster.jpg` is the 1200 × 800 original illustrated poster shipped in Court Damage v0.4, copied without pixel edits from the game’s `Assets/CourtDamage/Art/WaterfrontPoster.jpg`. The game’s v0.3 production record identifies it as original generated artwork. The owner authorized reuse for this product. Alt text names the four fictional adult players and the False Creek waterfront. The play page crops the illustration responsively. Actual game captures remain separate verification material.
+
+## Creekside Courier map download
+
+The support page links to `/creekside-courier/creekside-map-data.zip` as “Download the game’s map data (ZIP).” The 106,199-byte archive packages the three GeoJSON files and ten survey CSV files used in version 1.0, along with their attribution notice. The adapted database is available under ODbL 1.0 and credits OpenStreetMap contributors, the City of Vancouver and the Province of British Columbia. The notice links to the applicable licences. The ZIP has no image dimensions. Its SHA-256 is `03799031f73cd2e93ad49542bdcbb7d21a0e61558b963074456250e2178b99c2`.
