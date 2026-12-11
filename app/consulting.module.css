@@ -17,10 +17,11 @@
 .page h1 em, .page h2 em { font-weight: 400; }
 .page a { text-underline-offset: .25em; }
 .header { max-width: 1440px; margin: auto; padding: 27px 5%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.wordmark { display: inline-flex; align-items: center; font-size: 1.65rem; letter-spacing: -.07em; font-weight: 600; line-height: 1; }
+.wordmark { min-height: 44px; display: inline-flex; align-items: center; font-size: 1.65rem; letter-spacing: -.07em; font-weight: 600; line-height: 1; }
 .wordmark svg { width: 37px; height: 37px; margin-right: 10px; }
 .wordmark span { font-weight: 400; }
 .header nav { display: flex; align-items: center; gap: 32px; font-size: .9rem; }
+.header nav a { min-height: 44px; display: inline-flex; align-items: center; }
 .header nav a:hover, .header nav a[aria-current] { text-decoration: underline; }
 .navContact { border-bottom: 1px solid currentColor; padding: 9px 0; }
 .skip { position: absolute; top: -100px; left: 20px; padding: 12px 20px; background: var(--green); color: white; z-index: 10; }
@@ -68,12 +69,12 @@
 .contact { max-width: none; text-align: center; background: #dce6cf; padding-top: 90px; padding-bottom: 90px; }
 .contact h2 { font-size: clamp(3rem, 5.8vw, 5.8rem); margin: 28px 0; }
 .contact > p:not(.eyebrow) { max-width: 48ch; margin: auto; font-size: 1.125rem; }
-.email { display: block; width: fit-content; margin: 22px auto 0; font-size: .9375rem; text-decoration: underline; }
+.email { display: block; min-height: 44px; padding: 10px 0; width: fit-content; margin: 22px auto 0; font-size: .9375rem; text-decoration: underline; }
 .footer { max-width: 1440px; margin: auto; padding: 38px 5%; display: flex; align-items: center; gap: 32px; font-size: .875rem; }
-.footerBrand { font-size: 1.2rem; font-weight: 600; letter-spacing: -.05em; }
+.footerBrand { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.2rem; font-weight: 600; letter-spacing: -.05em; }
 .footer > p { color: var(--muted); }
 .footer > div { display: flex; gap: 24px; margin-left: auto; }
-.footer > div a { text-decoration: underline; }
+.footer > div a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
 .legacy { display: flex; gap: 24px; padding: 24px 5%; }
 .directory { padding-top: 65px; }
 .directoryIntro h1 { font-size: clamp(3.4rem, 6.6vw, 6.5rem); margin: 24px 0; }
@@ -85,11 +86,11 @@
 .directoryGroup > div > p { color: var(--muted); max-width: 30ch; }
 .directoryEntry { border-bottom: 1px solid var(--rule); padding: 0 0 26px; margin-bottom: 26px; }
 .directoryEntry h3 { font-size: 1.35rem; letter-spacing: -.03em; }
-.directoryEntry h3 a { text-decoration: underline; text-decoration-thickness: 1px; }
+.directoryEntry h3 a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-decoration-thickness: 1px; }
 .directoryEntry h3 a:hover { color: var(--accent); }
 .directoryEntry > p { color: var(--muted); margin-top: 8px; }
 .directoryEntry nav { display: flex; gap: 12px 24px; flex-wrap: wrap; margin-top: 14px; }
-.directoryEntry nav a { text-decoration: underline; font-size: .9rem; padding: 8px 0; }
+.directoryEntry nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: .9rem; padding: 8px 0; }
 @media (min-width: 1600px) { .hero { padding-top: 85px; } }
 @media (max-width: 900px) {
   .header nav { gap: 20px; }
