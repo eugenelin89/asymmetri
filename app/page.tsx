@@ -29,7 +29,7 @@ function AdvantageStudy() {
       <text x="397" y="84" textAnchor="end" fontSize="14" fill="#163d35" fontFamily="Arial, sans-serif">A bigger budget.</text>
       <circle cx="412" cy="348" r="5" fill="#f7f8f5"/>
     </svg>
-    <figcaption><span>A study in asymmetry</span><span>Position changes possibility.</span></figcaption>
+    <figcaption><span>The Asymmetri principle</span><span>Position changes possibility.</span></figcaption>
   </figure>;
 }
 
@@ -52,7 +52,7 @@ export default function HomePage() {
       <section className={styles.belief} aria-labelledby="belief-title">
         <p className={styles.eyebrow}>Why Asymmetri</p>
         <div><h2 id="belief-title">The bigger budget<br/>doesn’t always win.</h2>
-          <p>Asymmetry is the advantage of a different approach. When you can’t outspend a larger company, you can outthink a process, shorten a handoff, or serve a customer better.</p>
+          <p>Asymmetri is about finding an advantage through a different approach. When you can’t outspend a larger company, you can outthink a process, shorten a handoff, or serve a customer better.</p>
           <p>AI makes more of those moves possible. Our job is to find the ones that make sense for your business, then help you put them to work.</p>
         </div>
       </section>
