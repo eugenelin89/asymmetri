@@ -1,7 +1,8 @@
 # Asymmetri
 
-Asymmetri builds technology that gives people and small teams more capability
-with the resources they already have.
+Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. The homepage has its own editorial design. `/pages` indexes the independent product pages, experiments and resources. Existing subpages retain their content, design, metadata and URLs.
+
+The following Sports/Labs structure describes the preserved product collections, rather than the consulting homepage.
 
 ```text
 Asymmetri.co
@@ -45,7 +46,8 @@ current evidence, engineering limits and the illustrative Motion workflow.
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Concise umbrella gateway to the Sports and Labs divisions |
+| `/` | AI consulting for small and midsize businesses |
+| `/pages` | Directory of independent products, experiments and resources |
 | `/sports` | Sports division, authentic baseball origin, Motion and product family |
 | `/labs` | Open-source playground and current experiments |
 | `/labs/gis` | Virtual Worlds: Vancouver, Surrey, Richmond, UBC and CWRU cards, with an explanation of street and building reconstruction |
@@ -85,9 +87,7 @@ Existing campus-life, character conversations and opt-in public profiles remain
 available.
 The [After Dark follow-up](docs/UBC_HALLOWEEN_AFTER_DARK_2026-10-31.md) adds a seasonal welcome, monsters, costumes, optional pursuit and sound. Its [production acceptance](docs/UBC_AFTER_DARK_RELEASE_2026-10-31.md) verifies the live release and immediate movement after closing panels.
 
-The root homepage introduces Asymmetri and routes visitors directly to Sports and
-Labs without repeating division or product content. Contact opens the shared mailbox;
-legacy contact URLs still reach the footer email.
+The root homepage introduces the consulting offer and links to the independent page directory. Contact opens the existing shared mailbox; legacy contact URLs reach the new contact section.
 
 Virtual Worlds groups the city projects without moving them: `/labs/vancouver`,
 `/labs/surrey` and all existing data, asset and deep links remain unchanged.
@@ -106,7 +106,7 @@ Company decision, source review and verified pre-change rollback marker:
 [October 7 company architecture](docs/COMPANY_ARCHITECTURE_2026-10-07.md).
 The September portfolio record and prompt journals remain historical evidence.
 
-The selected Graphite + Teal identity gives Sports and Labs one shared dark
+The preserved Graphite + Teal identity gives Sports and Labs one shared dark
 umbrella system, with neutral light reading sections. Motion retains its own teal
 and all existing assets. Shared CSS tokens control surfaces, actions and diagrams. See [Visual identity](docs/VISUAL_IDENTITY.md).
 

@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
-    ...["/sports", "/labs", gisApps.path, vancouver.path, surrey.path, richmond.path, ubc.path, stanford.path, cwru.path, "/botsquad", botsquadStructure.research.href, "/about"].map((path) => ({
+    ...["/pages", "/sports", "/labs", gisApps.path, vancouver.path, surrey.path, richmond.path, ubc.path, stanford.path, cwru.path, "/botsquad", botsquadStructure.research.href, "/about"].map((path) => ({
       url: `${site.company.siteUrl}${path}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,

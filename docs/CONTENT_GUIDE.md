@@ -1,5 +1,9 @@
 # Content guide
 
+## Consulting and page directory
+
+Edit `consulting` and `pageDirectory` in `content/site.ts` for the homepage service descriptions, illustrative workflows, email destination and directory. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. The page directory makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
+
 ## Court Damage
 
 The standalone `/court-damage/play` page owns the arcade launcher and illustrated marquee. Its product artwork is listed in the asset manifest. Keep the first action visible on phones and desktop. Edit game help at `app/court-damage/support/page.tsx` and app-specific data handling at `app/court-damage/privacy/page.tsx`. Both pages use the shared company mailbox. The article wrapper provides local links. The resource pages inherit `noindex` metadata. Keep the routes accessible by direct URL and outside the homepage, global navigation and sitemap. Check privacy copy against the iPhone and browser releases when data handling changes.

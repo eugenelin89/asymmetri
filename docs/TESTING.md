@@ -1,5 +1,9 @@
 # Testing
 
+## Consulting homepage and directory acceptance
+
+Check `/` and `/pages` at 320, 390, 768 and 1440 CSS pixels; one H1, keyboard skip navigation, visible focus, reduced motion, working contact anchors, mailto destination and no horizontal overflow or browser runtime errors. Compare preserved subpage source and product assets against the pre-change revision. Check every directory destination and protected Motion pages on both public hosts. Preserve exact tutorial canonical and old Sports root-fragment migration. The consulting social preview is a local 1200×630 PNG.
+
 ## Required checks
 
 For meaningful implementation changes, confirm that `node --version` matches

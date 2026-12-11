@@ -1751,3 +1751,55 @@ export const openMP3 = {
   ],
   limitation: "An internet connection is required. Only public, downloadable MP3 files are supported. Google may limit access, and some files or subfolders may not be discovered. Shortcuts are skipped. Streaming uses cellular data when available. Use recordings you own or have permission to stream.",
 } as const;
+
+
+/** Consulting is confined to the homepage; existing products retain their own identity. */
+export const consulting = {
+  metadata: {
+    title: "Asymmetri | AI consulting for small and midsize businesses",
+    description: "A smaller team can make a bigger move. Practical AI strategy, workflow automation and custom tools for small and midsize businesses.",
+  },
+  contact: {
+    label: "Let’s talk about your business",
+    href: `mailto:${site.company.contactEmail}?subject=Let%E2%80%99s%20find%20our%20AI%20advantage`,
+  },
+  services: [
+    { title: "Find the right problem.", label: "Strategy & direction", body: "We look at how your business actually runs. Where does time disappear? Where do leads stall? Together, we choose a useful starting point, with a clear cost, scope and measure of success.", outcome: "A practical plan, before another subscription." },
+    { title: "Build something useful.", label: "Tools & workflows", body: "Connect the tools you already use, automate repetitive steps, or build a small custom application. Start with one real workflow, test it with your team, and improve it before expanding.", outcome: "A working solution, tested on the real work." },
+    { title: "Make it part of the day.", label: "Training & handover", body: "Your team should understand the tools, know when to question the output, and be comfortable using them. We document the workflow, set sensible boundaries, and help people get started.", outcome: "A team that knows what to do next." },
+  ],
+  examples: [
+    { title: "The enquiry that shouldn’t wait.", category: "Sales & customer service", before: "A new request sits in an inbox while everyone is busy.", after: "Sort the request, gather the context, and draft a useful reply for someone to review." },
+    { title: "The knowledge in someone’s head.", category: "Operations & team knowledge", before: "The same questions keep finding the same busy person.", after: "Help the team find answers in approved documents, with the original source close at hand." },
+    { title: "The admin after the actual work.", category: "Documents & reporting", before: "Notes, forms and spreadsheets need to be copied into the next system.", after: "Turn incoming information into a structured draft, flag missing details, and keep a person in charge." },
+  ],
+} as const;
+
+export const pageDirectory = [
+  { title: "Products & their resources", description: "Each product has its own story, support and privacy information.", pages: [
+    { title: "Asymmetri Motion", href: "/motion", description: "Pitching video review for iPhone.", links: [{ label: "Tutorial", href: "/tutorial" }, { label: "Support", href: "/support" }, { label: "Privacy", href: "/privacy" }] },
+    { title: "OpenMP3", href: "/mymusic/openmp3", description: "The OpenMP3 product page and app resources.", links: [{ label: "Support", href: "/mymusic/openmp3/support" }, { label: "Privacy", href: "/mymusic/openmp3/privacy" }] },
+    { title: "My Music", href: "/mymusic", description: "A browser music player for public Google Drive folders.", links: [] },
+    { title: "Court Damage", href: "/court-damage/play", description: "Play an arcade doubles match in your browser.", links: [{ label: "Support", href: "/court-damage/support" }, { label: "Privacy", href: "/court-damage/privacy" }] },
+    { title: "Creekside Courier", href: "/creekside-courier/support.html", description: "Resources for the Creekside Courier game.", links: [{ label: "Privacy", href: "/creekside-courier/privacy.html" }, { label: "Map data", href: "/creekside-courier/creekside-map-data.zip" }] },
+  ] },
+  { title: "Places to explore", description: "Independent, experimental worlds. The campus projects are unofficial.", pages: [
+    { title: "Virtual Worlds", href: "/labs/gis", description: "The collection of city and campus experiments.", links: [] },
+    { title: "Vancouver, City in Progress", href: "/labs/vancouver", description: "Explore False Creek.", links: [] },
+    { title: "Surrey, City of Adventure", href: "/labs/surrey", description: "Explore a fictionalized Surrey City Centre.", links: [] },
+    { title: "Richmond Learns to Drive", href: "/labs/richmond", description: "A driving and delivery experiment.", links: [] },
+    { title: "UBC Virtual Campus", href: "/labs/ubc", description: "An independent reconstruction of UBC.", links: [] },
+    { title: "Stanford Virtual Campus", href: "/labs/stanford", description: "An independent reconstruction of Stanford.", links: [] },
+    { title: "Case Western Reserve Virtual Campus", href: "/labs/cwru", description: "An independent University Circle campus explorer.", links: [] },
+    { title: "Campus privacy", href: "/labs/campus-privacy", description: "Information about campus community features.", links: [] },
+  ] },
+  { title: "Research & experiments", description: "Experimental projects, documentation and public research archives.", pages: [
+    { title: "BotSquad", href: "/botsquad", description: "An experiment in persistent AI teams.", links: [{ label: "Research", href: "/botsquad/research" }, { label: "Ask BotSquad", href: "/botsquad/ask" }] },
+    { title: "BotSquad Trade", href: "/botsquad/trade", description: "Research, decisions and the public archive. Individual records are available within the archive.", links: [{ label: "Technical guide", href: "/botsquad/trade/guide" }, { label: "HQ guide", href: "/botsquad/trade/hq-guide" }, { label: "Methodology", href: "/botsquad/trade/methodology" }] },
+  ] },
+  { title: "Background & collections", description: "The existing Sports, Labs and company pages.", pages: [
+    { title: "Asymmetri Sports", href: "/sports", description: "Sports technology and the Motion family.", links: [] },
+    { title: "Asymmetri Labs", href: "/labs", description: "An open-source playground.", links: [] },
+    { title: "About Asymmetri", href: "/about", description: "The original company story and philosophy.", links: [] },
+  ] },
+] as const;

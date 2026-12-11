@@ -1498,3 +1498,9 @@ No image alt text is emitted by the Labs social preview.
 ## Creekside Courier map download
 
 The support page links to `/creekside-courier/creekside-map-data.zip` as “Download the game’s map data (ZIP).” The 106,199-byte archive packages the three GeoJSON files and ten survey CSV files used in version 1.0, along with their attribution notice. The adapted database is available under ODbL 1.0 and credits OpenStreetMap contributors, the City of Vancouver and the Province of British Columbia. The notice links to the applicable licences. The ZIP has no image dimensions. Its SHA-256 is `03799031f73cd2e93ad49542bdcbb7d21a0e61558b963074456250e2178b99c2`.
+
+
+## Consulting homepage, December 11, 2026
+
+- `public/images/consulting-social.png`: 1200×630 PNG rendered locally with Sharp from original vector geometry and system type. Social preview for `/` and `/pages`; alt text uses the consulting page title. No external image, font or private data. The established logo geometry is reused in the consulting header. Existing brand assets and product imagery remain byte-identical.
+- Inline `AdvantageStudy` SVG in `app/page.tsx`: 580×570 viewBox, original task-created lever/block composition. Descriptive title and explanation convey the idea without relying on color. The diagram is conceptual, not measured business results. No downloaded or third-party artwork.

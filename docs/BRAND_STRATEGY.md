@@ -1,5 +1,9 @@
 # Asymmetri brand strategy
 
+## Consulting front door (December 11, 2026)
+
+The owner repositioned the root domain as AI consulting for small and midsize businesses. “Small team. Unfair advantage.” expresses strategic asymmetry: better choices and useful tools can let smaller businesses compete with larger ones. Copy stays practical and avoids literal warfare, inflated claims and invented client evidence. Strategy, implementation and handover form the offer. The independent `/pages` directory retains access to every existing public product and collection. Prior hierarchy and voice rules below continue to describe those unchanged subpages.
+
 ## Positioning and hierarchy
 
 **Build an asymmetric advantage.** Asymmetri creates technology that gives people
