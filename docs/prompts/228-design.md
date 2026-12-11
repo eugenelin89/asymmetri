@@ -56,3 +56,8 @@ Isolating the new front door avoids coupling independent products to consulting 
 ## Follow-up ideas
 
 None required for the requested release.
+
+
+## Pre-release accessibility refinement
+
+Implementation `867d904` gives header, footer and directory links minimum 44px touch targets. The production build passed after this CSS-only refinement. The owner’s subsequent spelling correction is recorded separately in Prompt 229.
