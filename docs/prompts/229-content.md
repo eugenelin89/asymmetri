@@ -43,3 +43,8 @@ Record the Asymmetri spelling correction
 ## Lessons learned
 
 Use the brand’s deliberate spelling even when explaining its underlying concept.
+
+
+## Completed release
+
+The consulting homepage, directory and corrected brand spelling are live from source `29ddf59`. Public checks and cleanup are complete. See the [public release summary](../CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md). Detailed operational and recovery evidence is retained privately.

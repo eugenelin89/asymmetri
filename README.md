@@ -2,6 +2,8 @@
 
 Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. The homepage has its own editorial design. `/pages` indexes the independent product pages, experiments and resources. Existing subpages retain their content, design, metadata and URLs.
 
+[Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
+
 The following Sports/Labs structure describes the preserved product collections, rather than the consulting homepage.
 
 ```text

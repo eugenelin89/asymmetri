@@ -61,3 +61,8 @@ None required for the requested release.
 ## Pre-release accessibility refinement
 
 Implementation `867d904` gives header, footer and directory links minimum 44px touch targets. The production build passed after this CSS-only refinement. The owner’s subsequent spelling correction is recorded separately in Prompt 229.
+
+
+## Completed release
+
+The consulting homepage, directory and corrected brand spelling are live from source `29ddf59`. Public checks and cleanup are complete. See the [public release summary](../CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md). Detailed operational and recovery evidence is retained privately.

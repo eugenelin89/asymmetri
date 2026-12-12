@@ -20,7 +20,7 @@ The root page presents strategy, workflow automation, custom tools and handover 
 
 ## Deployment
 
-Local verification is complete. Production activation and its post-release cleanup are recorded separately after live acceptance. The existing DigitalOcean exact-source Linux candidate workflow applies. Provision the two existing campus recordings and pinned Court Damage game assets from the current verified runtime, and retain its independent complete rollback. No shared-host configuration or persistent store migration is part of this change.
+Production activation, public verification and release cleanup are complete. See the [public release summary](CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md); operational details are retained privately. The existing DigitalOcean exact-source Linux candidate workflow applies. Provision the two existing campus recordings and pinned Court Damage game assets from the current verified runtime, and retain its independent complete rollback. No shared-host configuration or persistent store migration is part of this change.
 
 
 The owner’s follow-up requires “Asymmetri” throughout the new homepage. The illustration caption reads “The Asymmetri principle”; the brand explanation uses “Asymmetri is about finding an advantage through a different approach.” Navigation and directory links also receive minimum 44px touch targets.
