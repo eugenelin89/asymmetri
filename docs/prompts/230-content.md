@@ -51,3 +51,7 @@ Record the Projects URL change and pre-release checks
 ## Lessons learned
 
 Test a bookmarked section in a browser as well as the HTTP redirect. The browser carries the fragment to the new URL.
+
+## Completed release
+
+[Linux verification](https://github.com/eugenelin89/asymmetri/actions/runs/49646121269) passed for the pushed journal revision. The [Projects directory](https://asymmetri.co/projects) is live. The first activation check restarted the previous release before any directory moved. The verified retry succeeded. Both hosts passed all 32 destination checks and the complete four-width browser suite on repeat. Independent rollback verification, peer checks and cleanup are complete. The previous runtime and protected archives remain intact. Temporary downloads and local build outputs were removed. The private release receipt records measured free space, recovered bytes, retention and maintenance verification.
