@@ -1,6 +1,6 @@
 # Asymmetri
 
-Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. The homepage has its own editorial design. `/pages` indexes the independent product pages, experiments and resources. Existing subpages retain their content, design, metadata and URLs.
+Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. The homepage has its own editorial design. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Existing subpages retain their content, design, metadata and URLs.
 
 [Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
 
@@ -49,7 +49,8 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | Route | Purpose |
 | --- | --- |
 | `/` | AI consulting for small and midsize businesses |
-| `/pages` | Directory of independent products, experiments and resources |
+| `/projects` | Directory of independent products, experiments and resources |
+| `/pages` | Permanent redirect to `/projects` |
 | `/sports` | Sports division, authentic baseball origin, Motion and product family |
 | `/labs` | Open-source playground and current experiments |
 | `/labs/gis` | Virtual Worlds: Vancouver, Surrey, Richmond, UBC and CWRU cards, with an explanation of street and building reconstruction |
@@ -89,7 +90,7 @@ Existing campus-life, character conversations and opt-in public profiles remain
 available.
 The [After Dark follow-up](docs/UBC_HALLOWEEN_AFTER_DARK_2026-10-31.md) adds a seasonal welcome, monsters, costumes, optional pursuit and sound. Its [production acceptance](docs/UBC_AFTER_DARK_RELEASE_2026-10-31.md) verifies the live release and immediate movement after closing panels.
 
-The root homepage introduces the consulting offer and links to the independent page directory. Contact opens the existing shared mailbox; legacy contact URLs reach the new contact section.
+The root homepage introduces the consulting offer and links to Projects in the header and footer. Contact opens the existing shared mailbox; legacy contact URLs reach the new contact section.
 
 Virtual Worlds groups the city projects without moving them: `/labs/vancouver`,
 `/labs/surrey` and all existing data, asset and deep links remain unchanged.

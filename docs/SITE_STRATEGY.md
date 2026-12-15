@@ -1,6 +1,10 @@
 # Asymmetri site strategy
 
-## Company and divisions
+## Consulting and Projects
+
+The consulting homepage links to [Projects](https://asymmetri.co/projects) in its header and footer. The directory keeps products, experiments and resources accessible at their own URLs. Older links to `/pages` redirect permanently to `/projects`.
+
+## Previous company and divisions homepage
 
 The homepage introduces Asymmetri with “Build an asymmetric advantage.” Its hero
 pairs that positioning with two equally prominent division links: Sports → Motion

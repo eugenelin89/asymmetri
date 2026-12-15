@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/content/site";
+import { consulting, site } from "@/content/site";
 import styles from "@/app/consulting.module.css";
 
 export function ConsultingHeader({ directory = false }: { directory?: boolean }) {
@@ -11,7 +11,7 @@ export function ConsultingHeader({ directory = false }: { directory?: boolean })
     </Link>
     <nav aria-label="Main navigation">
       <a href={directory ? "/#services" : "#services"}>What we do</a>
-      <a href="/pages" aria-current={directory ? "page" : undefined}>All pages</a>
+      <a href={consulting.projects.href} aria-current={directory ? "page" : undefined}>{consulting.projects.label}</a>
       <a className={styles.navContact} href={directory ? "/#contact" : "#contact"}>Let’s talk</a>
     </nav>
   </header>;
@@ -21,6 +21,6 @@ export function ConsultingFooter() {
   return <footer className={styles.footer}>
     <Link prefetch={false} className={styles.footerBrand} href="/">asymmetri.co</Link>
     <p>Better tools. Thoughtful moves.</p>
-    <div><a href="/pages">Products & all pages</a><a href={`mailto:${site.company.contactEmail}`}>{site.company.contactEmail}</a></div>
+    <div><a href={consulting.projects.href}>{consulting.projects.label}</a><a href={`mailto:${site.company.contactEmail}`}>{site.company.contactEmail}</a></div>
   </footer>;
 }

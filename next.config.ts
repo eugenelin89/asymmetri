@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { motion } from "./content/site";
+import { consulting, motion } from "./content/site";
 
 const nextConfig: NextConfig = {
   async headers() {
@@ -27,6 +27,7 @@ const nextConfig: NextConfig = {
       { source: motion.access.path, destination: motion.access.appStoreUrl, permanent: false },
       // Preserve every published page, exact-run link and GET-only download/read URL.
       { source: "/botsquad/investment/:path*", destination: "/botsquad/trade/:path*", permanent: true },
+      { source: "/pages", destination: consulting.projects.href, permanent: true },
       { source: "/sport", destination: "/sports", permanent: true },
       { source: "/work", destination: "/labs", permanent: true },
       { source: "/story", destination: "/sports#story", permanent: true },

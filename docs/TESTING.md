@@ -2,7 +2,7 @@
 
 ## Consulting homepage and directory acceptance
 
-Check `/` and `/pages` at 320, 390, 768 and 1440 CSS pixels; one H1, keyboard skip navigation, visible focus, minimum 44px link targets, reduced motion, working contact anchors, mailto destination and no horizontal overflow or browser runtime errors. Compare preserved subpage source and product assets against the pre-change revision. Check every directory destination and protected Motion pages on both public hosts. Preserve exact tutorial canonical and old Sports root-fragment migration. The consulting social preview is a local 1200×630 PNG.
+Check `/` and `/projects` at 320, 390, 768 and 1440 CSS pixels; one H1, keyboard skip navigation, visible focus, minimum 44px link targets, reduced motion, working contact anchors, mailto destination and no horizontal overflow or browser runtime errors. Compare preserved subpage source and product assets against the pre-change revision. Check every directory destination and protected Motion pages on both public hosts. Preserve exact tutorial canonical and old Sports root-fragment migration. The consulting social preview is a local 1200×630 PNG.
 
 ## Required checks
 
@@ -36,7 +36,9 @@ after a failed refresh reaches the body deadline. See the
 
 When routes or shared layout code change, verify:
 
-- `/` (Asymmetri umbrella and peer divisions)
+- `/` and `/projects` (Projects links in the header and footer, current only on the directory)
+- `/pages?ref=test#collection-1` → `/projects?ref=test#collection-1` (HTTP 308, browser retains the section)
+- Only `/projects` appears in the sitemap for the directory. Its canonical and Open Graph URL are `https://asymmetri.co/projects`.
 - `/labs` (open-source playground and project list)
 - `/labs/gis` (Virtual Worlds cards and street/building reconstruction explanation)
 - `/labs/vancouver`, `/labs/surrey`, `/labs/richmond` (original city URLs retained by the GIS grouping)

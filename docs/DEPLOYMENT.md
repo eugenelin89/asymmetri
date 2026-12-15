@@ -1,6 +1,6 @@
 # DigitalOcean production deployment
 
-The [December 11 consulting homepage release](CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md) is live. The homepage and new `/pages` directory have an isolated design, with existing product pages preserved. Public verification and release cleanup are complete; operational receipts are retained privately.
+The [December 11 consulting homepage release](CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md) introduced the independent directory. For the Projects rename, verify the header and footer links, `/projects` canonical and sitemap entry, and HTTP 308 from `/pages` on both hosts. Keep the locked TypeScript package when extracting a reduced Linux runtime because the scheduled campus maintenance loader imports it.
 
 The [November 26 Court Damage Web release](COURT_DAMAGE_WEB_RELEASE_2026-11-26.md) shipped the playable doubles match. The receipt identifies the exact Linux candidate, verified game files, live Brave match and independently tested rollback.
 

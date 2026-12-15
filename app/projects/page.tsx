@@ -1,13 +1,17 @@
 import type { Viewport } from "next";
 import { ConsultingHeader, ConsultingFooter } from "@/components/consulting-shell";
-import { pageDirectory } from "@/content/site";
+import { consulting, pageDirectory } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "../consulting.module.css";
 
-export const metadata = pageMetadata({ title: "All pages | Asymmetri", description: "An index of independent products, experiments, virtual worlds and support resources on asymmetri.co." }, "/pages", "/images/consulting-social.png");
+export const metadata = pageMetadata(
+  { title: `${consulting.projects.label} | Asymmetri`, description: consulting.projects.description },
+  consulting.projects.href,
+  "/images/consulting-social.png",
+);
 export const viewport: Viewport = { themeColor: "#f7f8f5", colorScheme: "light" };
 
-export default function PagesIndex() {
+export default function ProjectsPage() {
   return <div className={styles.page}>
     <ConsultingHeader directory />
     <main id="main-content" tabIndex={-1} className={styles.directory}>

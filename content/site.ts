@@ -1759,6 +1759,11 @@ export const consulting = {
     title: "Asymmetri | AI consulting for small and midsize businesses",
     description: "A smaller team can make a bigger move. Practical AI strategy, workflow automation and custom tools for small and midsize businesses.",
   },
+  projects: {
+    label: "Projects",
+    href: "/projects",
+    description: "An index of independent products, experiments, virtual worlds and support resources on asymmetri.co.",
+  },
   contact: {
     label: "Let’s talk about your business",
     href: `mailto:${site.company.contactEmail}?subject=Let%E2%80%99s%20find%20our%20AI%20advantage`,

@@ -1,8 +1,8 @@
 # Content guide
 
-## Consulting and page directory
+## Consulting and Projects
 
-Edit `consulting` and `pageDirectory` in `content/site.ts` for the homepage service descriptions, illustrative workflows, email destination and directory. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. The page directory makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
+Edit `consulting` and `pageDirectory` in `content/site.ts` for the homepage service descriptions, illustrative workflows, email destination and directory. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. Use `consulting.projects` for the shared Projects label, URL and description. The directory at `/projects` makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
 
 ## Court Damage
 

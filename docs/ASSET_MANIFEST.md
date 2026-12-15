@@ -1502,5 +1502,5 @@ The support page links to `/creekside-courier/creekside-map-data.zip` as “Down
 
 ## Consulting homepage, December 11, 2026
 
-- `public/images/consulting-social.png`: 1200×630 PNG rendered locally with Sharp from original vector geometry and system type. Social preview for `/` and `/pages`; alt text uses the consulting page title. No external image, font or private data. The established logo geometry is reused in the consulting header. Existing brand assets and product imagery remain byte-identical.
+- `public/images/consulting-social.png`: 1200×630 PNG rendered locally with Sharp from original vector geometry and system type. The social preview for `/` and `/projects` uses each page’s title as alt text. No external image, font or private data. The established logo geometry is reused in the consulting header. Existing brand assets and product imagery remain byte-identical.
 - Inline `AdvantageStudy` SVG in `app/page.tsx`: 580×570 viewBox, original task-created lever/block composition. Descriptive title and explanation convey the idea without relying on color. The diagram is conceptual, not measured business results. No downloaded or third-party artwork.
