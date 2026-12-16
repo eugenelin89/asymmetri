@@ -1785,6 +1785,7 @@ export const pageDirectory = [
     { title: "Asymmetri Motion", href: "/motion", description: "Pitching video review for iPhone.", links: [{ label: "Tutorial", href: "/tutorial" }, { label: "Support", href: "/support" }, { label: "Privacy", href: "/privacy" }] },
     { title: "OpenMP3", href: "/mymusic/openmp3", description: "The OpenMP3 product page and app resources.", links: [{ label: "Support", href: "/mymusic/openmp3/support" }, { label: "Privacy", href: "/mymusic/openmp3/privacy" }] },
     { title: "My Music", href: "/mymusic", description: "A browser music player for public Google Drive folders.", links: [] },
+    { title: "Mini SAT", href: "/minisat", description: "Practice SAT Reading and Writing and Math in 30-minute tests, then review your answers.", links: [] },
     { title: "Court Damage", href: "/court-damage/play", description: "Play an arcade doubles match in your browser.", links: [{ label: "Support", href: "/court-damage/support" }, { label: "Privacy", href: "/court-damage/privacy" }] },
     { title: "Creekside Courier", href: "/creekside-courier/support.html", description: "Resources for the Creekside Courier game.", links: [{ label: "Privacy", href: "/creekside-courier/privacy.html" }, { label: "Map data", href: "/creekside-courier/creekside-map-data.zip" }] },
   ] },
