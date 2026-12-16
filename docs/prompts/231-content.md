@@ -29,3 +29,7 @@ Clean main after the implementation commit `cba367e` (Link Mini SAT from Project
 ## Lessons learned
 
 Check the standalone destination through the shared public host because the website development server only renders the directory.
+
+## Completed release
+
+[Linux verification](https://github.com/eugenelin89/asymmetri/actions/runs/49908445967) passed for the journal revision. Mini SAT is live under Products & their resources. All 33 destinations passed on both hosts. The link worked with the keyboard, remained 44 pixels high and fit without horizontal overflow at four viewport widths. The previous runtime passed an independent loopback check. Cleanup and service verification are complete. The private receipt records free space, retained runtimes and the capacity check needed before a future deployment.
