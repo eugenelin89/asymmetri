@@ -21,7 +21,7 @@
 .wordmark svg { width: 37px; height: 37px; margin-right: 10px; }
 .wordmark span { font-weight: 400; }
 .header nav { display: flex; align-items: center; gap: 32px; font-size: .9rem; }
-.header nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.header nav a { min-width: 44px; justify-content: center; min-height: 44px; display: inline-flex; align-items: center; }
 .header nav a:hover, .header nav a[aria-current] { text-decoration: underline; }
 .navContact { border-bottom: 1px solid currentColor; padding: 9px 0; }
 .skip { position: absolute; top: -100px; left: 20px; padding: 12px 20px; background: var(--green); color: white; z-index: 10; }
@@ -107,7 +107,7 @@
   .header { padding: 22px 6%; gap: 14px; flex-wrap: wrap; }
   .wordmark { font-size: 1.4rem; }
   .wordmark svg { width: 30px; height: 30px; margin-right: 7px; }
-  .header nav { gap: 20px; font-size: .875rem; width: 100%; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 10px; }
+  .header nav { gap: 6px; font-size: .875rem; width: 100%; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 10px; }
   .header nav a { padding: 10px 0; }
   .navContact { border: 0; text-decoration: underline; }
   .hero { display: block; padding: 36px 6% 0; }

@@ -2,7 +2,7 @@
 
 ## Consulting homepage and independent directory (December 11, 2026)
 
-The root route now introduces AI consulting for smaller businesses. `app/consulting.module.css` scopes its design to the homepage and `/projects`; `components/consulting-shell.tsx` provides their header/footer. Existing shared product components, global styles and root metadata defaults are unchanged. `consulting` and `pageDirectory` in `content/site.ts` own the new content, directory destinations and shared contact link. The index includes static product resources and links into the Trade archive for dynamic records. It changes no destination robots policy. The sitemap, canonical URL, social metadata and permanent redirect from `/pages` use `consulting.projects.href`. Root contact and legacy Sports fragments retain their behavior.
+The root route now introduces AI consulting for smaller businesses. `app/consulting.module.css` scopes its design to the homepage, `/projects` and `/jobs`; `components/consulting-shell.tsx` provides their header/footer. Existing shared product components, global styles and root metadata defaults are unchanged. `consulting` and `pageDirectory` in `content/site.ts` own the new content, directory destinations and shared contact link. The index includes static product resources and links into the Trade archive for dynamic records. It changes no destination robots policy. The sitemap, canonical URL, social metadata and permanent redirect from `/pages` use `consulting.projects.href`. Root contact and legacy Sports fragments retain their behavior.
 
 The product hierarchy below remains the history and structure of the preserved subpages.
 
@@ -29,6 +29,7 @@ The `app/court-damage/play` route owns the server-rendered page, its scoped styl
 | URL | Source / result |
 | --- | --- |
 | `/` | `app/page.tsx`: AI consulting homepage with independent product directory |
+| `/jobs` | `app/jobs/page.tsx` renders the partnership posting and email link on the server |
 | `/projects` | `app/projects/page.tsx` lists independent projects and resources |
 | `/pages` | HTTP 308 to `/projects` with query parameters preserved |
 | `/sports` | `app/sports/page.tsx`: sports, origin and Motion family |

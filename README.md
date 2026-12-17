@@ -49,6 +49,7 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | Route | Purpose |
 | --- | --- |
 | `/` | AI consulting for small and midsize businesses |
+| `/jobs` | Commercial partnership opening with Asymmetri Labs |
 | `/projects` | Directory of independent products, experiments and resources |
 | `/pages` | Permanent redirect to `/projects` |
 | `/sports` | Sports division, authentic baseball origin, Motion and product family |

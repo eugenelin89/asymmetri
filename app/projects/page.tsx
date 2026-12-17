@@ -13,7 +13,7 @@ export const viewport: Viewport = { themeColor: "#f7f8f5", colorScheme: "light" 
 
 export default function ProjectsPage() {
   return <div className={styles.page}>
-    <ConsultingHeader directory />
+    <ConsultingHeader current="projects" />
     <main id="main-content" tabIndex={-1} className={styles.directory}>
       <div className={styles.directoryIntro}><p className={styles.eyebrow}>The directory</p><h1>Different ideas.<br/><em>Their own space.</em></h1><p>Products, experiments and useful resources. Each page stands on its own. Find what you came for below.</p></div>
       <nav className={styles.directoryNav} aria-label="Directory sections">{pageDirectory.map((group, index) => <a key={group.title} href={`#collection-${index}`}>{group.title}</a>)}</nav>

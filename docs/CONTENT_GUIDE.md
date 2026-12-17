@@ -4,6 +4,8 @@
 
 Edit `consulting` and `pageDirectory` in `content/site.ts` for the homepage service descriptions, illustrative workflows, email destination and directory. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. Use `consulting.projects` for the shared Projects label, URL and description. The directory at `/projects` makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
 
+The homepage header and footer link to `/jobs`. Edit `jobs` in `content/site.ts` for the position, proposed terms, responsibilities and goals. The page introduction and invitation live in `app/jobs/page.tsx`. Keep the 90-day proposal, absence of base salary, negotiated revenue sharing and possible future equity explicit. Labs is recruiting for a collaboration focused on Motion, the Sports product. Applications open the shared company inbox in the visitor’s email app.
+
 Mini SAT appears in the first group on `/projects`. Keep its link at `/minisat`, served by the separate practice application on the same host. The directory only links to the application.
 
 ## Court Damage

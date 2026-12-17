@@ -1780,6 +1780,141 @@ export const consulting = {
   ],
 } as const;
 
+export const jobs = {
+  label: "Jobs",
+  href: "/jobs",
+  title: "Commercial Co-Founder / Business Development Partner",
+  description: "Work with Asymmetri Labs to find customers for Asymmetri Motion. A flexible, 90-day commercial partnership in Vancouver or remote, with performance-based revenue sharing.",
+  founder: "Eugene Lin",
+  terms: [
+    ["Location", "Vancouver, BC · Hybrid or remote"],
+    ["Time", "Part-time · 3–5 hours per week, flexible"],
+    ["Investment", "None required"],
+    ["Base salary", "None during the exploratory period"],
+    ["Compensation", "Negotiated performance-based revenue sharing"],
+    ["Equity", "Possible future participation by mutual agreement"],
+  ],
+  sections: [
+    {
+      title: "What you’ll do",
+      description: "",
+      groups: [
+        {
+          heading: "Business development and partnerships",
+          items: [
+            "Develop relationships with pitching instructors, baseball academies, competitive programs and sports organizations.",
+            "Identify and pursue commercial partnerships.",
+            "Establish distribution channels and strategic alliances.",
+            "Explore domestic and international market opportunities.",
+          ],
+        },
+        {
+          heading: "Sales and commercialization",
+          items: [
+            "Conduct customer interviews and market validation.",
+            "Organize product demonstrations and pilot programs.",
+            "Develop and test pricing and monetization strategies.",
+            "Acquire paying customers and develop recurring revenue opportunities.",
+            "Manage customer relationships and retention.",
+          ],
+        },
+        {
+          heading: "Product and business strategy",
+          items: [
+            "Collaborate directly with the technical founder on product positioning and roadmap priorities.",
+            "Identify unmet needs within the baseball and athlete development communities.",
+            "Translate customer feedback into actionable business opportunities.",
+            "Explore complementary products, services and revenue streams.",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Who we’re looking for",
+      description: "You bring commercial experience, an entrepreneurial outlook and a genuine love of baseball. A technical background is welcome but optional.",
+      groups: [
+        {
+          heading: "Preferred qualifications",
+          items: [
+            "Experience in entrepreneurship, business ownership, sales or business development.",
+            "Established relationships within the baseball or sports development community.",
+            "Experience coaching, managing or operating competitive sports programs.",
+            "Strong communication, negotiation and relationship-building skills.",
+            "Ability to independently identify and pursue business opportunities.",
+            "Comfortable operating in an early-stage startup environment.",
+            "Genuine interest in sports technology and athlete development.",
+          ],
+        },
+        {
+          heading: "Additional assets",
+          items: [
+            "Experience working with baseball academies or private instructors.",
+            "International business development experience.",
+            "Relationships within Japanese, North American or other international baseball communities.",
+            "Experience developing educational, cultural exchange or sports-related programs.",
+            "Experience commercializing technology products.",
+            "Multilingual communication skills.",
+          ],
+        },
+      ],
+    },
+    {
+      title: "What the founder brings",
+      description: "",
+      groups: [
+        {
+          heading: "",
+          items: [
+            "An existing commercially released iPhone application.",
+            "Software engineering and product development capabilities.",
+            "AI-assisted development and computer vision experience.",
+            "Research and practical experience in baseball biomechanics.",
+            "Active involvement in competitive youth baseball and association administration.",
+            "Existing intellectual property, product infrastructure and development resources.",
+            "A long-term vision for sports technology innovation.",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Potential areas of expansion",
+      description: "These are ideas we could explore together.",
+      groups: [
+        {
+          heading: "",
+          items: [
+            "Professional coaching software.",
+            "Baseball academy and team management solutions.",
+            "AI-assisted biomechanics analysis.",
+            "Automated player development reports.",
+            "Longitudinal athlete development tracking.",
+            "Remote coaching and video analysis services.",
+            "Wearable sensor integration.",
+            "International baseball training and development programs.",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Success in the first 90 days",
+      description: "These are our shared goals for the exploratory period.",
+      groups: [
+        {
+          heading: "",
+          items: [
+            "Establish relationships with potential commercial customers.",
+            "Validate customer needs through direct conversations.",
+            "Secure initial paying customers.",
+            "Launch pilot programs with coaches or academies.",
+            "Identify a commercially sustainable business model.",
+            "Establish a productive working relationship between founders.",
+          ],
+        },
+      ],
+    },
+  ],
+} as const;
+
 export const pageDirectory = [
   { title: "Products & their resources", description: "Each product has its own story, support and privacy information.", pages: [
     { title: "Asymmetri Motion", href: "/motion", description: "Pitching video review for iPhone.", links: [{ label: "Tutorial", href: "/tutorial" }, { label: "Support", href: "/support" }, { label: "Privacy", href: "/privacy" }] },
@@ -1807,5 +1942,6 @@ export const pageDirectory = [
     { title: "Asymmetri Sports", href: "/sports", description: "Sports technology and the Motion family.", links: [] },
     { title: "Asymmetri Labs", href: "/labs", description: "An open-source playground.", links: [] },
     { title: "About Asymmetri", href: "/about", description: "The original company story and philosophy.", links: [] },
+    { title: jobs.label, href: jobs.href, description: jobs.title, links: [] },
   ] },
 ] as const;
