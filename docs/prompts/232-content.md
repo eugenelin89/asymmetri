@@ -46,3 +46,7 @@ Record the Jobs posting and responsive verification
 ## Lessons learned
 
 Keep the exploratory terms easy to find, and verify the recruiting subject separately from the consulting contact link.
+
+## Release preflight and cleanup
+
+[Linux candidate verification](https://github.com/eugenelin89/asymmetri/actions/runs/50113866873) passed for the journal revision, including the production build, regression gates, audit and packaging. Public deployment remains pending [the retention decision](https://github.com/eugenelin89/asymmetri/issues/20). The serving website, immediate rollback and peers remain unchanged. Both hosts passed the protected page checks, including all 24 original tutorial images. Removed local build outputs, installed dependencies and test scratch. No server files were removed. The private receipt retains the measured disk changes, exact recovery identities and inventory.
