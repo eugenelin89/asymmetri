@@ -1,5 +1,7 @@
 # DigitalOcean production deployment
 
+The [December 17 Jobs release](prompts/233-deployment.md) added the commercial partnership posting at [Jobs](https://asymmetri.co/jobs). Verify its homepage header and footer links, Projects entry, email subject and sitemap on both public hosts. The owner authorized retiring the November 22 pre-Court Damage rollback without an archive. That historical directory is no longer a recovery option. The immediate pre-Jobs release passed an independent startup check.
+
 The [December 11 consulting homepage release](CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md) introduced the independent directory. For the Projects rename, verify the header and footer links, `/projects` canonical and sitemap entry, and HTTP 308 from `/pages` on both hosts. Keep the locked TypeScript package when extracting a reduced Linux runtime because the scheduled campus maintenance loader imports it.
 
 The [November 26 Court Damage Web release](COURT_DAMAGE_WEB_RELEASE_2026-11-26.md) shipped the playable doubles match. The receipt identifies the exact Linux candidate, verified game files, live Brave match and independently tested rollback.
