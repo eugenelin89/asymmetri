@@ -1,71 +1,46 @@
-import Link from "next/link";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
-import { about, home, site } from "@/content/site";
+import { ConsultingPage, ContactActions } from "@/components/consulting-shell";
+import { about, consulting, divisions, motion } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
+import s from "../consulting.module.css";
 
-export const metadata = pageMetadata(about.metadata, "/about");
+export const metadata = pageMetadata(about.metadata, consulting.navigation.about.href, "/images/consulting-social.png");
+export const viewport = { themeColor: "#f7f8f5", colorScheme: "light" };
+const { founder } = consulting;
 
 export default function AboutPage() {
-  return (
-    <div className="site about-page">
-      <SiteHeader />
-      <main id="main-content" tabIndex={-1}>
-        <section className="about-hero">
-          <div className="shell">
-            <p className="eyebrow eyebrow--light">{about.eyebrow}</p>
-            <h1>{about.eyebrow}?</h1>
-            <div className="about-introduction">
-              <p>{about.origin}</p>
-            </div>
-          </div>
-        </section>
-        <section className="section">
-          <div className="shell">
-            <p className="eyebrow">What matters in the tools we build</p>
-            <dl className="product-details product-details--columns about-principles">
-              {about.principles.map((p) => (
-                <div key={p.title}>
-                  <dt>{p.title}</dt>
-                  <dd>{p.body}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
-        <section className="section about-origin">
-          <div className="shell product-split">
-            <div className="product-heading">
-              <p className="eyebrow">{home.origin.eyebrow}</p>
-              <h2>{about.headline}</h2>
-            </div>
-            <div className="product-prose">
-              <p>{about.introduction}</p>
-              <p>{about.meaning}</p>
-              <a className="text-link" href="/sports#story">
-                Read the Sports story ↗
-              </a>
-            </div>
-          </div>
-        </section>
-        <section className="section about-next">
-          <div className="shell">
-            <h2>Have something you’d like to ask?</h2>
-            <div className="button-row">
-              <Link className="button button--ink" href="/">
-                Explore Sports and Labs
-              </Link>
-              <a
-                className="text-link"
-                href={`mailto:${site.company.contactEmail}`}
-              >
-                Email us ↗
-              </a>
-            </div>
-          </div>
-        </section>
-      </main>
-      <SiteFooter />
+  return <ConsultingPage current="about">
+    <div id="founder" className={s.intro}>
+      <p className={s.eyebrow}>Founder · {founder.location}</p>
+      <h1>I’m <em>{founder.name}.</em></h1>
+      <p>{founder.title}</p>
+      <p>At a bank, there’s a whole team to figure out why a report didn’t arrive. At a small business, it might be the person who also answers the phone. I want that person to have access to the same kind of engineering help.</p>
+      <p>I like to sit down with the person doing the work and ask them to show me the last time something went wrong. That’s often the quickest way to find the one step worth changing.</p>
+      <div className={s.actions}>
+        <a className={s.textLink} href={founder.linkedIn}>Eugene on LinkedIn ↗</a>
+        <a className={s.textLink} href={consulting.navigation.work.href}>See my work →</a>
+      </div>
     </div>
-  );
+    <section className={s.detail}>
+      <div><p className={s.eyebrow}>Previous employment</p><h2>Before Asymmetri</h2>
+        <p>These roles are part of my professional history. The project counts refer to financial systems integration. No consulting client relationship or endorsement is implied.</p>
+      </div>
+      <dl>{founder.career.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
+    </section>
+    <section className={s.detail}>
+      <div><p className={s.eyebrow}>Where it began</p><h2>{about.headline}</h2></div>
+      <div>
+        <p>{about.introduction}</p><p>{about.meaning}</p>
+        <p>I founded and developed <a href={motion.path}>{motion.name}</a>, an iPhone app for reviewing pitching video, and released it on the App Store.</p>
+        <a className={s.textLink} href="/sports#story">Read the Sports story →</a>
+      </div>
+    </section>
+    <section className={s.detail}>
+      <div>
+        <h2>{about.eyebrow}?</h2><p>{about.origin}</p>
+        <div className={s.actions}>{Object.values(divisions).map(d => <a key={d.path} className={s.textLink} href={d.path}>{d.name} →</a>)}</div>
+      </div>
+      <dl>{about.principles.map(item => <div key={item.title}><dt>{item.title}</dt><dd>{item.body}</dd></div>)}</dl>
+    </section>
+    <ContactActions />
+  </ConsultingPage>;
 }

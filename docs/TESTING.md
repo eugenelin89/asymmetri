@@ -2,7 +2,9 @@
 
 ## Consulting homepage and directory acceptance
 
-Check the Jobs links in the header, footer and directory, the current navigation item, the proposed terms and the email subject and recipient. Check `/`, `/jobs` and `/projects` at 320, 390, 768 and 1440 CSS pixels; one H1, keyboard skip navigation, visible focus, minimum 44px link targets, reduced motion, working contact anchors, mailto destination and no horizontal overflow or browser runtime errors. Compare preserved subpage source and product assets against the pre-change revision. Check every directory destination and protected Motion pages on both public hosts. Preserve exact tutorial canonical and old Sports root-fragment migration. The consulting social preview is a local 1200×630 PNG.
+Run `node --test tests/assessment.test.mjs`. Check [all consulting routes](CONSULTING_WEBSITE.md) and anchors, eight questions, exclusive choices, editable frequency, previous answers, report ranking, manual alternatives, approval warnings, restart and reload. Confirm no answer-related network, cookie, URL or storage changes. Test clipboard success and denial, answer-free consultation draft, browser print with hidden navigation and no clipped or blank pages. Walk through all three fictional inquiries. Check unique canonical and social metadata, Organization, Person and Service JSON-LD.
+
+Check the Jobs links in the footer and directory, the proposed terms and the email subject and recipient. Check `/`, `/jobs` and `/projects` at 320, 390, 768 and 1440 CSS pixels; one H1, keyboard skip navigation, visible focus, minimum 44px link targets, reduced motion, working contact anchors, mailto destination and no horizontal overflow or browser runtime errors. Compare preserved subpage source and product assets against the pre-change revision. Check every directory destination and protected Motion pages on both public hosts. Preserve exact tutorial canonical and old Sports root-fragment migration. The consulting social preview is a local 1200×630 PNG.
 
 ## Required checks
 
@@ -137,19 +139,17 @@ Check:
 - Enter/Space opens disclosures, Tab reaches links, Escape closes and restores
   focus, outside-pointer interaction closes, and opening one closes the other;
 - disclosures and their links remain usable without JavaScript;
-- About opens `/about`; Contact opens the centralized mailbox; no current link
+- About opens `/about`. Product Contact opens the centralized mailbox. Consulting Contact opens `/get-in-touch`; no current link
   targets the removed homepage product showcase;
 - Sports retains Story → Approach → Product → Contact and its Motion action;
 - old root `#story`, `#approach`, `#product` migrate to Sports;
-  legacy `/#contact` and `/contact` reach the homepage footer email;
+  legacy `/#contact` and `/contact` reach the homepage contact section;
 - no horizontal overflow;
 - readable hierarchy and comfortable line lengths;
 - graphite-header logo/nav contrast, the shared Asymmetri → Sports/Labs → product links,
   product statuses and distinct product panels at all widths;
-- homepage contains one gateway section between header/footer, with no philosophy,
-  product showcases, common-thread or contact section;
-- explicit equal division/product links, one “Why Asymmetri” action, comfortable
-  responsive height and no clipped content or excessive empty space;
+- homepage includes assessment, services, examples, founder work and contact actions;
+- both peer collections remain accessible, with no clipped content or excessive empty space;
 - Pitching available on the App Store, Hitting in
   development with experimental measurements, planned Team/Dual View, exactly
   one professional app and its three nested entitlements, finite Cloud and later

@@ -1,8 +1,12 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
-import { consulting, jobs, site } from "@/content/site";
+import { consulting, jobs, site, divisions } from "@/content/site";
 import styles from "@/app/consulting.module.css";
 
-export function ConsultingHeader({ current }: { current?: "projects" | "jobs" }) {
+const nav = consulting.navigation;
+type Current = keyof typeof nav | "jobs";
+
+export function ConsultingHeader({ current }: { current?: Current }) {
   return <header className={styles.header}>
     <a className={styles.skip} href="#main-content">Skip to content</a>
     <Link prefetch={false} className={styles.wordmark} href="/" aria-label="Asymmetri home">
@@ -10,10 +14,10 @@ export function ConsultingHeader({ current }: { current?: "projects" | "jobs" })
       asymmetri<span>.co</span>
     </Link>
     <nav aria-label="Main navigation">
-      <a href={current ? "/#services" : "#services"}>What we do</a>
-      <a href={consulting.projects.href} aria-current={current === "projects" ? "page" : undefined}>{consulting.projects.label}</a>
-      <a href={jobs.href} aria-current={current === "jobs" ? "page" : undefined}>{jobs.label}</a>
-      <a className={styles.navContact} href={current ? "/#contact" : "#contact"}>Let’s talk</a>
+      {Object.entries(nav).map(([key, item]) =>
+        <a key={key} href={item.href} className={key === "assessment" ? styles.navContact : undefined}
+          aria-current={current === key ? "page" : undefined}>{item.label}</a>
+      )}
     </nav>
   </header>;
 }
@@ -21,7 +25,28 @@ export function ConsultingHeader({ current }: { current?: "projects" | "jobs" })
 export function ConsultingFooter() {
   return <footer className={styles.footer}>
     <Link prefetch={false} className={styles.footerBrand} href="/">asymmetri.co</Link>
-    <p>Better tools. Thoughtful moves.</p>
-    <div><a href={consulting.projects.href}>{consulting.projects.label}</a><a href={jobs.href}>{jobs.label}</a><a href={`mailto:${site.company.contactEmail}`}>{site.company.contactEmail}</a></div>
+    <p>Metro Vancouver, BC</p>
+    <div>
+      <a href={nav.projects.href}>{nav.projects.label}</a>
+      <a href={divisions.sports.path}>Sports</a>
+      <a href={divisions.labs.path}>Labs</a>
+      <a href={jobs.href}>{jobs.label}</a>
+      <a href={`mailto:${site.company.contactEmail}`}>{site.company.contactEmail}</a>
+    </div>
   </footer>;
+}
+
+export function ConsultingPage({ current, children }: { current: Current; children: ReactNode }) {
+  return <div className={styles.page}>
+    <ConsultingHeader current={current} />
+    <main id="main-content" tabIndex={-1} className={styles.inner}>{children}</main>
+    <ConsultingFooter />
+  </div>;
+}
+
+export function ContactActions() {
+  return <div className={styles.actions}>
+    <a className={styles.button} href={nav.assessment.href}>Take the free AI assessment</a>
+    <a className={styles.textLink} href={nav.contact.href}>Contact Eugene <span aria-hidden="true">→</span></a>
+  </div>;
 }

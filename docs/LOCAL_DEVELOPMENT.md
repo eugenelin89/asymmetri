@@ -68,12 +68,15 @@ npm run dev:next
 
 Do not run both servers on the same port.
 
+For the [consulting site](CONSULTING_WEBSITE.md), run `npm run dev:next -- --webpack --hostname 127.0.0.1 --port 4317` and visit `http://127.0.0.1:4317/assessment`. No keys or integrations are needed.
+
 ## Common commands
 
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Run the Vinext development server used by the Sites build |
 | `npm run dev:next` | Run the standard Next.js development server |
+| `node --test tests/assessment.test.mjs` | Check scoring, privacy safeguards in recommendations and minimal-work rules |
 | `npm run check` | Run TypeScript and ESLint checks |
 | `npm run typecheck` | Run strict TypeScript checking |
 | `npm run lint` | Run ESLint |

@@ -1,0 +1,51 @@
+import { ConsultingPage, ContactActions } from "@/components/consulting-shell";
+import { consulting } from "@/content/site";
+import { pageMetadata } from "@/lib/metadata";
+import s from "../consulting.module.css";
+
+export const metadata = pageMetadata(consulting.metadata.work, consulting.navigation.work.href, "/images/consulting-social.png");
+export const viewport = { themeColor: "#f7f8f5", colorScheme: "light" };
+
+function FeedbackLoop() {
+  return <figure className={s.loop}>
+    <figcaption>How the plan changes</figcaption>
+    <ol>
+      <li>Owner sets a goal</li><li>AI proposes a task</li>
+      <li>Owner approves it</li><li>Participant does the work</li>
+      <li>AI reviews progress</li><li>Owner checks the revision</li>
+    </ol>
+    <p><span aria-hidden="true">↺</span> Repeat with the next assignment.</p>
+  </figure>;
+}
+
+export default function Portfolio() {
+  return <ConsultingPage current="work">
+    <div className={s.intro}>
+      <p className={s.eyebrow}>Selected work · {consulting.founder.name}</p>
+      <h1>Practical experience <em>with AI.</em></h1>
+      <p>These are my own products, demonstrations and experiments. The business uses are ideas to explore. There are no client case studies here.</p>
+    </div>
+    <nav className={s.index} aria-label="Selected work">{consulting.work.map(item =>
+      <a href={`#${item.id}`} key={item.id}>{item.title}</a>
+    )}</nav>
+    {consulting.work.map(item => <section className={s.detail} key={item.id} id={item.id} tabIndex={-1}>
+      <div>
+        <p className={s.eyebrow}>{item.status}</p>
+        <h2>{item.title}</h2><p>{item.problem}</p>
+        {item.id === "adaptive-planning" && <FeedbackLoop />}
+        {item.links.length > 0 && <div className={s.actions}>{item.links.map(link =>
+          <a className={s.textLink} key={link.href} href={link.href}>{link.label} ↗</a>
+        )}</div>}
+      </div>
+      <dl>
+        <dt>Approach</dt><dd>{item.approach}</dd>
+        <dt>Where AI helped</dt><dd>{item.ai}</dd>
+        <dt>Human review</dt><dd>{item.human}</dd>
+        <dt>What came out of it</dt><dd>{item.output}</dd>
+        <dt>Potential business use</dt><dd>{item.use}</dd>
+        <dt>Evidence and limits</dt><dd>{item.limit}</dd>
+      </dl>
+    </section>)}
+    <ContactActions />
+  </ConsultingPage>;
+}

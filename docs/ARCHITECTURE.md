@@ -1,10 +1,8 @@
 # Architecture
 
-## Consulting homepage and independent directory (December 11, 2026)
+## Consulting and independent projects
 
-The root route now introduces AI consulting for smaller businesses. `app/consulting.module.css` scopes its design to the homepage, `/projects` and `/jobs`; `components/consulting-shell.tsx` provides their header/footer. Existing shared product components, global styles and root metadata defaults are unchanged. `consulting` and `pageDirectory` in `content/site.ts` own the new content, directory destinations and shared contact link. The index includes static product resources and links into the Trade archive for dynamic records. It changes no destination robots policy. The sitemap, canonical URL, social metadata and permanent redirect from `/pages` use `consulting.projects.href`. Root contact and legacy Sports fragments retain their behavior.
-
-The product hierarchy below remains the history and structure of the preserved subpages.
+The [consulting guide](CONSULTING_WEBSITE.md) maps the editorial pages, data and assessment rules. Server-rendered pages share `components/consulting-shell.tsx` and `app/consulting.module.css` with Projects and Jobs. Client components handle the workflow demonstrations, copying, legacy hash migration and in-memory questionnaire. No provider, persistent state or new endpoint is involved. The consulting navigation in `content/site.ts` supplies sitemap links. The independent directory keeps all product destinations and robots policies.
 
 ## Overview
 
@@ -29,6 +27,10 @@ The `app/court-damage/play` route owns the server-rendered page, its scoped styl
 | URL | Source / result |
 | --- | --- |
 | `/` | `app/page.tsx`: AI consulting homepage with independent product directory |
+| `/services` | Consulting services and Service structured data |
+| `/portfolio` | Founder work, demonstrations and experiments |
+| `/assessment` | Client-side questionnaire using `lib/assessment.ts` |
+| `/get-in-touch` | Email guide and clipboard fallback |
 | `/jobs` | `app/jobs/page.tsx` renders the partnership posting and email link on the server |
 | `/projects` | `app/projects/page.tsx` lists independent projects and resources |
 | `/pages` | HTTP 308 to `/projects` with query parameters preserved |
@@ -45,14 +47,14 @@ The `app/court-damage/play` route owns the server-rendered page, its scoped styl
 | `/botsquad/trade/hq-guide` | Static companion explaining private HQ inspection through approved cropped screenshots |
 | `/botsquad/investment/:path*` | HTTP 308 to the same suffix under `/botsquad/trade`, retaining query values |
 | `/botsquad/ask` | Shared BotSquad question service, currently closed |
-| `/about` | Company philosophy and origin |
+| `/about` | Founder history, company philosophy and origin |
 | `/tutorial` | Protected progressive Motion guide |
 | `/privacy`, `/support` | Protected Motion articles |
 | `/robots.txt`, `/sitemap.xml` | Indexable canonical routes, permissive robots |
 | `/sport` | HTTP 308 to `/sports` |
 | `/work` | HTTP 308 to `/labs` |
 | `/story` | HTTP 308 to `/sports#story` |
-| `/contact` | HTTP 308 to `/#contact` (footer email) |
+| `/contact` | HTTP 308 to `/#contact` (homepage contact options) |
 | `/why-asymmetrico` | HTTP 308 to `/about` |
 | `/work/asymmetrico-platform` | HTTP 308 to `/sports` |
 
@@ -126,7 +128,7 @@ there are no placeholder pages for unimplemented products.
 
 `app/layout.tsx` supplies umbrella metadata/Organization schema. Product schemas
 retain bounded facts and no offers, ratings or invented downloads. Route metadata
-uses `lib/metadata.ts`; homepage/About/default previews use `home-social.png`,
+uses `lib/metadata.ts`; consulting pages use `consulting-social.png`, the default uses `home-social.png`,
 BotSquad uses `labs-social.png`; Labs uses text-only social metadata because the
 existing shared social artwork contains BotSquad. Sports uses `sport-social.png`, and Motion
 retains its icon. Updated social artwork uses local SVG typography and existing

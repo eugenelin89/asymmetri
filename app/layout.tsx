@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { divisions, site } from "@/content/site";
+import { consulting, divisions, site } from "@/content/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -50,6 +50,14 @@ export const viewport: Viewport = {
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": `${site.company.siteUrl}/#organization`,
+  founder: {
+    "@type": "Person",
+    "@id": `${site.company.siteUrl}/about#founder`,
+    name: consulting.founder.name,
+    jobTitle: consulting.founder.title,
+    sameAs: [consulting.founder.linkedIn],
+  },
   name: site.company.name,
   url: site.company.siteUrl,
   logo: `${site.company.siteUrl}/favicon.svg`,
@@ -61,6 +69,7 @@ const organizationSchema = {
     url: `${site.company.siteUrl}${division.path}`,
   })),
   knowsAbout: [
+    "AI consulting and systems integration",
     "AI worker coordination",
     "Sports technology",
     "Inspectable evidence",
@@ -78,7 +87,7 @@ export default function RootLayout({
         {children}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema).replace(/</g, "\\u003c") }}
         />
       </body>
     </html>

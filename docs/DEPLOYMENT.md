@@ -1,6 +1,6 @@
 # DigitalOcean production deployment
 
-The [December 17 Jobs release](prompts/233-deployment.md) added the commercial partnership posting at [Jobs](https://asymmetri.co/jobs). Verify its homepage header and footer links, Projects entry, email subject and sitemap on both public hosts. The owner authorized retiring the November 22 pre-Court Damage rollback without an archive. That historical directory is no longer a recovery option. The immediate pre-Jobs release passed an independent startup check.
+The [December 17 Jobs release](prompts/233-deployment.md) added the commercial partnership posting at [Jobs](https://asymmetri.co/jobs). Verify its footer link, Projects entry, email subject and sitemap on both public hosts. For the [consulting expansion](CONSULTING_WEBSITE.md) use the staged route-change procedure and exact-source Linux build. Check the new destinations, existing redirects and local-only report behaviour on both hosts. The owner authorized retiring the November 22 pre-Court Damage rollback without an archive. That historical directory is no longer a recovery option. The immediate pre-Jobs release passed an independent startup check.
 
 The [December 11 consulting homepage release](CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md) introduced the independent directory. For the Projects rename, verify the header and footer links, `/projects` canonical and sitemap entry, and HTTP 308 from `/pages` on both hosts. Keep the locked TypeScript package when extracting a reduced Linux runtime because the scheduled campus maintenance loader imports it.
 
@@ -636,7 +636,7 @@ Expected results:
 - `/story` returns an HTTP 308 permanent redirect to `/sports#story`.
 - `/sport` and `/work` return HTTP 308 to `/sports` and `/labs`.
 - `/contact` returns an HTTP 308 permanent redirect to `/#contact`, targeting the
-  existing footer email rather than a separate homepage contact section.
+  homepage contact options.
 
 Verify actual unauthenticated content at `https://www.asymmetri.co/motion`,
 `https://www.asymmetri.co/tutorial`, `https://www.asymmetri.co/privacy`,

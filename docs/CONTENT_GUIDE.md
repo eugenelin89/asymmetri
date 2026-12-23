@@ -2,9 +2,9 @@
 
 ## Consulting and Projects
 
-Edit `consulting` and `pageDirectory` in `content/site.ts` for the homepage service descriptions, illustrative workflows, email destination and directory. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. Use `consulting.projects` for the shared Projects label, URL and description. The directory at `/projects` makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
+Follow the [consulting guide](CONSULTING_WEBSITE.md). Edit `consulting` and `pageDirectory` in `content/site.ts` for services, portfolio, navigation, contact and directory. Edit the examples in `content/workflows.ts` and questions in `content/assessment.ts`. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. Use `consulting.projects` for the shared Projects label, URL and description. The directory at `/projects` makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
 
-The homepage header and footer link to `/jobs`. Edit `jobs` in `content/site.ts` for the position, proposed terms, responsibilities and goals. The page introduction and invitation live in `app/jobs/page.tsx`. Keep the 90-day proposal, absence of base salary, negotiated revenue sharing and possible future equity explicit. Labs is recruiting for a collaboration focused on Motion, the Sports product. Applications open the shared company inbox in the visitor’s email app.
+The consulting footer and Projects directory link to `/jobs`. Edit `jobs` in `content/site.ts` for the position, proposed terms, responsibilities and goals. The page introduction and invitation live in `app/jobs/page.tsx`. Keep the 90-day proposal, absence of base salary, negotiated revenue sharing and possible future equity explicit. Labs is recruiting for a collaboration focused on Motion, the Sports product. Applications open the shared company inbox in the visitor’s email app.
 
 Mini SAT appears in the first group on `/projects`. Keep its link at `/minisat`, served by the separate practice application on the same host. The directory only links to the application.
 
@@ -244,15 +244,7 @@ identity, unrelated Photos, system UI or screenshots from the private source app
 
 ## Routes and navigation
 
-Asymmetri `/` is a concise umbrella gateway: positioning, equal Sports/Labs division
-cards and “Why Asymmetri” to About. Each card's heading and action open its division
-page; the cards do not single out Motion or BotSquad. Motion and Virtual Worlds
-remain in shared navigation and division pages. BotSquad retains direct URLs
-but is omitted from global navigation and the Labs index. `home` owns the hero and
-division heading; the shared About origin label remains in use. Do not restore
-product previews, philosophy, common-thread or contact sections here. Contact uses
-the centralized mailbox; legacy `/#contact` reaches the footer email. Link to `/`
-instead of the removed product-showcase fragment.
+The consulting homepage links to both the Work portfolio and the independent Projects directory. The About page retains the original Sports story and peer collections. The product navigation keeps direct Motion and Virtual Worlds links. Keep legacy contact and Sports fragments working.
 Sports `/sports` preserves story/approach/product/contact hashes and Motion access.
 Labs `/labs` hosts open-source experiments; `botsquad` owns current implementation,
 MIT/self-hosting/access facts on its retained pages. Sports exposes Motion;

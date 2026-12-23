@@ -1,6 +1,6 @@
 # Asymmetri
 
-Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. The homepage has its own editorial design. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Existing subpages retain their content, design, metadata and URLs.
+Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio and private browser-based self-assessment. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
 
 [Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
 
@@ -49,6 +49,10 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | Route | Purpose |
 | --- | --- |
 | `/` | AI consulting for small and midsize businesses |
+| `/services` | Paid assessment, assistant setup, automation, applications and training |
+| `/portfolio` | Work and evidence limits |
+| `/assessment` | Free self-assessment and printable report |
+| `/get-in-touch` | Email Eugene about a process |
 | `/jobs` | Commercial partnership opening with Asymmetri Labs |
 | `/projects` | Directory of independent products, experiments and resources |
 | `/pages` | Permanent redirect to `/projects` |
@@ -69,7 +73,7 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | `/botsquad/trade/hq-guide` | Current HQ navigation and first-task tutorial, followed by a historical Trade investigation and diagnostic guide |
 | `/botsquad/investment` and every nested suffix | Permanent compatibility redirect to the matching `/botsquad/trade` URL |
 | `/botsquad/ask` | Closed public Q&A page; availability and reviewed-disclosure gated visitor client |
-| `/about` | Company philosophy and founder's sports origin |
+| `/about` | Founder, prior employment, company philosophy and sports origin |
 | `/tutorial` | Protected Motion guide: why and how to build history, with stable hashes and original-image links |
 | `/privacy`, `/support` | Protected Motion policy and support articles |
 | `/sport`, `/work` | Permanent compatibility redirects to `/sports`, `/labs` |
@@ -91,7 +95,7 @@ Existing campus-life, character conversations and opt-in public profiles remain
 available.
 The [After Dark follow-up](docs/UBC_HALLOWEEN_AFTER_DARK_2026-10-31.md) adds a seasonal welcome, monsters, costumes, optional pursuit and sound. Its [production acceptance](docs/UBC_AFTER_DARK_RELEASE_2026-10-31.md) verifies the live release and immediate movement after closing panels.
 
-The root homepage introduces the consulting offer and links to Projects in the header and footer. Contact opens the existing shared mailbox; legacy contact URLs reach the new contact section.
+The root homepage introduces the consulting offer and links to Projects in the header and footer. Contact opens the email guide. The legacy contact redirect reaches the homepage contact section. Jobs remains in the footer and Projects. Use `node --test tests/assessment.test.mjs` to check the recommendation rules.
 
 Virtual Worlds groups the city projects without moving them: `/labs/vancouver`,
 `/labs/surrey` and all existing data, asset and deep links remain unchanged.

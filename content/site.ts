@@ -1280,16 +1280,16 @@ export const botsquadDirectory = {
 
 export const about = {
   metadata: {
-    title: "About Asymmetri | Where the Work Began",
+    title: "Eugene Lin | AI consultant in British Columbia | Asymmetri",
     description:
-      "From reviewing pitching video to building tools for small teams. Read how Asymmetri began and why we’re building Motion and BotSquad.",
+      "Meet Eugene Lin, a Metro Vancouver consultant with experience in financial systems integration, conversational AI and building Asymmetri Motion.",
   },
   eyebrow: "Why Asymmetri",
   headline: "It started with time spent watching pitches.",
   introduction:
     "As a baseball coach and division coordinator, I recorded deliveries on my phone and went through them frame by frame. We would try a small adjustment, record again and compare. It helped us see things we could talk about at practice.",
   meaning:
-    "Getting useful information out of those recordings took time. That led to Motion, and to the question behind Asymmetri: what could someone do with the tools they already have, if those tools were a little more useful?",
+    "Getting useful information out of those recordings took time. That led to Motion, and to the question behind Asymmetri. What could someone do if the tools they already had were a little more useful?",
   principles: [
     {
       title: "Begin with a real task",
@@ -1305,7 +1305,7 @@ export const about = {
     },
   ] satisfies ProductStep[],
   origin:
-    "Asymmetri is named for the idea that a small team can find an advantage without simply getting bigger. We’re pursuing that through two areas: Asymmetri Sports, home to Motion, and Asymmetri Labs, where experimental projects such as BotSquad live. They share a philosophy of useful tools and human judgment, not a claim to one technical platform.",
+    "Asymmetri is named for the idea that a small team can find an advantage without simply getting bigger. That idea connects my consulting work with two independent collections. Asymmetri Sports is home to Motion. Asymmetri Labs is where I explore open-source experiments such as BotSquad.",
 } as const;
 
 export const motionGallery = {
@@ -1753,30 +1753,179 @@ export const openMP3 = {
 } as const;
 
 
-/** Consulting is confined to the homepage; existing products retain their own identity. */
-export const consulting = {
-  metadata: {
-    title: "Asymmetri | AI consulting for small and midsize businesses",
-    description: "A smaller team can make a bigger move. Practical AI strategy, workflow automation and custom tools for small and midsize businesses.",
-  },
-  projects: {
-    label: "Projects",
-    href: "/projects",
-    description: "An index of independent products, experiments, virtual worlds and support resources on asymmetri.co.",
-  },
-  contact: {
-    label: "Let’s talk about your business",
-    href: `mailto:${site.company.contactEmail}?subject=Let%E2%80%99s%20find%20our%20AI%20advantage`,
-  },
-  services: [
-    { title: "Find the right problem.", label: "Strategy & direction", body: "We look at how your business actually runs. Where does time disappear? Where do leads stall? Together, we choose a useful starting point, with a clear cost, scope and measure of success.", outcome: "A practical plan, before another subscription." },
-    { title: "Build something useful.", label: "Tools & workflows", body: "Connect the tools you already use, automate repetitive steps, or build a small custom application. Start with one real workflow, test it with your team, and improve it before expanding.", outcome: "A working solution, tested on the real work." },
-    { title: "Make it part of the day.", label: "Training & handover", body: "Your team should understand the tools, know when to question the output, and be comfortable using them. We document the workflow, set sensible boundaries, and help people get started.", outcome: "A team that knows what to do next." },
+/** Consulting shares the company mailbox. Legacy /work and /contact remain redirects. */
+const founder = {
+  name: "Eugene Lin",
+  title: "Applied AI and Systems Integration Consultant",
+  location: "Metro Vancouver, British Columbia, Canada",
+  linkedIn: "https://www.linkedin.com/in/eugenelin89/",
+  career: [
+    ["Consulting and financial technology", "I started in consulting and software development at Wincor Nixdorf. As a Technical Consultant at Thomson Reuters, I managed 79 integration projects involving 41 financial institutions. I later worked there as a Software Engineer on payment and reporting systems."],
+    ["Software engineering and architecture", "In technical leadership and senior engineering roles, I worked on software architecture, mobile apps and the systems behind them. That taught me to ask who will maintain a new tool and what happens when a connection fails."],
+    ["Applied AI and testing", "At WeR.ai I worked in machine learning, data science and conversational AI, and deployed software using Docker and AWS. Later work in simulation and autonomous systems gave me practice testing unusual situations before putting software to use."],
   ],
-  examples: [
-    { title: "The enquiry that shouldn’t wait.", category: "Sales & customer service", before: "A new request sits in an inbox while everyone is busy.", after: "Sort the request, gather the context, and draft a useful reply for someone to review." },
-    { title: "The knowledge in someone’s head.", category: "Operations & team knowledge", before: "The same questions keep finding the same busy person.", after: "Help the team find answers in approved documents, with the original source close at hand." },
-    { title: "The admin after the actual work.", category: "Documents & reporting", before: "Notes, forms and spreadsheets need to be copied into the next system.", after: "Turn incoming information into a structured draft, flag missing details, and keep a person in charge." },
+} as const;
+
+const projects = {
+  label: "Projects",
+  href: "/projects",
+  description: "An index of independent products, experiments, virtual worlds and support resources on asymmetri.co.",
+} as const;
+
+export const consulting = {
+  founder,
+  projects,
+  navigation: {
+    services: { label: "Services", href: "/services" },
+    work: { label: "Work", href: "/portfolio" },
+    about: { label: "About", href: "/about" },
+    projects,
+    contact: { label: "Contact", href: "/get-in-touch" },
+    assessment: { label: "Free AI Assessment", href: "/assessment" },
+  },
+  metadata: {
+    home: {
+      title: "AI consulting for small businesses in Metro Vancouver | Asymmetri",
+      description: "Eugene Lin helps small and midsize businesses in Canada simplify repetitive work with AI, business process automation and software integration.",
+    },
+    services: {
+      title: "AI workflow automation and systems integration | Asymmetri",
+      description: "Start with a paid review of one process. Explore AI assistant setup, business workflow automation, custom AI applications, training and support.",
+    },
+    work: {
+      title: "Applied AI projects and practical examples | Asymmetri",
+      description: "See where AI helped Eugene Lin build and release Asymmetri Motion, adapt a project plan, prepare training materials and explore forecasts.",
+    },
+    assessment: {
+      title: "Free AI opportunity self-assessment | Asymmetri",
+      description: "Answer eight questions about your business and get a preliminary shortlist of improvements and a supervised pilot idea. No email required.",
+    },
+    contact: {
+      title: "Contact Eugene Lin about AI consulting | Asymmetri",
+      description: "Talk through a recurring business problem with Eugene Lin, an independent AI and systems integration consultant in Metro Vancouver, British Columbia.",
+    },
+  },
+  emailDraft: `mailto:${site.company.contactEmail}?subject=AI%20consulting%20conversation`,
+  problems: [
+    ["Inquiries wait in the inbox.", "Sort requests by topic and prepare replies for review."],
+    ["You enter the same details twice.", "Carry approved fields from the form into your records."],
+    ["Friday disappears into a report.", "Bring the figures together and flag totals that don’t match."],
+    ["Everyone asks the same person.", "Point staff to the right passage in the current handbook."],
+    ["A promising lead goes quiet.", "Give each inquiry an owner and a follow-up date."],
+    ["You keep chasing project updates.", "List overdue tasks and ask the right person for an update."],
+  ],
+  services: [
+    {
+      id: "opportunity-assessment", title: "AI Opportunity Assessment",
+      summary: "Get a written recommendation on one time-consuming process before you invest.",
+      audience: "For owners who know where work is piling up but need to decide what’s worth changing.",
+      scope: "In a paid discovery interview, we walk through a typical case and an exception. We map where work stalls, check your software and compare simpler steps, automation and AI. We estimate time and costs and flag privacy and operating risks.",
+      delivery: "A concise written assessment with ranked recommendations, an implementation plan and a decision on whether to proceed. Sometimes the best answer is a simpler process.",
+      example: "If staff chase missing documents, adding a checklist to the first email could be enough.",
+      action: "Discuss a paid assessment",
+    },
+    {
+      id: "personal-assistant", title: "Personal AI Assistant Setup",
+      summary: "Prepare a morning brief, sort email and draft replies for your approval.",
+      audience: "For independent professionals and managers who start the day piecing together priorities from several places.",
+      scope: "We choose the sources your assistant may read, set permissions and configure briefings, research, meeting preparation or deadline alerts. We test what it misses and practise reviewing drafts together.",
+      delivery: "A configured assistant, hands-on training and instructions for checking sources, changing preferences and revoking access.",
+      example: "Before a meeting, a brief collects the last exchange, open questions and dates you promised to confirm.",
+      action: "Plan an assistant setup",
+    },
+    {
+      id: "automation", title: "Business Workflow Automation",
+      summary: "Connect the tools you use for inquiries, applications, follow-ups and reports.",
+      audience: "For teams copying information between forms, inboxes, spreadsheets and customer records.",
+      scope: "We map fields, agree on routing and approval rules, then test incomplete documents and duplicate entries. We use built-in connections where possible. Options include Power Automate, n8n or a direct software integration.",
+      delivery: "A tested workflow with a queue for exceptions, a record of what changed and instructions for pausing or correcting it.",
+      example: "A new lead becomes a draft customer record with a suggested owner and reminder. Staff check the match before saving.",
+      action: "Discuss a workflow",
+    },
+    {
+      id: "custom-applications", title: "Custom AI Applications",
+      summary: "Build a focused internal tool when your current software leaves an important gap.",
+      audience: "For teams that need to search approved knowledge, interpret documents or keep a changing project plan up to date.",
+      scope: "We define one decision the tool will support, prototype the screens and test answers against known cases. We agree on access, source references and a way to correct mistakes before expanding.",
+      delivery: "A working application or prototype as agreed, acceptance tests, operating notes and a handover to the person responsible.",
+      example: "A project dashboard proposes the next assignment, shows what changed and waits for a supervisor’s approval.",
+      action: "Describe an application",
+    },
+    {
+      id: "training-support", title: "AI Training and Ongoing Support",
+      summary: "Give staff practice with their own tasks and a plan for keeping tools useful.",
+      audience: "For teams adopting a tool, onboarding staff or troubleshooting inconsistent results.",
+      scope: "Workshops use realistic examples from your process. Optional support can include monitoring, troubleshooting, maintenance, periodic performance reviews and a part-time AI adviser.",
+      delivery: "A practical workshop, written instructions and a checklist for reviewing output. For ongoing work, we agree on responsibilities, review dates and improvements.",
+      example: "Staff practise spotting an outdated policy in a draft answer and learn when to refer the question to a manager.",
+      action: "Discuss training or support",
+    },
+  ],
+  process: [
+    ["Initial conversation", "Tell Eugene where work gets stuck. Together you decide whether a closer look would help."],
+    ["Workflow assessment", "For a paid review, walk through one routine case and one exception. Establish how much time and rework each takes."],
+    ["Recommendation and proposal", "Compare the simplest fix with other options. Agree on scope, costs and how to judge the result."],
+    ["Small supervised pilot", "Try fictional cases first. A reviewer checks each output and decides whether to continue, revise or stop."],
+    ["Implementation", "Connect only the tools you need. Test errors, permissions and a way back to the previous process."],
+    ["Training and handover", "Practise real tasks together and leave staff with instructions they can follow."],
+    ["Optional ongoing support", "Arrange maintenance and periodic reviews if your team would like help as the work changes."],
+  ],
+  work: [
+    {
+      id: "motion", title: motion.name, status: "Released product · Asymmetri Sports",
+      problem: "Reviewing pitching video frame by frame made it difficult to compare one session with another.",
+      approach: "I took an idea from coaching through software design, implementation, testing and App Store release.",
+      ai: "AI helped explore architecture, draft code, write tests, debug problems and refine successive versions.",
+      human: "I chose the features, reviewed changes, checked behaviour on the phone and made the release decisions.",
+      output: "An iPhone app for reviewing and comparing pitching video.",
+      use: "Taking a specialized tool from an everyday problem to a maintained product.",
+      limit: "The release shows how I used AI in development. It makes no claim about AI features in the app or athletic outcomes.",
+      links: [{ label: "Explore Motion", href: motion.path }, { label: "View on the App Store", href: "https://apps.apple.com/ca/app/asymmetri-motion/id6825059131" }],
+    },
+    {
+      id: "adaptive-planning", title: "Adaptive engineering project management", status: "Founder project · Education",
+      problem: "A long-term engineering plan fell behind the actual work whenever an experiment changed what needed to happen next.",
+      approach: "The project owner set the objective. After each assignment, we compared the completed work with the plan before choosing the next activity.",
+      ai: "AI kept the plan current, drafted individual assignments, reviewed progress and proposed changes with reasons.",
+      human: "The participant did the engineering. The project owner checked the evidence and approved changes.",
+      output: "A working project plan and a sequence of revised assignments.",
+      use: "Coordinating projects, monitoring progress and adapting staff training or onboarding.",
+      limit: "This is an anonymized learning project. The diagram illustrates the method and contains no participant records.",
+      links: [],
+    },
+    {
+      id: "podcasts", title: "Personalized educational podcasts", status: "Internal demonstration · Learning",
+      problem: "A fixed lesson sequence could repeat familiar material and skip a question that still needed attention.",
+      approach: "I used learning objectives and recent progress to choose one topic for each short audio lesson.",
+      ai: "AI helped turn the selected material into a script and produce a personalized episode.",
+      human: "I chose the learning goals and decided what the next episode should cover. A subject expert should check accuracy before staff use.",
+      output: "Individual audio lessons tailored to the learner’s progress.",
+      use: "Employee onboarding, refresher training and role-specific briefings.",
+      limit: "The recordings remain private. Learning outcomes have not been measured.",
+      links: [],
+    },
+    {
+      id: "forecasting", title: "Baseball roster forecasting", status: "Internal exercise · Analysis",
+      problem: "Historical information was scattered across screenshots, making it hard to compare possible outcomes.",
+      approach: "I reconstructed a structured dataset, recorded assumptions and compared forecasts with actual outcomes.",
+      ai: "AI assisted with extraction, scenario modelling and estimating probabilities under different assumptions.",
+      human: "I checked the inputs, challenged assumptions and reviewed where the predictions differed from events.",
+      output: "A scenario table with probability estimates and a comparison against outcomes.",
+      use: "Demand forecasting, capacity planning and decision support when records are incomplete.",
+      limit: "This private exercise establishes no predictive accuracy. It should never determine who gets selected.",
+      links: [],
+    },
+    {
+      id: "coding-agents", title: "Overnight AI coding agents", status: "Experimental workflow · Engineering",
+      problem: "Several defined development tasks could proceed independently, but a mistake in one could affect the others.",
+      approach: "I separated tasks by dependency, set boundaries and queued work for an overnight run.",
+      ai: "Multiple coding agents prepared changes and ran checks within their assigned tasks.",
+      human: "I set the scope, reviewed the changes, repeated checks and decided what to keep or reject.",
+      output: "Candidate code changes and test results for review.",
+      use: "Software development, regression testing and engineering operations.",
+      limit: "Experimental. Passing tests alone cannot authorize a release or establish a productivity gain.",
+      links: [],
+    },
   ],
 } as const;
 
@@ -1785,7 +1934,7 @@ export const jobs = {
   href: "/jobs",
   title: "Commercial Co-Founder / Business Development Partner",
   description: "Work with Asymmetri Labs to find customers for Asymmetri Motion. A flexible, 90-day commercial partnership in Vancouver or remote, with performance-based revenue sharing.",
-  founder: "Eugene Lin",
+  founder: founder.name,
   terms: [
     ["Location", "Vancouver, BC · Hybrid or remote"],
     ["Time", "Part-time · 3–5 hours per week, flexible"],
@@ -1941,7 +2090,7 @@ export const pageDirectory = [
   { title: "Background & collections", description: "The existing Sports, Labs and company pages.", pages: [
     { title: "Asymmetri Sports", href: "/sports", description: "Sports technology and the Motion family.", links: [] },
     { title: "Asymmetri Labs", href: "/labs", description: "An open-source playground.", links: [] },
-    { title: "About Asymmetri", href: "/about", description: "The original company story and philosophy.", links: [] },
+    { title: "About Asymmetri", href: "/about", description: "Meet Eugene Lin and read how Asymmetri began.", links: [] },
     { title: jobs.label, href: jobs.href, description: jobs.title, links: [] },
   ] },
 ] as const;

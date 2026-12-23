@@ -1504,3 +1504,7 @@ The support page links to `/creekside-courier/creekside-map-data.zip` as “Down
 
 - `public/images/consulting-social.png`: 1200×630 PNG rendered locally with Sharp from original vector geometry and system type. The social preview for `/` and `/projects` uses each page’s title as alt text. No external image, font or private data. The established logo geometry is reused in the consulting header. Existing brand assets and product imagery remain byte-identical.
 - Inline `AdvantageStudy` SVG in `app/page.tsx`: 580×570 viewBox, original task-created lever/block composition. Descriptive title and explanation convey the idea without relying on color. The diagram is conceptual, not measured business results. No downloaded or third-party artwork.
+
+## Consulting expansion · December 23, 2026
+
+The original inline lever SVG in `app/page.tsx` now has a 580×510 viewBox. Its revised crop, labels and downward arrow clarify the short and long arms. “A different kind of leverage” and the accessible description explain the small and large blocks. The workflow timeline and project feedback loop are responsive HTML and CSS with visible text equivalents, no raster dimensions and no third-party art. All examples are synthetic. No portrait or client materials were added. Existing consulting pages reuse the 1200×630 consulting social PNG with route title alt text. No files under `public/` changed.
