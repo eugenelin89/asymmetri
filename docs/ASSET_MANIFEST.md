@@ -1508,3 +1508,16 @@ The support page links to `/creekside-courier/creekside-map-data.zip` as “Down
 ## Consulting expansion · December 23, 2026
 
 The original inline lever SVG in `app/page.tsx` now has a 580×510 viewBox. Its revised crop, labels and downward arrow clarify the short and long arms. “A different kind of leverage” and the accessible description explain the small and large blocks. The workflow timeline and project feedback loop are responsive HTML and CSS with visible text equivalents, no raster dimensions and no third-party art. All examples are synthetic. No portrait or client materials were added. Existing consulting pages reuse the 1200×630 consulting social PNG with route title alt text. No files under `public/` changed.
+
+## Consulting field guides and diagrams · Phase 2
+
+Four original one-page US Letter documents (612 × 792 pt) come from `content/resources.json`. Run `python3 scripts/resource-pdfs.py` with ReportLab to reproduce the vector text, rules and forms using standard PDF fonts. No stock material, client data, private documents or externally licensed images are included. The HTML guides provide the same text and labelled controls. The documents are linked by title and a PDF download action, with no image alt attribute required.
+
+| Public file | Purpose | Form fields |
+| --- | --- | --- |
+| `/resources/opportunities.pdf` | Identify repeatable work | Eight checks and notes |
+| `/resources/implementation.pdf` | Assign readiness gaps | Ten checks and notes |
+| `/resources/roi.pdf` | Separate staff capacity from cash payback | Thirteen manual values and notes |
+| `/resources/sample-report.pdf` | Fictional repair shop assessment and pilot | Read-only example |
+
+The original Motion illustration on the consulting homepage uses a 360 × 148 inline SVG with the description “Illustration of a video timeline with two selected frames aligned side by side for review”. The role explorer uses responsive HTML, labelled native radios and decorative connector lines (300 × 42 viewBoxes). Portfolio examples and article stage diagrams use original semantic text, without image files or fixed dimensions. All are explanatory illustrations. No athlete, client, employer or third-party work appears. Consulting pages reuse the original social PNG with the corresponding page title as alt text. No existing public asset was replaced.

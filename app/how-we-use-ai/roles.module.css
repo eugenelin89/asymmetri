@@ -1,0 +1,17 @@
+.map { text-align: center; }
+.map figcaption { font: 1.8rem/1.3 var(--serif); }
+.map figcaption span { display: block; color: var(--muted); font: 1rem/1.6 "Avenir Next", sans-serif; }
+.map svg { width: 100%; fill: none; stroke: var(--green); }
+.map circle { fill: var(--accent); stroke: var(--paper); }
+.map fieldset { min-width: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.map label { cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px 3px; border: 1px solid var(--rule); line-height: 1.32; font-size: clamp(.82rem, 1.08vw, 1rem); }
+.map input { accent-color: var(--accent); width: 17px; height: 17px; }
+.map label:has(:checked) { background: var(--green); color: var(--paper); }
+.map label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+.map p { padding: 16px 4px; border-block: 1px solid var(--green); }
+.map p span { margin-inline: 6px; color: var(--accent); }
+.notes { margin-top: 24px; }
+@media (min-width: 701px) and (max-width: 1050px), (max-width: 380px) {
+  .map fieldset { grid-template-columns: repeat(2, 1fr); }
+  .map label:last-child { grid-column: 1 / -1; }
+}

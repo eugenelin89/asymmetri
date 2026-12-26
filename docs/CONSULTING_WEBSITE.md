@@ -7,11 +7,16 @@ Asymmetri offers independent AI consulting to small and midsize businesses. Spor
 | URL | Responsibility |
 | --- | --- |
 | `/` | Offer, lever, business problems, services, interactive examples, experience, engagement, safeguards and contact |
-| `/services` | Five anchored service descriptions, deliverables, examples and email links |
+| `/services` | Three packages with 21 anchored services, deliverables, measures and email links |
 | `/portfolio` | Work, including evidence status, human decisions, limitations and possible applications |
 | `/about` | Founder history, company story, original coaching account and both collections |
 | `/assessment` | Free self-assessment and printable preliminary report |
-| `/get-in-touch` | Email address, copy action, draft link and prompts for a useful first conversation |
+| `/get-in-touch` | Six inquiry topics, draft builder and explicit email or clipboard handoff |
+| `/how-we-use-ai` | Interactive founder responsibilities, inputs, risks and approvals |
+| `/faq` | Twenty questions grouped by decision |
+| `/readiness` | Twenty questions, five areas and printable readiness report |
+| `/resources`, `/resources/[slug]` | Two checklists, manual ROI worksheet and fictional report |
+| `/insights`, `/insights/[slug]`, `/rss.xml` | Category filter, articles and RSS feed |
 
 The existing permanent redirects from `/work` to `/labs` and `/contact` to `/#contact` stay in place. Keep both homepage anchors `services` and `contact`, the legacy Sports hash handler, Projects and Jobs. The offering called Work is a portfolio, never a new division.
 
@@ -19,11 +24,29 @@ Pages use server components, `components/consulting-shell.tsx`, `app/consulting.
 
 ## Updating content
 
-- In `content/site.ts`, edit `consulting.services`. Preserve each ID for incoming links. Include audience, scope, deliverable, example, short summary and the specific next step. The title also supplies the email subject and structured data. The first service is the paid professional review. Distinguish it from both an introductory conversation and the free browser exercise. Publish no pricing without approval.
-- Use `consulting.work` for portfolio entries. The homepage features the first three. Keep a stable ID, status, problem, method, human and AI responsibilities, output, potential use, evidence limit and approved links. The adaptive planning figure belongs to its current ID. For a future verified client example, obtain permission and evidence first, remove identifying details, separate measured outcomes from estimates, add a distinct client section and revise the current no-client disclosure. An employer, anonymized exercise or founder product is never a customer reference.
+- In `content/site.ts`, edit `capabilities` and the services within each group. Preserve each ID for incoming links. Include audience, scope, deliverable, example, short summary, success measure and the specific next step. The title also supplies the email subject and structured data. The first service is the paid professional review. Distinguish it from both an introductory conversation and the free browser exercise. Publish no pricing without approval.
+- Use `consulting.work` for portfolio entries. Choose the four homepage IDs in `consulting.featured`. Check each ID exists and is unique. The service, portfolio and practice illustrations are separate from product screenshots. Keep a stable ID, status, problem, method, human and AI responsibilities, output, potential use, evidence limit and approved links. The adaptive planning figure belongs to its current ID. For a future verified client example, obtain permission and evidence first, remove identifying details, separate measured outcomes from estimates, add a distinct client section and revise the current no-client disclosure. An employer, anonymized exercise or founder product is never a customer reference.
 - `founder` and `about` supply the biography and origin. Confirm the title, location, LinkedIn destination, previous roles, 79 integration projects and 41 institutions with the owner when updating claims. These counts concern past financial systems work only. Keep AI-assisted product development distinct from released Motion features. Reconfirm private project descriptions, service scope and support commitments before expanding them. No testimonials, performance figures or new photographs are assumed.
 - Edit `content/workflows.ts` for the fictional examples and `components/workflow-demo.tsx` for their controls. Keep outcomes illustrative, include a human checkpoint and use invented requests throughout. No live customer system is connected.
 - The shared mailbox comes from `contactEmail` in `content/site.ts`. Changing it also affects existing product and Jobs links. `consulting.emailDraft` adds a fixed subject. Services use their titles. Verify the recipient and subject without sending. Clipboard denial exposes selectable text.
+
+## Insights and local drafts
+
+Use the existing TypeScript content approach. Follow the `Article` type in `lib/insights.ts`. Keep unapproved text in a private JSON array outside the checkout with status `draft`, a unique lowercase hyphenated slug, title, description, author, ISO updated date, category, tags, illustration caption and stages, ordered sections with headings and plain paragraphs, reference titles and URLs, related slugs and service IDs. Use only approved HTTPS sources. No raw HTML is accepted. Reading time rounds up at 200 words per minute.
+
+1. Run `node scripts/review-insights.mjs /path/to/private-drafts.json` and open `http://127.0.0.1:4317/insights`. The default input is `../phase2-review/drafts.json`. Keep the file small enough for a local process environment. Only the development server receives the JSON. Review listings and articles are marked noindex. The homepage, RSS, sitemap and static parameters always use published records alone.
+2. Review evidence, permissions, author voice, links, related topics and dates with the owner. For an approved article, copy its object into `catalogue` in `content/insights.ts`, change status to `published` and add `published` and `updated` dates as YYYY-MM-DD. Use the actual publication date. There is no scheduling. Do not commit any unapproved text, even with draft status.
+3. Check the production build separately. Confirm canonical, social fields, Article data, category filtering, related links, RSS, sitemap and the three newest homepage entries. When no articles are public the homepage shows resources and the feed is empty. A source update does not authorize deployment.
+
+## Readiness and resources
+
+Each of five areas has four equally weighted answers worth 0, 1 or 2. A zero or total below six in either of the final two areas blocks live use. Otherwise 30/40 with at least four in every area suggests a supervised pilot. Below 20 suggests groundwork. Other scores suggest offline practice. Keep `content/readiness.ts`, `lib/readiness.ts` and tests aligned. This is informal guidance. Answers are never included in contact drafts.
+
+Edit `content/resources.json`. Regenerate the four tracked downloads with `python3 scripts/resource-pdfs.py` using a local Python environment with ReportLab. This is an offline authoring tool, independent of both website builds. Check rendering, field labels, arithmetic and the asset manifest. Fields capture values for manual calculation only. The web and PDF versions have no submit action.
+
+## Localization
+
+The consulting shell uses `en-CA`. Keep the current URLs as English canonicals. Review `zh-Hant` copy privately, keyed to the same route, capability and portfolio IDs. Before launch, complete the connected pages, interactive labels, error messages, printable materials, alt text and metadata. Have a fluent reviewer confirm terminology and local business usage. Introduce explicit localized routes and document language, reciprocal hreflang and self-canonicals only for complete page pairs. Add those pages to the sitemap. Check fonts, wrapping, keyboard navigation, mail drafts, print and assessment parity. Add a language switch only when both destinations are ready. Leave product routes and tutorial canonical unchanged.
 
 ## Assessment rules
 

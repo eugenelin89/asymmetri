@@ -70,3 +70,7 @@ spacing, controls and equal division hierarchy hold them together. Orange no
 longer defines the active site. This is an evolution of Asymmetri’s own product
 and evidence vocabulary, not an imitation of another company. See
 [Visual identity](VISUAL_IDENTITY.md) for tokens and accessible use.
+
+## Consulting, engineering and operations
+
+The three offers help an owner choose, build and maintain a useful system. Distinguish a free online assessment, a free 30-minute conversation, a paid professional assessment and separately scoped implementation or ongoing help. Attribute historical project counts to previous employment. Use founder work and clearly fictional demonstrations until client evidence and publication permission exist.

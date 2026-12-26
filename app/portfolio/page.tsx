@@ -32,6 +32,19 @@ export default function Portfolio() {
       <div>
         <p className={s.eyebrow}>{item.status}</p>
         <h2>{item.title}</h2><p>{item.problem}</p>
+        {item.id === "systems" && <figure className={s.loop}>
+          <figcaption>Illustrative maintenance check</figcaption>
+          <ol>{["Start the scheduled check", "Read the backup log", "Flag a missing copy", "Summarize the likely cause", "Owner reviews the evidence", "Operator runs the approved correction", "Verify the new copy with a test restore"].map(step => <li key={step}>{step}</li>)}</ol>
+        </figure>}
+        {item.id === "briefing" && <figure className={s.loop}>
+          <figcaption>08:00 · Fictional morning brief</figcaption>
+          <ol>
+            <li>09:30 · Supplier asks, “Can we deliver Friday?” Check the loading calendar before sending the draft.</li>
+            <li>11:00 · Estimate review overlaps a site visit. Approve a proposed move to 14:00.</li>
+            <li>16:00 · Tender closes tomorrow. Confirm eligibility before assigning a bid.</li>
+          </ol>
+          <p>Waiting for approval. No messages sent or bookings changed.</p>
+        </figure>}
         {item.id === "adaptive-planning" && <FeedbackLoop />}
         {item.links.length > 0 && <div className={s.actions}>{item.links.map(link =>
           <a className={s.textLink} key={link.href} href={link.href}>{link.label} ↗</a>

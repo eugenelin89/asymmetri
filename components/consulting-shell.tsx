@@ -4,7 +4,7 @@ import { consulting, jobs, site, divisions } from "@/content/site";
 import styles from "@/app/consulting.module.css";
 
 const nav = consulting.navigation;
-type Current = keyof typeof nav | "jobs";
+type Current = keyof typeof nav | keyof typeof consulting.explore | "jobs";
 
 export function ConsultingHeader({ current }: { current?: Current }) {
   return <header className={styles.header}>
@@ -27,7 +27,8 @@ export function ConsultingFooter() {
     <Link prefetch={false} className={styles.footerBrand} href="/">asymmetri.co</Link>
     <p>Metro Vancouver, BC</p>
     <div>
-      <a href={nav.projects.href}>{nav.projects.label}</a>
+      {Object.values(consulting.explore).map(item => <a key={item.href} href={item.href}>{item.label}</a>)}
+      <a href="/motion">Motion</a>
       <a href={divisions.sports.path}>Sports</a>
       <a href={divisions.labs.path}>Labs</a>
       <a href={jobs.href}>{jobs.label}</a>
@@ -37,7 +38,7 @@ export function ConsultingFooter() {
 }
 
 export function ConsultingPage({ current, children }: { current: Current; children: ReactNode }) {
-  return <div className={styles.page}>
+  return <div lang="en-CA" className={styles.page}>
     <ConsultingHeader current={current} />
     <main id="main-content" tabIndex={-1} className={styles.inner}>{children}</main>
     <ConsultingFooter />
@@ -47,6 +48,6 @@ export function ConsultingPage({ current, children }: { current: Current; childr
 export function ContactActions() {
   return <div className={styles.actions}>
     <a className={styles.button} href={nav.assessment.href}>Take the free AI assessment</a>
-    <a className={styles.textLink} href={nav.contact.href}>Contact Eugene <span aria-hidden="true">→</span></a>
+    <a className={styles.textLink} href={nav.contact.href}>Request a free consultation <span aria-hidden="true">→</span></a>
   </div>;
 }

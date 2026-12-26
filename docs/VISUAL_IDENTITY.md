@@ -114,3 +114,7 @@ thin rules and native anchors. Breadcrumbs show Labs, BotSquad, Research and the
 current project; Ask branches directly from BotSquad. Current area links use bold
 text plus a thicker underline. Research/Ask overview cards stack below 700px.
 No new imagery, font, animation or design system accompanies this hierarchy.
+
+## Consulting extensions
+
+Use the consulting palette and local type for founder figures, disclosure lists, diagrams and downloadable field guides. Preserve the distinction between an illustrative workflow and product evidence. Show scores and selection states in words or native controls alongside colour. The role diagram connects a single named decision maker to responsibilities. It does not portray a staff roster.

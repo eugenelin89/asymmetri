@@ -1,0 +1,17 @@
+.story { max-width: 1100px; margin: auto; }
+.story figure { background: #e8ede6; padding: clamp(20px, 4vw, 52px); }
+.story ol { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.story li { display: flex; align-items: center; gap: 16px; font: 1.6rem/1.25 var(--serif); }
+.story li + li::before { content: "→"; color: var(--accent); }
+.story figcaption { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 26px; }
+.body { margin-top: 54px; display: grid; grid-template-columns: 1fr 3fr; gap: 8%; }
+.body section { margin-bottom: 46px; scroll-margin-top: 22px; }
+.body h2 { font-size: clamp(2rem, 3.2vw, 3rem); margin-bottom: 18px; }
+.body p { font: 1.24rem/1.7 var(--serif); margin-bottom: 1.1em; }
+.body nav a, .body > div > a { display: block; min-height: 44px; padding-block: 10px; text-decoration: underline; }
+@media (max-width: 760px) {
+  .body, .story ol { display: block; }
+  .body nav { margin-bottom: 32px; }
+  .story li { flex-direction: column; gap: 4px; }
+  .story li + li::before { content: "↓"; }
+}

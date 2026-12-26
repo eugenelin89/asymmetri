@@ -21,10 +21,16 @@ export default function AboutPage() {
       </div>
     </div>
     <section className={s.detail}>
-      <div><p className={s.eyebrow}>Previous employment</p><h2>Before Asymmetri</h2>
+      <div><p className={s.eyebrow}>Previous employment</p><h2>Before Asymmetri</h2><p>My technology career began in {founder.facts[2][0]}.</p>
         <p>These roles are part of my professional history. The project counts refer to financial systems integration. No consulting client relationship or endorsement is implied.</p>
       </div>
-      <dl>{founder.career.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
+      <dl className={s.timeline}>{founder.career.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
+    </section>
+    <section className={s.detail}>
+      <div><p className={s.eyebrow}>My practice today</p><h2>Who fixes it on Monday?</h2></div>
+      <div><p>AI helps me draft code, explore alternatives and write tests. That makes it practical for one engineer to try an idea with a small business before asking the owner to commit to a larger build.</p>
+        <p>My work includes the part after launch. You should know where your data goes, who can change a decision and how to get back to the old process. I want the person on duty on Monday to be able to tell whether the system is working and what to do if it stops.</p>
+        <a className={s.textLink} href={consulting.explore.practice.href}>How I use AI →</a></div>
     </section>
     <section className={s.detail}>
       <div><p className={s.eyebrow}>Where it began</p><h2>{about.headline}</h2></div>

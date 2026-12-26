@@ -68,7 +68,7 @@ npm run dev:next
 
 Do not run both servers on the same port.
 
-For the [consulting site](CONSULTING_WEBSITE.md), run `npm run dev:next -- --webpack --hostname 127.0.0.1 --port 4317` and visit `http://127.0.0.1:4317/assessment`. No keys or integrations are needed.
+For the [consulting site](CONSULTING_WEBSITE.md), run `npm run dev:next -- --webpack --hostname 127.0.0.1 --port 4317` and visit `http://127.0.0.1:4317/assessment`. No keys or integrations are needed. For draft-only article review, stop the regular development server and run `node scripts/review-insights.mjs /path/to/private-drafts.json` on the same port. It binds to loopback. Restart it after editing the private file. See the [publishing guide](CONSULTING_WEBSITE.md#insights-and-local-drafts) for the format. Never pass private drafts to a hosted build.
 
 ## Common commands
 

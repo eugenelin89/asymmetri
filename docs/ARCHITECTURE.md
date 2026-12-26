@@ -2,7 +2,7 @@
 
 ## Consulting and independent projects
 
-The [consulting guide](CONSULTING_WEBSITE.md) maps the editorial pages, data and assessment rules. Server-rendered pages share `components/consulting-shell.tsx` and `app/consulting.module.css` with Projects and Jobs. Client components handle the workflow demonstrations, copying, legacy hash migration and in-memory questionnaire. No provider, persistent state or new endpoint is involved. The consulting navigation in `content/site.ts` supplies sitemap links. The independent directory keeps all product destinations and robots policies.
+The [consulting guide](CONSULTING_WEBSITE.md) maps the editorial pages, data and assessment rules. Server-rendered pages share `components/consulting-shell.tsx` and `app/consulting.module.css` with Projects and Jobs. Client components handle the workflow demonstrations, copying, legacy hash migration, email preparation, article filtering, role selection and in-memory questionnaires. The only new endpoint is the static RSS feed. No provider or persistent state is involved. The consulting navigation and secondary links in `content/site.ts`, published articles and resource records supply sitemap links. The application never reads a private file at runtime. A local review launcher passes drafts to the Next development process only. The independent directory keeps all product destinations and robots policies.
 
 ## Overview
 
@@ -30,6 +30,10 @@ The `app/court-damage/play` route owns the server-rendered page, its scoped styl
 | `/services` | Consulting services and Service structured data |
 | `/portfolio` | Founder work, demonstrations and experiments |
 | `/assessment` | Client-side questionnaire using `lib/assessment.ts` |
+| `/readiness` | Separate control checks and scoring in `lib/readiness.ts` |
+| `/how-we-use-ai`, `/faq` | Role explorer and grouped disclosures |
+| `/insights`, `/insights/[slug]`, `/rss.xml` | Server catalogue, article metadata, static feed and published-only sitemap |
+| `/resources`, `/resources/[slug]` | Four static guides from the same JSON used by the offline PDF generator |
 | `/get-in-touch` | Email guide and clipboard fallback |
 | `/jobs` | `app/jobs/page.tsx` renders the partnership posting and email link on the server |
 | `/projects` | `app/projects/page.tsx` lists independent projects and resources |

@@ -1,6 +1,6 @@
 # Asymmetri
 
-Asymmetri.co introduces practical AI consulting for small and midsize businesses: strategy, workflow automation, custom tools and team handover. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio and private browser-based self-assessment. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
+Asymmetri.co introduces practical AI consulting for small and midsize businesses: consulting, engineering and ongoing operations. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio, publishing workflow and two private browser-based self-assessments. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
 
 [Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
 
@@ -49,7 +49,12 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | Route | Purpose |
 | --- | --- |
 | `/` | AI consulting for small and midsize businesses |
-| `/services` | Paid assessment, assistant setup, automation, applications and training |
+| `/services` | AI consulting, engineering and operations |
+| `/readiness` | Implementation readiness across five dimensions |
+| `/how-we-use-ai` | Nine AI-assisted founder responsibilities |
+| `/insights`, `/insights/[slug]`, `/rss.xml` | Articles and RSS feed |
+| `/resources`, `/resources/[slug]` | Web guides and PDF downloads |
+| `/faq` | Questions about working with Asymmetri |
 | `/portfolio` | Work and evidence limits |
 | `/assessment` | Free self-assessment and printable report |
 | `/get-in-touch` | Email Eugene about a process |

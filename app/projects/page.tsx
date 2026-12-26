@@ -19,7 +19,7 @@ export default function ProjectsPage() {
       <nav className={styles.directoryNav} aria-label="Directory sections">{pageDirectory.map((group, index) => <a key={group.title} href={`#collection-${index}`}>{group.title}</a>)}</nav>
       {pageDirectory.map((group, index) => <section className={styles.directoryGroup} id={`collection-${index}`} key={group.title} aria-labelledby={`heading-${index}`}>
         <div><h2 id={`heading-${index}`}>{group.title}</h2><p>{group.description}</p></div>
-        <div>{group.pages.map(page => <article key={page.href} className={styles.directoryEntry}><h3><a href={page.href}>{page.title}</a></h3><p>{page.description}</p>{page.links.length > 0 && <nav aria-label={`${page.title} resources`}>{page.links.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}</nav>}</article>)}</div>
+        <div>{group.pages.map(page => <article key={page.href} className={styles.directoryEntry}><h3><a href={page.href}>{page.title}</a></h3>{page.description && <p>{page.description}</p>}{page.links.length > 0 && <nav aria-label={`${page.title} resources`}>{page.links.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}</nav>}</article>)}</div>
       </section>)}
     </main><ConsultingFooter />
   </div>;

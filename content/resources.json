@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "opportunities",
+    "title": "Small Business AI Opportunity Checklist",
+    "description": "Mark the tasks that slow down a typical week. Pick one you can measure and check safely.",
+    "type": "checklist",
+    "rows": [
+      ["Repetitive work", "Do staff repeat the same sequence for each order? Write down the rule and one exception before considering automation."],
+      ["Manual data entry", "Is a detail typed into two places? Check whether one system can export the approved fields to the other."],
+      ["Customer communication", "Do similar questions recur? Compare a standard reply with an AI draft that a staff member checks."],
+      ["Scheduling", "Do bookings require several messages? Try a shared availability view and keep confirmation with the coordinator."],
+      ["Document processing", "Does someone open every attachment to find a date or amount? Test extraction on invented files, including a missing field."],
+      ["Reporting", "Is a spreadsheet rebuilt each week? Identify the source totals and a way to flag a mismatch."],
+      ["Knowledge retrieval", "Do staff need one colleague to find the current procedure? Name the person who can approve a single reference copy."],
+      ["System maintenance", "Does someone check every backup by hand? Define the evidence of a successful run and who follows up on exceptions."]
+    ],
+    "next": "Record frequency, minutes per case and the cost of a mistake. Try the simplest fix on one routine case and one exception.",
+    "notes": "First task, reviewer and baseline"
+  },
+  {
+    "slug": "implementation",
+    "title": "AI Implementation Readiness Checklist",
+    "description": "Tick a line only when you can show the evidence. Assign an owner to each gap before using live data.",
+    "type": "checklist",
+    "rows": [
+      ["Business objective", "Name one decision, the current result and the threshold for continuing the trial."],
+      ["Existing applications", "List each tool, the approved connection and the person who controls it."],
+      ["Data availability", "Gather fictional examples of ordinary, missing and conflicting information."],
+      ["Privacy", "Document what leaves the business, where it goes and when it is deleted."],
+      ["Permissions", "Confirm who can read, edit, approve and revoke access. Test a denied action."],
+      ["Staff responsibilities", "Name an operator, an alternate and the person who can pause the trial."],
+      ["Testing", "Record expected results before the test. Include an exception and a rejected draft."],
+      ["Backup and recovery", "Demonstrate a safe restore and practise returning to the manual process."],
+      ["Cost management", "Set a spending limit and include staff time for checking and correcting work."],
+      ["Ongoing support", "Agree on review dates, failure alerts, escalation and a handover procedure."]
+    ],
+    "next": "Keep the pilot offline with fictional inputs while privacy, access or recovery questions remain open.",
+    "notes": "Most important gap, owner and review date"
+  },
+  {
+    "slug": "roi",
+    "title": "AI Project ROI Worksheet",
+    "description": "Use one typical month and Canadian dollars. Fill in your own figures, then repeat with lower volume and more corrections.",
+    "type": "worksheet",
+    "rows": [
+      ["A   Cases per month", "Count how often the task occurs."],
+      ["B   Current minutes per case", "Include follow-up and rework."],
+      ["C   Minutes removed per case", "Estimate the work eliminated, up to B."],
+      ["D   New minutes per case", "Include review, corrections and exceptions."],
+      ["E   Labour cost per hour", "Use a consistent cost for staff time."],
+      ["F   Net hours recovered", "A × (C - D) ÷ 60. A negative result means extra work."],
+      ["G   Value of capacity", "F × E. Identify work those hours could support."],
+      ["H   Implementation cost", "Include setup, testing, training and migration."],
+      ["I   Monthly operating cost", "Include subscriptions, usage and support."],
+      ["J   Monthly cash expense avoided", "Count only spending that will actually stop."],
+      ["K   Monthly net cash benefit", "J - I. Never add G to this figure."],
+      ["L   Payback in months", "H ÷ K if K is positive. Otherwise there is no cash payback."],
+      ["M   First-year cash ROI (%)", "If H is positive, calculate 100 × (12 × K - H) ÷ H."]
+    ],
+    "next": "Recovered capacity is not cash savings. For example, freeing five hours with no change to payroll or other spending leaves J at $0. Record any new cash outlay in I.",
+    "notes": "Assumptions to verify before a pilot"
+  },
+  {
+    "slug": "sample-report",
+    "title": "Sample AI Opportunity Assessment Report",
+    "description": "Fictional exercise · Alder Bench Repairs. All figures, observations and costs are invented for this example. This is neither a client result nor a quote.",
+    "type": "report",
+    "rows": [
+      ["Executive summary", "Test a structured intake checklist before buying an AI tool. The shop needs complete repair requests before it can prepare estimates."],
+      ["Current workflow", "A coordinator reads email, copies the model and fault into a sheet and asks for missing details. A technician checks the sheet before quoting."],
+      ["Observed problems", "Free-form requests omit the model. Follow-ups can be entered twice. Nobody checks the queue when the coordinator is away."],
+      ["Business impact", "Assume 120 requests a month at 10 minutes each, including follow-up. That is 20 staff hours. The cost of delayed quotes is unknown."],
+      ["Proposed solution", "Use required fields and a shared queue. Assign a backup reviewer. Only test AI for drafting clarification questions on incomplete messages."],
+      ["Options and costs", "Option A uses existing forms and four hours of setup at $30 per hour ($120). Option B adds eight setup hours ($240) and an estimated $40 per month for a drafting tool. All amounts are illustrative CAD."],
+      ["Risks and assumptions", "Assume the existing plan supports forms. Incorrect model numbers could lead to bad quotes. Keep source messages, restrict access and require staff approval."],
+      ["Potential benefit", "If handling falls to seven minutes including review, six hours per month become available. At $30 per hour that is $180 of capacity. Payroll may stay unchanged."],
+      ["First pilot", "Have both reviewers process 20 fictional requests using the old method and Option A. Include duplicates and incomplete messages. Alternate the order of methods."],
+      ["Success criteria", "Aim for an average of seven minutes or less, no duplicate quotes and all missing models flagged. Stop on any unapproved send. Review errors before testing Option B."]
+    ],
+    "next": "Decision for the owner · Keep the checklist if it meets the criteria. Test drafting only if unanswered requests still justify the added cost.",
+    "notes": ""
+  }
+]

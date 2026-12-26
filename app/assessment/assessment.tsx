@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { frequency, questions } from "@/content/assessment";
 import { recommend, type Answers, type Frequencies } from "@/lib/assessment";
@@ -118,6 +119,7 @@ export function Assessment({ email, draft }: Contact) {
         <p className={s.eyebrow}>Free online self-assessment</p>
         <h1>Find your AI <em>opportunities.</em></h1>
         <p>Answer eight questions for a shortlist of practical changes and a first trial. No contact information required.</p>
+        <p>Already have a project in mind? <Link prefetch={false} href="/readiness">Check your readiness</Link>.</p>
         <p className={a.privacy}>Answers stay in this page’s memory. We don’t save or send them. Restart or reload to clear them.</p>
       </div>
       <div key={q.key} ref={question} className={a.form}>

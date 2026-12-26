@@ -1,0 +1,46 @@
+export const categories = [
+  "Practical AI", "Business Automation", "AI Engineering", "AI Operations",
+  "Small Business Technology", "AI Experiments", "Founder Notes",
+] as const;
+
+export type Article = {
+  slug: string;
+  title: string;
+  description: string;
+  author: string;
+  updated: string;
+  category: typeof categories[number];
+  tags: string[];
+  illustration: { caption: string; stages: string[] };
+  sections: { heading: string; paragraphs: string[] }[];
+  sources: { title: string; url: string }[];
+  related: string[];
+  services: string[];
+} & ({ status: "draft" } | { status: "published"; published: string });
+
+export function publishedOnly(items: Article[]) {
+  return items.filter(item => item.status === "published")
+    .sort((a, b) => b.published.localeCompare(a.published));
+}
+
+export function readingTime(article: Article) {
+  const words = article.sections.flatMap(part => part.paragraphs).join(" ").trim().split(/\s+/);
+  return Math.max(1, Math.ceil(words.length / 200));
+}
+
+function xml(value: string) {
+  return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+}
+
+export function rss(items: Article[], base: string) {
+  const entries = publishedOnly(items).map(item => {
+    const url = xml(`${base}/insights/${item.slug}`);
+    return `<item><title>${xml(item.title)}</title><link>${url}</link><guid>${url}</guid>
+      <description>${xml(item.description)}</description><category>${xml(item.category)}</category>
+      <pubDate>${new Date(item.published).toUTCString()}</pubDate></item>`;
+  });
+  return `<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0"><channel><title>Asymmetri Insights</title><link>${xml(base)}/insights</link>
+    <description>Practical AI and engineering for small businesses.</description>
+    <language>en-CA</language>${entries.join("\n")}</channel></rss>`;
+}
