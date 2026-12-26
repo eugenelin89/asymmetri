@@ -32,6 +32,8 @@ Pages use server components, `components/consulting-shell.tsx`, `app/consulting.
 
 ## Insights and local drafts
 
+The first three articles were approved for publication on December 26, 2026. Their canonical slugs are `n8n-or-python`, `maintaining-computer-systems` and `long-term-engineering-projects`. The homepage, index, related links, FAQ, RSS and sitemap use the published catalogue. Keep the original publication date on later revisions and change the updated date. The preview skips private copies of published slugs.
+
 Use the existing TypeScript content approach. Follow the `Article` type in `lib/insights.ts`. Keep unapproved text in a private JSON array outside the checkout with status `draft`, a unique lowercase hyphenated slug, title, description, author, ISO updated date, category, tags, illustration caption and stages, ordered sections with headings and plain paragraphs, reference titles and URLs, related slugs and service IDs. Use only approved HTTPS sources. No raw HTML is accepted. Reading time rounds up at 200 words per minute.
 
 1. Run `node scripts/review-insights.mjs /path/to/private-drafts.json` and open `http://127.0.0.1:4317/insights`. The default input is `../phase2-review/drafts.json`. Keep the file small enough for a local process environment. Only the development server receives the JSON. Review listings and articles are marked noindex. The homepage, RSS, sitemap and static parameters always use published records alone.
