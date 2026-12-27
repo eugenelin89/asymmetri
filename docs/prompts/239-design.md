@@ -63,3 +63,13 @@ Record the workforce consulting brief and release checks
 ## Lessons learned
 
 Measure actual disk allocation across hard-linked recoveries. Keep demonstration outcomes distinct from verified evidence and test which decisions a control can change.
+
+## Release and cleanup follow-up
+
+The [Linux workflow](https://github.com/eugenelin89/asymmetri/actions/runs/52079001286) passed for the journal commit. Verified the package, Linux version, source, build, independent dependencies, 820 public files and prior static content. The private candidate passed 49 routes. Activated at 08:25 UTC after pausing maintenance and verifying the previous release. Production loopback and both public domains passed 49 routes including Project One. Both homepage journeys passed at all three requested widths in Brave on both domains. Protected text and 24 tutorial image digests matched. A public Court Damage match and Rematch passed.
+
+The independent rollback startup waited for RAM headroom. A bounded website-only cold-memory reclaim preceded the successful 48-route test. No persistent setting changed. Maintenance resumed, all peers and private storage identities matched, and the new service had no restarts or warnings.
+
+Locally removed inactive dependencies, generated Next and Vinext outputs, downloads and browser scratch. Free space rose by 1,477,206,016 and 565,432,320 bytes in those cleanup windows. Final free space was 68,382,871,552 bytes. Server compression recovered a net 485,838,848 bytes across the archival window. Removing the inactive transfer recovered 5,685,248 more. Final server free space was 6,687,469,568 bytes. Rechecked the active and rollback identities, archive digests, both sites and peer services. Preserve all retained recoveries and recheck staging headroom before the next full release. Exact recovery details and screenshots stay private.
+
+Documentation follow-up 84f386670a20564dae452a46ef0547fea7491df4 records the public release status.
