@@ -1521,3 +1521,7 @@ Four original one-page US Letter documents (612 × 792 pt) come from `content/re
 | `/resources/sample-report.pdf` | Fictional repair shop assessment and pilot | Read-only example |
 
 The original Motion illustration on the consulting homepage uses a 360 × 148 inline SVG with the description “Illustration of a video timeline with two selected frames aligned side by side for review”. The role explorer uses responsive HTML, labelled native radios and decorative connector lines (300 × 42 viewBoxes). Portfolio examples and article stage diagrams use original semantic text, without image files or fixed dimensions. All are explanatory illustrations. No athlete, client, employer or third-party work appears. Consulting pages reuse the original social PNG with the corresponding page title as alt text. No existing public asset was replaced.
+
+## Homepage founder example · December 27, 2026
+
+Removed the original 360 × 148 inline timeline described above. The founder section reuses the approved 1024 × 1024 `public/brand/motion-pitcher.png` app icon documented above. Next Image displays it at 56 × 56 CSS pixels with rounded corners. Its empty alt text avoids repeating the adjacent product name. The original file and rights are unchanged. The comparison link opens the existing authorized tutorial step. No athlete media was added to the homepage.

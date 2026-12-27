@@ -1,9 +1,10 @@
 import { published } from "@/content/insights";
 import type { Viewport } from "next";
+import Image from "next/image";
 import { LegacyHomeFragments } from "@/components/legacy-home-fragments";
 import { WorkflowDemo } from "@/components/workflow-demo";
 import { ConsultingHeader, ConsultingFooter, ContactActions } from "@/components/consulting-shell";
-import { capabilities, consulting, site } from "@/content/site";
+import { capabilities, consulting, motion, site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./consulting.module.css";
 
@@ -91,23 +92,14 @@ export default function HomePage() {
         <WorkflowDemo />
       </section>
       <section className={styles.split} aria-labelledby="experience">
-        <div><p className={styles.eyebrow}>Selected work</p><h2 id="experience">Meet <em>{consulting.founder.name}.</em></h2>
-          <p>I’m an independent consultant in Metro Vancouver. I’ve connected financial systems, worked on conversational AI and built an iPhone app from an idea I had while coaching baseball.</p>
+        <div><p className={styles.eyebrow}>About the founder</p><h2 id="experience">Meet <em>{consulting.founder.name}.</em></h2>
+          <p>{consulting.founder.introduction}</p>
           <a className={styles.textLink} href={nav.about.href}>More about Eugene →</a>
-          <figure className={styles.loop}>
-            <figcaption>From a recording to a comparison</figcaption>
-            <svg viewBox="0 0 360 148" role="img" aria-label="Illustration of a video timeline with two selected frames aligned side by side for review">
-              <path d="M10 18H350M65 18V43H92V58M231 18V43H269V58" stroke="currentColor" fill="none" />
-              {[65, 231].map(x => <circle key={x} cx={x} cy="18" r="6" fill="var(--accent)" />)}
-              {[18, 195].map((x, i) => <g transform={`translate(${x} 58)`} key={x}>
-                <rect width="147" height="78" fill="var(--green)" />
-                <path d="M12 60H135M74 10V70" stroke="var(--paper)" opacity=".4" strokeDasharray="3 4" />
-                <path d={i ? "M20 53Q70 4 125 36" : "M20 53Q70 18 125 48"} stroke="var(--paper)" fill="none" />
-                <circle cx="125" cy={i ? 36 : 48} r="5" fill="var(--paper)" />
-              </g>)}
-            </svg>
-            <p>Illustration only · Motion video review</p>
-          </figure>
+          <div className={styles.motionExample}>
+            <h3><Image src={motion.icon.src} alt="" width={56} height={56} />{motion.name}</h3>
+            <p>{consulting.pitchComparison.description}</p>
+            <a className={styles.textLink} href={consulting.pitchComparison.href}>{consulting.pitchComparison.label} →</a>
+          </div>
         </div>
         <div>
           <p className={styles.eyebrow}>Independent projects</p>

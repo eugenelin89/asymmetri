@@ -1756,6 +1756,7 @@ export const openMP3 = {
 /** Consulting shares the company mailbox. Legacy /work and /contact remain redirects. */
 const founder = {
   name: "Eugene Lin",
+  introduction: "I’m an independent consultant in Metro Vancouver. Over the course of my career, I’ve built a wide range of applications, integrated financial systems and worked on conversational AI.",
   title: "Applied AI and Systems Integration Consultant",
   location: "Metro Vancouver, British Columbia, Canada",
   linkedIn: "https://www.linkedin.com/in/eugenelin89/",
@@ -2032,6 +2033,11 @@ export const capabilities = [
 
 export const consulting = {
   founder,
+  pitchComparison: {
+    description: "Coaching baseball gave me the idea for Motion, one of the apps I’ve built. I use it on my iPhone to mark the moment the pitcher’s front foot lands in each of two videos. Motion shows those frames side by side.",
+    label: "See two pitches side by side",
+    href: "/tutorial#compare-frames",
+  },
   projects,
   navigation: {
     services: { label: "Services", href: "/services" },
