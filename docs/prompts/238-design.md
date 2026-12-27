@@ -42,7 +42,13 @@ Five files changed with 24 insertions and 17 deletions in the implementation.
 
 ## Verification
 
-Started from clean synchronized main and checked storage and existing worktrees. TypeScript, lint, 12 consulting and assessment tests, 572 prebuild tests, both builds, dependency audit and whitespace checks passed. An existing tutorial lint warning remains. This record identifies the candidate. Record activation, recovery and cleanup after verification.
+Started from clean synchronized main and checked storage and existing worktrees. TypeScript, lint, 12 consulting and assessment tests, 572 prebuild tests, both builds, dependency audit and whitespace checks passed. An existing tutorial lint warning remains. The Linux package passed exact source, digest and version checks. Corrected a provisioned asset folder in staging and verified all 820 public files before switching traffic. Release a8b98eb activated at 05:23:54 UTC. Both hosts, candidate, active service and independently started rollback passed 48 routes each. Checked protected Motion content before and after. Brave verified keyboard focus, the pitch comparison link and original image at 320, 390, 768 and 1440 CSS pixels, and completed the game and Rematch checks. Post-cleanup service, maintenance, public site, archive and peer checks passed.
+
+## Cleanup audit
+
+The Mac started with 68,198,469,632 bytes free. Inactive dependencies, production outputs, transport archives and test scratch were reproducible. Their removal increased free space from 65,972,289,536 to 67,668,619,264 bytes, a measured gain of 1,696,329,728. The two existing clean Court worktrees were unrelated and retained.
+
+Production started with 6,634,356,736 bytes free. Automatic review rejected a local recovery export due to potential sensitive data. Nothing was exported. Two clean, inactive older runtimes were losslessly archived on the host. Gzip, SHA-256 and full archive comparisons passed before retiring the expanded duplicates. Net available space increased by 433,070,080 bytes across archival. Transfer cleanup recovered 5,476,352 more. Final free space was 6,638,776,320 bytes. The serving runtime, independently verified rollback, older recovery data and private stores remain. Allow more capacity for another release. No disposable task files remain. The private receipt records identities, locations and recovery steps.
 
 ## Repository state after implementation commit
 
@@ -51,6 +57,7 @@ Clean main one commit ahead of origin/main.
 ## Implementation commits
 
 - 8a4224780d02d052205e15b81f012f9ba1dd884d — Introduce Eugene’s wider app experience and explain Motion with a real pitch comparison
+- dff1ccdc74ed8feaaaa04736ee37010de0df6c28 — Record the deployed founder update and verified recovery copies (documentation only)
 
 ## Archive commit
 
