@@ -1,5 +1,9 @@
 # Asymmetri brand strategy
 
+## AI Workforce Consulting & Engineering
+
+Lead with a missed task, the proposed work and the decision a person keeps. Use Project One as a proposed internal pilot. Keep measured findings distinct from demonstrations and from the founder’s employment history. Preserve the consulting identity, Sports and Labs.
+
 ## Consulting front door (December 11, 2026)
 
 The owner repositioned the root domain as AI consulting for small and midsize businesses. “Small team. Unfair advantage.” expresses strategic asymmetry: better choices and useful tools can let smaller businesses compete with larger ones. Copy stays practical and avoids literal warfare, inflated claims and invented client evidence. Strategy, implementation and handover form the offer. The independent `/projects` directory retains access to every existing public product and collection. Prior hierarchy and voice rules below continue to describe those unchanged subpages.

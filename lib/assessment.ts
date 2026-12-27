@@ -2,7 +2,7 @@ import type { frequency, questions } from "../content/assessment";
 
 type Question = typeof questions[number];
 export type Answers = { [Q in Question as Q["key"]]: (keyof Q["choices"] & string)[] };
-type Task = Exclude<Answers["tasks"][number], "none">;
+export type Task = Exclude<Answers["tasks"][number], "none">;
 export type Frequencies = Partial<Record<Task, keyof typeof frequency>>;
 
 type Idea = {
@@ -103,6 +103,29 @@ const ideas: Idea[] = [
   },
 ];
 
+const roleEvidence: Record<Task, [input: string, measure: string]> = {
+  email: ["A fictional inbox and approved replies", "Urgent messages missed by closing time"],
+  leads: ["Sample inquiries and the team roster", "Inquiries without an owner at closing time"],
+  support: ["A customer question and current policy", "Drafts needing factual corrections"],
+  documents: ["A sample application and checklist", "Missing items overlooked on the first pass"],
+  knowledge: ["A staff question and the current handbook", "Answers without a valid source"],
+  reports: ["A sample export and last week’s report template", "Incorrect totals at review"],
+  scheduling: ["Sample availability and appointment requests", "Conflicts left in the proposed schedule"],
+  projects: ["A list of open tasks and due dates", "Overdue tasks missed at review"],
+  training: ["An approved procedure and practice examples", "Steps a trainee misses in a practice run"],
+};
+
+export function roleCard(task: Task) {
+  const [input, measure] = roleEvidence[task];
+  const { title, action, approval } = ideas.find(item => item.id === task)!;
+  return { title, input, action, approval, measure };
+}
+
+export function toggleTask(tasks: Task[], task: Task) {
+  if (tasks.includes(task)) return tasks.filter(item => item !== task);
+  return tasks.length < 3 ? [...tasks, task] : tasks;
+}
+
 const simpleIdeas = [
   ["Observe one working week", "Note repeated steps and rough time spent without recording case details.", "The person doing the work confirms which steps recur."],
   ["Simplify a checklist", "Remove one duplicate step or add a missing question to an existing template.", "The process owner checks that required steps remain."],
@@ -138,11 +161,13 @@ export function recommend(answers: Answers, frequencies: Frequencies) {
         return { ...item, reason };
       });
 
+  const manual = ["sensitive", "impact"].includes(review) || tasks.every(task => task !== "none" && frequencies[task] === "occasional");
   const guardrail = cautious
     ? "Additional review required. Use only fictional examples. Before using real information, confirm permissions, data handling and retention with the responsible person. Keep all consequential decisions with a human reviewer."
     : "Start with fictional examples. Confirm permissions and keep a person in charge of decisions and outgoing messages.";
   const pilot = minimal
     ? "Hold off on buying automation. Try one checklist change for a week and check whether the problem still warrants attention."
+    : manual ? "Keep this work manual for now. Review one case with the person responsible and test a simple rule or checklist with fictional information before considering AI."
     : `Try “${opportunities[0].title}” with two fictional cases. Use ${ranked[0].sample}. ${answers.adoption[0] === "connected" || answers.adoption[0] === "regular"
       ? "Compare the drafts with your current approach in a separate test." : "Start manually with a template before connecting any tools."}`;
   const next = `${answers.size[0] === "solo" ? "Review the work yourself" : "Name one team member to review the trial"}. Compare time, errors and corrections with the current process. Stop if a critical error slips through. Decide whether to keep, change or drop the trial.`;

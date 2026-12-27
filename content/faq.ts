@@ -1,5 +1,6 @@
 export const questions = [
   ["Choosing a first project", [
+    ["What is an AI workforce? Is one role enough?", "It’s a way to give software a specific job, such as drafting replies, with clear limits and a person who checks the work. One assistant may cover the step that slows you down. Add another only if a different task needs its own instructions or permissions."],
     ["What does an AI consultant actually do?", "I walk through a real task with the person who does it, find where time or information is lost and compare options. A paid review gives you a written recommendation and a way to test it."],
     ["Can AI help a business with fewer than five employees?", "Yes. A solo realtor, for instance, could review draft follow-ups after a showing. If inquiries are infrequent, a reminder and a reusable email may be enough."],
     ["How do I know whether AI is worth the investment?", "Measure time, mistakes and missed work today. In a trial, count review, corrections and software costs too. Time you can use elsewhere only becomes cash savings if an expense actually falls."],
@@ -15,11 +16,11 @@ export const questions = [
   ]],
   ["Control and handover", [
     ["Can I use AI without sharing confidential information?", "Start with invented examples or public documents. Before using real records, check where information goes, who can see it and how long it is retained. Keep sensitive steps manual if necessary."],
-    ["What happens when AI makes a mistake?", "Route uncertain cases to a person. Keep the original, correct the output and add the example to future checks. Pause the workflow if mistakes could cause harm."],
+    ["What happens when AI makes a mistake?", "Your named reviewer decides what goes out and takes responsibility for correcting mistakes. Keep the original, pause risky work and add the missed case to future tests. Agree in advance who handles technical faults."],
     ["Can employees approve actions before execution?", "Yes. A pilot can prepare drafts or proposed updates and wait for an authorized person. Test that a rejected item stays unsent."],
     ["Who owns the software and business data?", "Clarify ownership, access, licences, export rights and deletion terms in writing before work begins. Custom code and third-party services can have different terms."],
     ["Will I become dependent on Asymmetri?", "Ask for accounts your business controls, portable exports and a handover exercise. Identify any work that will still require specialist help."],
-    ["What happens if I discontinue support?", "Agree on an exit plan covering credentials, documentation, recurring subscriptions and who takes over alerts. The details depend on the agreed support scope."],
+    ["What happens if I discontinue support?", "Agree on a handover date. Transfer documentation and alerts, review subscriptions and test the manual fallback. Your administrator can disconnect the integration, revoke access for the assistant and consultant, and verify that scheduled jobs have stopped."],
     ["Can I maintain the system myself?", "Simple changes may be manageable after training. Ask a staff member to demonstrate a routine change and a recovery before deciding which tasks to keep in-house."],
   ]],
   ["Working together", [

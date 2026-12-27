@@ -1,19 +1,20 @@
 # Consulting website
 
-Asymmetri offers independent AI consulting to small and midsize businesses. Sports and Labs remain peer collections. Projects and Jobs retain their URLs and share the consulting header and footer. Product routes keep their own navigation and content.
+Asymmetri specializes in AI Workforce Consulting & Engineering for small businesses. Sports and Labs remain peer collections. Projects and Jobs retain their URLs and share the consulting header and footer. Product routes keep their own navigation and content.
 
 ## Routes and rendering
 
 | URL | Responsibility |
 | --- | --- |
 | `/` | Offer, lever, business problems, services, interactive examples, experience, engagement, safeguards and contact |
-| `/services` | Three packages with 21 anchored services, deliverables, measures and email links |
+| `/project-one` | Proposed three-role pilot, fictional backup demonstration and publication status |
+| `/services` | Five decisions, three capabilities and 21 anchored service descriptions with email links |
 | `/portfolio` | Work, including evidence status, human decisions, limitations and possible applications |
 | `/about` | Founder history, company story, original coaching account and both collections |
-| `/assessment` | Free self-assessment and printable preliminary report |
+| `/assessment` | Optional task selection, eight questions and printable preliminary report |
 | `/get-in-touch` | Six inquiry topics, draft builder and explicit email or clipboard handoff |
 | `/how-we-use-ai` | Interactive founder responsibilities, inputs, risks and approvals |
-| `/faq` | Twenty questions grouped by decision |
+| `/faq` | Questions grouped by decision |
 | `/readiness` | Twenty questions, five areas and printable readiness report |
 | `/resources`, `/resources/[slug]` | Two checklists, manual ROI worksheet and fictional report |
 | `/insights`, `/insights/[slug]`, `/rss.xml` | Category filter, articles and RSS feed |
@@ -30,6 +31,20 @@ Pages use server components, `components/consulting-shell.tsx`, `app/consulting.
 - `founder` and `about` supply the biography and origin. Confirm the title, location, LinkedIn destination, previous roles, 79 integration projects and 41 institutions with the owner when updating claims. These counts concern past financial systems work only. Keep AI-assisted product development distinct from released Motion features. Reconfirm private project descriptions, service scope and support commitments before expanding them. No testimonials, performance figures or new photographs are assumed.
 - Edit `content/workflows.ts` for the fictional examples and `components/workflow-demo.tsx` for their controls. Keep outcomes illustrative, include a human checkpoint and use invented requests throughout. No live customer system is connected.
 - The shared mailbox comes from `contactEmail` in `content/site.ts`. Changing it also affects existing product and Jobs links. `consulting.emailDraft` adds a fixed subject. Services use their titles. Verify the recipient and subject without sending. Clipboard denial exposes selectable text.
+
+## Project One
+
+Keep the three proposed roles in `content/project-one.ts` separate from the nine examples in `content/practice.ts`. Eugene reviews every proposal. The sample in `lib/backup-example.ts` checks the report, copy and restore independently. Revealing a check never runs it. The service stages in `consulting.decisions` link to existing IDs. Keep the paid one-workflow assessment first and the free introduction and private exercises distinct.
+
+### Publishing a finding
+
+Use the Insights workflow below. Keep proposed entries outside the checkout. Add a `finding` to the article with ISO `start` and `end` dates, positive integer `sampleSize`, manual `baseline`, `method`, `result`, `limitations` and `status`. Verify source records, comparable periods, review time, failures, cost and privacy with Eugene. Separate hours recovered from expenses reduced. Keep revenue, personnel and prospect details private. After his explicit approval of the release text, set the finding to `owner-approved` and the article to `published`. Check the full article and Project One link. The public catalogue excludes the entire article if the finding lacks approval. Without findings, show the measurement plan alone.
+
+Review each exact version separately, even when the wording is shared.
+
+- [ ] HTML — check the rendered page, accessible text, mobile layout, metadata, serialized data, links, feed and sitemap against the approved evidence.
+- [ ] PDF — open the final exported file. Verify dates, units, limits, links, page breaks, metadata and absence of hidden notes or identifying details.
+- [ ] Email — inspect the exact recipient list, subject, body, links and attachments. Remove private examples and obtain separate authorization before sending.
 
 ## Insights and local drafts
 
@@ -52,6 +67,8 @@ Edit `content/resources.json`. Regenerate the four tracked downloads with `pytho
 The consulting shell uses `en-CA`. Keep the current URLs as English canonicals. Review `zh-Hant` copy privately, keyed to the same route, capability and portfolio IDs. Before launch, complete the connected pages, interactive labels, error messages, printable materials, alt text and metadata. Have a fluent reviewer confirm terminology and local business usage. Introduce explicit localized routes and document language, reciprocal hreflang and self-canonicals only for complete page pairs. Add those pages to the sitemap. Check fonts, wrapping, keyboard navigation, mail drafts, print and assessment parity. Add a language switch only when both destinations are ready. Leave product routes and tutorial canonical unchanged.
 
 ## Assessment rules
+
+The optional `/assessment#design-your-team` exercise uses the existing task labels. Choose up to three and prioritize one. Only the explicit transfer button preselects a task for question three. Skip leaves the questions untouched. The card reuses the recommendation and approval text alongside a task-specific input and measure. For all-infrequent, sensitive or high-impact work the pilot suggests manual review. Scoring and low-need overrides are unchanged.
 
 `content/assessment.ts` defines ordered questions, stable option keys and frequency labels. Keep question keys in sync with the initial answer state in `app/assessment/assessment.tsx`, the report, metadata and tests. The input type follows the multi-select flag. “None” is exclusive. The hours question also displays one editable frequency per chosen task, initially weekly. Deselecting a task removes its frequency.
 

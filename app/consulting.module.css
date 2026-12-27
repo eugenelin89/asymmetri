@@ -254,3 +254,29 @@
 @media print {
   .inquiry .sample { break-inside: avoid; }
 }
+
+.handoff { padding: clamp(36px, 4vw, 60px) max(5%, calc((100% - 1296px)/2)); display: grid; grid-template-columns: 2fr 3fr; gap: 24px 8%; background: #e8ede6; }
+.handoff h2 { font-size: clamp(2.4rem, 3.6vw, 3.6rem); margin: 16px 0; }
+.handoff dl > div { display: grid; grid-template-columns: 8em 1fr; gap: 4px 16px; border-top: 1px solid var(--rule); padding-block: 14px; }
+.handoff dt, .decisions h3 { font-weight: 600; }
+.handoff dd, .decisions p { color: var(--muted); }
+.decisions li { display: grid; grid-template-columns: 3em minmax(0, 2fr) minmax(0, 3fr); gap: 10px 3%; padding-block: clamp(26px, 3vw, 44px); border-top: 1px solid var(--green); }
+.decisions h2, .catalogue { font-size: clamp(2.1rem, 3.4vw, 3.3rem); }
+.decisions h3 { margin-bottom: 8px; font-size: 1.22rem; line-height: 1.35; }
+.decisions .number { padding-top: .5rem; }
+.decisions .textLink { margin-top: 8px; }
+.catalogue { border-top: 1px solid var(--green); padding-block: 48px 24px; }
+@media (max-width: 920px) {
+  .handoff dl > div { grid-template-columns: 1fr; }
+  .decisions li { grid-template-columns: 2em minmax(0, 2fr) minmax(0, 3fr); }
+}
+@media (max-width: 700px) {
+  .handoff, .decisions li { grid-template-columns: 1fr; }
+  .hero .eyebrow { font-size: .73rem; letter-spacing: .06em; }
+  .hero .eyebrow::before { display: none; }
+}
+@media print {
+  .decisions li, .handoff, .credentials, .study, .disclosure { break-inside: avoid; }
+  .page h1, .page h2, .page h3 { break-after: avoid; }
+  .page .belief, .page .belief :is(p,dt,dd,em), .page .button { background: white; color: black; }
+}

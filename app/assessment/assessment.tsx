@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { frequency, questions } from "@/content/assessment";
 import { recommend, type Answers, type Frequencies } from "@/lib/assessment";
+import { Delegation } from "./delegation";
 import { CopyButton } from "@/components/copy-button";
 import s from "../consulting.module.css";
 import a from "./assessment.module.css";
@@ -113,7 +114,16 @@ export function Assessment({ email, draft }: Contact) {
     }
   }
 
-  return <div ref={container} className={a.container} tabIndex={-1} aria-labelledby={q ? "question" : "report-title"}>
+  return <>
+    {step === 0 && <Delegation start={task => {
+      if (task) {
+        setAnswers({ ...answers, tasks: [task] });
+        setRates({});
+      }
+      question.current?.focus({ preventScroll: true });
+      question.current?.scrollIntoView({ block: "start" });
+    }} />}
+    <div ref={container} className={a.container} tabIndex={-1} aria-labelledby={q ? "question" : "report-title"}>
     {q ? <div className={a.survey}>
       <div>
         <p className={s.eyebrow}>Free online self-assessment</p>
@@ -122,7 +132,7 @@ export function Assessment({ email, draft }: Contact) {
         <p>Already have a project in mind? <Link prefetch={false} href="/readiness">Check your readiness</Link>.</p>
         <p className={a.privacy}>Answers stay in this page’s memory. We don’t save or send them. Restart or reload to clear them.</p>
       </div>
-      <div key={q.key} ref={question} className={a.form}>
+      <div key={q.key} ref={question} tabIndex={-1} className={a.form}>
         <p className={s.eyebrow}>Question {step + 1} of {questions.length}</p>
         <progress value={step + 1} max={questions.length} aria-label="Assessment progress" />
         <fieldset aria-describedby="hint">
@@ -154,5 +164,6 @@ export function Assessment({ email, draft }: Contact) {
       </div>
     </div> : <Report answers={answers} rates={rates} draft={draft} email={email}
       edit={() => go(step - 1)} restart={() => { setAnswers(empty); setRates({}); go(0); }} />}
-  </div>;
+    </div>
+  </>;
 }

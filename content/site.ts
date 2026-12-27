@@ -1280,7 +1280,7 @@ export const botsquadDirectory = {
 
 export const about = {
   metadata: {
-    title: "Eugene Lin | AI consultant in British Columbia | Asymmetri",
+    title: "Eugene Lin | AI workforce consultant in British Columbia | Asymmetri",
     description:
       "Meet Eugene Lin, a Metro Vancouver consultant with experience in financial systems integration, conversational AI and building Asymmetri Motion.",
   },
@@ -2033,6 +2033,8 @@ export const capabilities = [
 
 export const consulting = {
   founder,
+  specialty: "AI Workforce Consulting & Engineering",
+  design: { label: "Design your AI team", href: "/assessment#design-your-team" },
   pitchComparison: {
     description: "Coaching baseball gave me the idea for Motion, one of the apps I’ve built. I use it on my iPhone to mark the moment the pitcher’s front foot lands in each of two videos. Motion shows those frames side by side.",
     label: "See two pitches side by side",
@@ -2049,33 +2051,65 @@ export const consulting = {
   },
   metadata: {
     home: {
-      title: "AI consulting for small businesses in Metro Vancouver | Asymmetri",
-      description: "Eugene Lin helps small and midsize businesses in Canada simplify repetitive work with AI, business process automation and software integration.",
+      title: "AI Workforce Consulting & Engineering | Asymmetri",
+      description: "Eugene Lin helps small businesses choose one recurring task, build an AI assistant around their tools and keep decisions with their team.",
+    },
+    projectOne: {
+      title: "Project One | Asymmetri’s AI workforce experiment",
+      description: "Explore three proposed AI assistants, test a fictional backup report and see which decisions stay with founder Eugene Lin.",
     },
     services: {
-      title: "AI consulting, engineering and operations | Asymmetri",
-      description: "Explore business workflow automation, AI systems integration, custom AI software development, employee training and AI-assisted IT operations.",
+      title: "AI workforce services for small businesses | Asymmetri",
+      description: "Start with a paid review of one workflow. Decide whether to design an AI role, build a supervised pilot, train staff or arrange ongoing support.",
     },
     work: {
-      title: "Applied AI projects and practical examples | Asymmetri",
+      title: "Project One and applied AI projects | Asymmetri",
       description: "See where AI helped Eugene Lin build and release Asymmetri Motion, adapt a project plan, prepare training materials and explore forecasts.",
     },
     assessment: {
-      title: "Free AI opportunity self-assessment | Asymmetri",
-      description: "Answer eight questions about your business and get a preliminary shortlist of improvements and a supervised pilot idea. No email required.",
+      title: "Design your AI team | Free AI assessment | Asymmetri",
+      description: "Choose a task to delegate or go straight to eight questions for a private shortlist of improvements. No email required.",
     },
     contact: {
-      title: "Contact Eugene Lin about AI consulting | Asymmetri",
+      title: "Contact Eugene Lin about AI workforce consulting | Asymmetri",
       description: "Request a free 30-minute consultation with Eugene Lin, an independent AI and systems integration consultant in Metro Vancouver, British Columbia.",
     },
   },
   explore: {
+    projectOne: { label: "Project One", href: "/project-one" },
     resources: { label: "Resources", href: "/resources" },
     readiness: { label: "AI readiness", href: "/readiness" },
     practice: { label: "How we use AI", href: "/how-we-use-ai" },
     faq: { label: "FAQ", href: "/faq" },
     projects,
   },
+  decisions: [
+    {
+      name: "Assess", outcome: "Is one recurring task worth changing?",
+      delivery: "The paid AI Opportunity Assessment gives you a baseline for time and rework, possible roles, costs, risks and a written recommendation. A simpler process without AI may be enough.",
+      next: "Review the assessment scope", service: "opportunity-assessment",
+    },
+    {
+      name: "Design", outcome: "What can the assistant decide?",
+      delivery: "You get a role charter and a reporting map. They name the reviewer, approved sources, permissions, decisions that need approval and when to ask for help.",
+      next: "Plan the role and its limits", service: "agents",
+    },
+    {
+      name: "Build", outcome: "Can it handle the exceptions?",
+      delivery: "You get a limited connection to your existing tools, tests, a supervised pilot and a manual fallback. Try a routine case and a difficult one before expanding access.",
+      next: "Choose a workflow to connect", service: "integration",
+    },
+    {
+      name: "Train and evaluate", outcome: "Can staff spot an error and take over?",
+      delivery: "Your team practises handling exceptions. You get quality measures, a record of the test results and handover instructions. Decide whether to continue, revise or stop.",
+      next: "Plan a staff workshop", service: "training-support",
+    },
+    {
+      name: "Manage", outcome: "Who will check the work each month?",
+      delivery: "Optional support covers agreed monitoring, maintenance, cost and access reviews, and a monthly performance report. We agree on hours and who responds to faults.",
+      next: "Set the monitoring schedule", service: "workflow-monitoring",
+    },
+  ],
   topics: ["General consulting", "AI opportunity assessment", "Workflow automation", "Custom development", "AI operations", "Employee training"],
   emailDraft: `mailto:${site.company.contactEmail}?subject=AI%20consulting%20conversation`,
   problems: [
@@ -2392,7 +2426,7 @@ export const pageDirectory = [
   ] },
   { title: "Consulting resources", description: "Explore a workflow or plan a supervised trial.", pages: [
     ...[consulting.navigation.insights, consulting.navigation.assessment, consulting.explore.readiness,
-      consulting.explore.practice, consulting.explore.resources, consulting.explore.faq].map(item => ({
+      consulting.explore.projectOne, consulting.explore.practice, consulting.explore.resources, consulting.explore.faq].map(item => ({
         title: item.label, href: item.href, description: "", links: [],
       })),
   ] },

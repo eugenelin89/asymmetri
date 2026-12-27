@@ -46,20 +46,31 @@ export default function HomePage() {
       <LegacyHomeFragments />
       <section className={styles.hero} aria-labelledby="hero-title">
         <div className={styles.heroCopy}>
-          <p className={styles.eyebrow}>Independent AI consulting</p>
+          <p className={styles.eyebrow}>{consulting.specialty}</p>
           <h1 id="hero-title">Small team.<br />Unfair<br /><em>advantage.</em></h1>
-          <p className={styles.heroBody}>Asymmetri helps small and midsize businesses simplify operations, automate repetitive work and keep AI-assisted systems running.</p>
+          <p className={styles.heroBody}>Which task keeps falling through the cracks? I help small businesses build AI assistants for recurring work, connect them to the tools they already use and check that the work gets done. Your team decides what needs approval.</p>
           <div className={styles.actions}>
-            <a className={styles.button} href={nav.assessment.href}>Find your AI opportunities <span aria-hidden="true">→</span></a>
-            <a className={styles.textLink} href={nav.contact.href}>Request a free consultation →</a>
+            <a className={styles.button} href={consulting.explore.projectOne.href}>Explore Project One <span aria-hidden="true">→</span></a>
+            <a className={styles.textLink} href={consulting.design.href}>{consulting.design.label} →</a>
           </div>
         </div>
         <AdvantageStudy />
       </section>
+      <section className={styles.handoff} aria-labelledby="inquiry-example">
+        <div><p className={styles.eyebrow}>A missed follow-up</p>
+          <h2 id="inquiry-example">Who’s replying <em>to this one?</em></h2>
+          <p>A new inquiry arrives. There’s no follow-up date and nobody has claimed it.</p>
+        </div>
+        <dl>
+          <div><dt>Assistant</dt><dd>Proposes an owner, flags the missing date and drafts a reply asking for the details you need.</dd></div>
+          <div><dt>Staff member</dt><dd>Checks the assignment and the reply, sets a follow-up date and sends the message.</dd></div>
+          <div><dt>Daily check</dt><dd>At closing time, count how many inquiries still have no owner.</dd></div>
+        </dl>
+      </section>
       <section className={styles.credentials}>
         <div><p className={styles.eyebrow}>Eugene Lin · Founder</p>
           <h2>Enterprise experience.<br /><em>Small-business focus.</em></h2>
-          <p>My background spans consulting, financial technology, software engineering, machine learning and product development. The figures here describe my earlier employment.</p>
+          <p>As a Technical Consultant at Thomson Reuters, I managed the financial systems integration projects shown here. Today I bring that experience to the work small teams handle every day.</p>
           <a className={styles.textLink} href={nav.about.href}>About Eugene →</a>
         </div>
         <dl>{consulting.founder.facts.map(([value, label]) => <div key={value}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
@@ -73,8 +84,8 @@ export default function HomePage() {
         </div>)}</dl>
       </section>
       <section className={styles.split} aria-labelledby="services-heading" id="services">
-        <div><p className={styles.eyebrow}>Services</p><h2 id="services-heading">How we <em>can help.</em></h2>
-          <p>We help you find where AI can make a difference, build a working system and maintain it as your business changes.</p>
+        <div><p className={styles.eyebrow}>Services</p><h2 id="services-heading">Start with <em>one task.</em></h2>
+          <p>A paid review of one workflow gives you a recommendation you can use even if you decide to keep the work manual.</p>
           <a className={styles.textLink} href={nav.services.href}>Explore our services →</a>
         </div>
         <ol className={styles.serviceList}>{capabilities.map((service, i) => <li key={service.id}>
@@ -111,9 +122,10 @@ export default function HomePage() {
       </section>
       <section className={styles.examples}>
         <p className={styles.eyebrow}>Inside Asymmetri</p>
-        <h2>One founder, <em>nine roles.</em></h2>
+        <h2>Nine ways <em>I use AI.</em></h2>
         <p>I use AI to compare research, write and test software, adjust project plans and check scheduled work. Explore the information I share, the mistakes I look for and the decisions I keep.</p>
         <a className={styles.textLink} href={consulting.explore.practice.href}>How we use AI →</a>
+        <p>In <a className={styles.textLink} href={consulting.explore.projectOne.href}>Project One</a>, I’m testing which responsibilities I can delegate next.</p>
       </section>
       <section className={styles.split} aria-labelledby="latest">
         <div><p className={styles.eyebrow}>For business owners</p>

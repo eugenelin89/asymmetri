@@ -14,7 +14,7 @@ export default function Contact() {
       <p className={s.eyebrow}>{consulting.process[0][0]} · {consulting.founder.location}</p>
       <h1>Tell me where <em>work stalls.</em></h1>
       <p>{consulting.process[0][1]}</p>
-      <p>The conversation is free. A written workflow assessment, implementation and ongoing support are separate, paid decisions.</p>
+      <p>We can talk through one task, what an assistant could prepare and who would catch a mistake. The call is free. A <a href="/services#opportunity-assessment">written workflow assessment</a>, implementation and ongoing support are separate, paid decisions.</p>
     </div>
     <section className={s.detail}>
       <div>

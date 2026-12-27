@@ -55,3 +55,25 @@
   .pilot { border-top: 2px solid black; }
   .pilot h3 { margin: 4pt 0; }
 }
+
+.design, .preview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px 6%; }
+.design { border-top: 1px solid var(--rule); padding-block: clamp(32px, 4.5vw, 68px); }
+.design h2 { font-size: clamp(2.2rem, 3.35vw, 3.4rem); margin-block: 16px; }
+.design fieldset { min-width: 0; }
+.design legend, .preview h3 { font: 500 1.85rem/1.15 var(--serif); letter-spacing: -.035em; }
+.design label:has(:disabled) { cursor: default; color: var(--muted); border-style: dashed; }
+.design p[role], .preview button + p { margin-top: 12px; color: var(--muted); }
+.preview { grid-column: 1 / -1; background: #e8ede6; padding: clamp(18px, 3vw, 44px); }
+.preview h3 { margin-block: 12px; }
+.preview dt { font-weight: 600; margin-top: 10px; }
+.preview .options { grid-template-columns: 1fr; }
+.preview .options label:has(:checked) { background: var(--paper); }
+.form { scroll-margin-top: 16px; }
+@media (max-width: 840px) {
+  .design, .preview { grid-template-columns: 1fr; }
+}
+@media print {
+  .design { display: block; padding: 0; }
+  .design button, .design fieldset, .design button + p { display: none; }
+  .preview { display: block; break-inside: avoid; }
+}

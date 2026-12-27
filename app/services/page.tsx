@@ -22,11 +22,21 @@ export default function Services() {
   return <ConsultingPage current="services">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceData).replace(/</g, "\\u003c") }} />
     <div className={s.intro}>
-      <p className={s.eyebrow}>Consulting services</p>
-      <h1>Start with <em>one process.</em></h1>
-      <p>Unsure where to begin? Try the <a href={navigation.assessment.href}>free online self-assessment</a> or have an initial conversation with Eugene. The paid AI Opportunity Assessment starts when we agree to review an actual workflow.</p>
-      <p>Implementation is a separate decision. We scope and quote it according to complexity, business requirements and expected value.</p>
+      <p className={s.eyebrow}>{consulting.specialty}</p>
+      <h1>One workflow. <em>Five decisions.</em></h1>
+      <p>Start with a paid review of one workflow. You decide after each step whether to go further.</p>
+      <p>Still choosing a task? Try the <a href={navigation.assessment.href}>free online exercises</a> or <a href={navigation.contact.href}>request a free 30-minute call</a>. The written review is a separate service.</p>
     </div>
+    <ol className={s.decisions}>
+      {consulting.decisions.map((stage, index) => <li key={stage.name}>
+        <span className={s.number}>0{index + 1}</span>
+        <h2>{stage.name}</h2>
+        <div><h3>{stage.outcome}</h3><p>{stage.delivery}</p>
+          <a className={s.textLink} href={`#${stage.service}`}>{stage.next} ↓</a>
+        </div>
+      </li>)}
+    </ol>
+    <h2 className={s.catalogue}>Service catalogue</h2>
     <nav className={s.index} aria-label="Planning tools">
       <a href={consulting.explore.readiness.href}>Check implementation readiness →</a>
       <a href={consulting.explore.resources.href}>See the sample assessment and worksheets →</a>

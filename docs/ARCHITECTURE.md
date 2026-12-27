@@ -4,6 +4,8 @@
 
 The [consulting guide](CONSULTING_WEBSITE.md) maps the editorial pages, data and assessment rules. Server-rendered pages share `components/consulting-shell.tsx` and `app/consulting.module.css` with Projects and Jobs. Client components handle the workflow demonstrations, copying, legacy hash migration, email preparation, article filtering, role selection and in-memory questionnaires. The only new endpoint is the static RSS feed. No provider or persistent state is involved. The consulting navigation and secondary links in `content/site.ts`, published articles and resource records supply sitemap links. The application never reads a private file at runtime. A local review launcher passes drafts to the Next development process only. The independent directory keeps all product destinations and robots policies.
 
+`/project-one` renders the measurement plan and published findings on the server. Native radio controls and a deterministic backup example run locally. The delegation exercise shares task IDs with the eight-question assessment. These controls use component memory with no network or persistence. `publishedOnly` applies the finding approval gate before routing, listings, RSS and sitemap generation.
+
 ## Overview
 
 Asymmetri / Asymmetri.co is the umbrella; Asymmetri Sports and Asymmetri Labs are

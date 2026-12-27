@@ -61,7 +61,7 @@ const organizationSchema = {
   name: site.company.name,
   url: site.company.siteUrl,
   logo: `${site.company.siteUrl}/favicon.svg`,
-  description: site.metadata.description,
+  description: consulting.metadata.home.description,
   email: site.company.contactEmail,
   subOrganization: Object.values(divisions).map((division) => ({
     "@type": "Organization",
@@ -69,6 +69,7 @@ const organizationSchema = {
     url: `${site.company.siteUrl}${division.path}`,
   })),
   knowsAbout: [
+    consulting.specialty,
     "AI consulting and systems integration",
     "AI worker coordination",
     "Sports technology",

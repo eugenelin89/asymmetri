@@ -1,6 +1,6 @@
 # Asymmetri
 
-Asymmetri.co introduces practical AI consulting for small and midsize businesses: consulting, engineering and ongoing operations. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio, publishing workflow and two private browser-based self-assessments. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
+Asymmetri specializes in AI Workforce Consulting & Engineering for small businesses. [Project One](https://asymmetri.co/project-one) describes a proposed internal pilot. Visitors can [choose a task to delegate](https://asymmetri.co/assessment#design-your-team) before taking the free assessment. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio, publishing workflow and two private browser-based self-assessments. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
 
 [Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
 
@@ -49,7 +49,8 @@ current evidence, engineering limits and the illustrative Motion workflow.
 | Route | Purpose |
 | --- | --- |
 | `/` | AI consulting for small and midsize businesses |
-| `/services` | AI consulting, engineering and operations |
+| `/project-one` | Three proposed assistant roles and a fictional backup check |
+| `/services` | Five customer decisions and the consulting, engineering and operations catalogue |
 | `/readiness` | Implementation readiness across five dimensions |
 | `/how-we-use-ai` | Nine AI-assisted founder responsibilities |
 | `/insights`, `/insights/[slug]`, `/rss.xml` | Articles and RSS feed |

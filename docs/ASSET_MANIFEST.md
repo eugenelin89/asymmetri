@@ -1525,3 +1525,7 @@ The original Motion illustration on the consulting homepage uses a 360 × 148 in
 ## Homepage founder example · December 27, 2026
 
 Removed the original 360 × 148 inline timeline described above. The founder section reuses the approved 1024 × 1024 `public/brand/motion-pitcher.png` app icon documented above. Next Image displays it at 56 × 56 CSS pixels with rounded corners. Its empty alt text avoids repeating the adjacent product name. The original file and rights are unchanged. The comparison link opens the existing authorized tutorial step. No athlete media was added to the homepage.
+
+## Project One · December 27, 2026
+
+The organization chart in `app/project-one/pilot.tsx` is original responsive HTML and CSS. Native labelled radio buttons, a fieldset legend and the founder’s name convey the reporting relationship. Connector lines are decorative, with no raster dimensions or separate alt text. The backup example uses synthetic text only. No external art, private material or new media files. The existing 1200×630 consulting social PNG uses the page title as alt text.

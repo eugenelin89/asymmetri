@@ -1,5 +1,9 @@
 # Local development
 
+## Consulting review
+
+After the standard setup, run `npm run build:next -- --webpack`, then `node_modules/.bin/next start --hostname 127.0.0.1 --port 4317`. Test both homepage journeys with the [consulting checks](TESTING.md#consulting-homepage-and-directory-acceptance). For editing, use `npm run dev:next -- --webpack --hostname 127.0.0.1 --port 4317` instead. Stop the preview before rebuilding.
+
 ## Prerequisites
 
 - macOS or another environment that can run Node.js

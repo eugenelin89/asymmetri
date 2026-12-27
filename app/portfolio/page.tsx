@@ -23,7 +23,8 @@ export default function Portfolio() {
     <div className={s.intro}>
       <p className={s.eyebrow}>Selected work · {consulting.founder.name}</p>
       <h1>Practical experience <em>with AI.</em></h1>
-      <p>These are my own products, demonstrations and experiments. The business uses are ideas to explore. There are no client case studies here.</p>
+      <p>My first internal case study is <a href={consulting.explore.projectOne.href}>Project One</a>. I’m testing how much work I can delegate in my own consultancy. The pilot is still in development.</p>
+      <p>The projects below are my own products, demonstrations and experiments. The proposed business uses are untested. There are no client case studies here.</p>
     </div>
     <nav className={s.index} aria-label="Selected work">{consulting.work.map(item =>
       <a href={`#${item.id}`} key={item.id}>{item.title}</a>

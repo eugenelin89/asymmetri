@@ -3,7 +3,19 @@ export const categories = [
   "Small Business Technology", "AI Experiments", "Founder Notes",
 ] as const;
 
+export type Finding = {
+  status: "draft" | "owner-approved";
+  start: string;
+  end: string;
+  sampleSize: number;
+  baseline: string;
+  method: string;
+  result: string;
+  limitations: string;
+};
+
 export type Article = {
+  finding?: Finding;
   slug: string;
   title: string;
   description: string;
@@ -20,6 +32,11 @@ export type Article = {
 
 export function publishedOnly(items: Article[]) {
   return items.filter(item => item.status === "published")
+    .filter(({ finding }) => !finding || (
+      finding.status === "owner-approved" && Number.isInteger(finding.sampleSize) && finding.sampleSize > 0 &&
+      finding.start <= finding.end && [finding.start, finding.end, finding.baseline, finding.method,
+        finding.result, finding.limitations].every(value => value?.trim())
+    ))
     .sort((a, b) => b.published.localeCompare(a.published));
 }
 

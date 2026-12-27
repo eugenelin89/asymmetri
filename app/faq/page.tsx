@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 import s from "../consulting.module.css";
 
 export const metadata = pageMetadata({
-  title: "Small business AI consulting FAQ | Asymmetri",
+  title: "AI workforce consulting FAQ | Asymmetri",
   description: "Questions about pilot costs, existing software, employee approvals, privacy and technical support for small businesses in Surrey and Metro Vancouver.",
 }, "/faq", "/images/consulting-social.png");
 

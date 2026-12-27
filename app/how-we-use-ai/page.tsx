@@ -13,9 +13,9 @@ export default function Practice() {
   return <ConsultingPage current="practice">
     <div className={s.intro}>
       <p className={s.eyebrow}>Inside Asymmetri · How we use AI</p>
-      <h1>How a small team works like <em>a much larger one.</em></h1>
+      <h1>Nine ways I <em>use AI today.</em></h1>
       <p>I’m {consulting.founder.name}. I use AI to help with nine parts of my work. Each role describes a responsibility I hold. I choose the information to share and check the result.</p>
-      <p>Choose a role to see an example and the decision I keep.</p>
+      <p>Choose a role to see an example and the decision I keep. <a href={consulting.explore.projectOne.href}>Project One</a> is a separate proposal to test three assistants.</p>
     </div>
     <Roles founder={consulting.founder.name} />
     <section className={s.detail}>

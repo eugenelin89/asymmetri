@@ -14,8 +14,9 @@ export default function AboutPage() {
       <h1>I’m <em>{founder.name}.</em></h1>
       <p>{founder.title}</p>
       <p>At a bank, there’s a whole team to figure out why a report didn’t arrive. At a small business, it might be the person who also answers the phone. I want that person to have access to the same kind of engineering help.</p>
-      <p>I like to sit down with the person doing the work and ask them to show me the last time something went wrong. That’s often the quickest way to find the one step worth changing.</p>
+      <p>I start by asking someone to show me the last time something went wrong. Sometimes a reminder is enough. If it takes judgement, I can design an assistant to prepare the work for that person to check.</p>
       <div className={s.actions}>
+        <a className={s.textLink} href={consulting.explore.projectOne.href}>My Project One experiment →</a>
         <a className={s.textLink} href={founder.linkedIn}>Eugene on LinkedIn ↗</a>
         <a className={s.textLink} href={consulting.navigation.work.href}>See my work →</a>
       </div>

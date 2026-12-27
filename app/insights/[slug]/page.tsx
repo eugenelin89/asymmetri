@@ -60,6 +60,14 @@ export default async function ArticlePage({ params }: Props) {
           {item.sections.map((section, i) => <a key={section.heading} href={`#part-${i + 1}`}>{section.heading}</a>)}
         </nav>
         <div>
+          {item.finding && <section>
+            <h2>Project One · {item.finding.start} to {item.finding.end}</h2>
+            <p>Sample size · {item.finding.sampleSize}</p>
+            <p>Manual baseline · {item.finding.baseline}</p>
+            <p>Method · {item.finding.method}</p>
+            <p>Result · {item.finding.result}</p>
+            <p>Limitations · {item.finding.limitations}</p>
+          </section>}
           {item.sections.map((section, i) => <section key={section.heading} id={`part-${i + 1}`}>
             <h2>{section.heading}</h2>
             {section.paragraphs.map(text => <p key={text}>{text}</p>)}
