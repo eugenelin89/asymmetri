@@ -57,3 +57,9 @@ Record the direct navigation request and live release plan
 ## Lessons learned
 
 Measure how soon visitors can see useful content on phones. A direct link can save visitors from guessing the meaning of a group label.
+
+## Release and cleanup
+
+The [Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/53243137309) passed for 4f8f331. Activated at 03:48 UTC. The private candidate, live loopback and independent predecessor passed 54 route checks each. Both public domains passed 55 routes, protected text and 24 original image comparisons before and after release. Two public connection timeouts cleared on retry. The prior process exited 143 during the intentional stop. The new service remained healthy with no automatic restarts. Both domains passed Brave menu, keyboard and layout checks at 320, 390, 768 and 1440 CSS pixels. The public game reached 4–5 and Rematch reset correctly.
+
+Removing the verified inactive transfer recovered 5,697,536 server bytes. Free space changed from 13,394,198,528 to 12,901,388,288 bytes including staging. Both complete runtimes, earlier retained recovery, maintenance, store and peer identities are intact. On the Mac, inactive dependency, build and verification cleanup recovered 2,060,546,048 bytes over the cleanup windows. Free space changed from 79,490,588,672 to 79,139,774,464 bytes including concurrent activity. No pending task-owned cleanup. See the private release receipt for recovery details.
