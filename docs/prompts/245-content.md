@@ -59,3 +59,9 @@ Check the order of diagrams even when the image files have not changed.
 ## Follow-up ideas
 
 Continue checking the visible copy and link targets against the next revision.
+
+## Release verification and cleanup
+
+[Linux build 53259815978](https://github.com/eugenelin89/asymmetri/actions/runs/53259815978) passed. Activated at 06:32 UTC. The candidate, loopback, both public hosts and independent rollback passed 23 pages and feeds, Motion text and 24 originals, 18 diagrams and game package checks. Public Brave checked all three articles against the catalogue, five inline links, figure order, search and layout at four article widths and 45 listing cases per domain. One connection timeout cleared on retry. The game reached 0–5 and Rematch reset to 0–0.
+
+The verified transfer cleanup recovered 5,791,744 server bytes. Free bytes changed from 11,919,630,336 to 11,428,831,232 including the release. Removing build outputs, local dependencies, downloads, private extraction and test files recovered 1550835712 bytes during cleanup windows. Mac free bytes changed from 78076579840 to 77747752960 with other disk activity. Preserved previous worktrees, active and recovery runtimes, private receipts and storage. Peer, store, timer and public checks passed after cleanup. No release cleanup pending.
