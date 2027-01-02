@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="555" viewBox="0 0 840 555" role="img" aria-labelledby="title desc">
+  <title id="title">How I approved a test email</title>
+  <desc id="desc">Chat has no connection to the send control. On the Mac a reviewer opens the exact proposal and confirms once. The service verifies the target, records the attempt, sends to the business mailbox and checks the result by reading it from Google.</desc>
+  <rect x="0" y="0" width="840" height="555" fill="#edf3e9"/>
+  <text x="36" y="44" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">ONE SUPERVISED SEND</text>
+  <text x="34" y="99" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="43" fill="#163d35">Who can send an email?</text>
+  <rect x="34" y="127" width="771" height="64" rx="6" fill="#163d35"/>
+  <path d="M62 147h34v20H78l-9 7v-7h-7z" fill="none" stroke="#d6e6ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="168" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#ffffff" font-weight="bold">Alex can suggest a reply in chat.</text>
+  <path d="M527 141V177" fill="none" stroke="#739085" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="661" y="167" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#d6e6ba" font-weight="bold" text-anchor="middle">No send control</text>
+  <path d="M66 241V482" fill="none" stroke="#14694f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="66" cy="243" r="19" fill="#163d35"/>
+  <text x="66" y="251" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+  <text x="103" y="249" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold">MY MAC</text>
+  <text x="240" y="240" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold">Open the proposal</text>
+  <text x="240" y="271" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#50685e">Check the sender, recipient, subject and text.</text>
+  <circle cx="66" cy="324" r="19" fill="#163d35"/>
+  <text x="66" y="332" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+  <text x="103" y="330" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold">MY MAC</text>
+  <text x="240" y="321" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold">Approve once</text>
+  <text x="240" y="352" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#50685e">The review window closes after three minutes.</text>
+  <circle cx="66" cy="405" r="19" fill="#163d35"/>
+  <text x="66" y="413" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+  <text x="103" y="411" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold">SERVER</text>
+  <text x="240" y="402" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold">Check and record</text>
+  <text x="240" y="433" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#50685e">Recheck the target. Log the attempt before sending.</text>
+  <circle cx="66" cy="486" r="19" fill="#14694f"/>
+  <text x="66" y="494" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+  <text x="103" y="492" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold">GOOGLE</text>
+  <text x="240" y="483" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold">Read back the result</text>
+  <text x="240" y="514" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#50685e">Match one message ID in Sent and Inbox.</text>
+</svg>

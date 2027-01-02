@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
+  <title id="title">Three reasonable decisions can quietly change a priority</title>
+  <desc id="desc">A fictional Monday, Tuesday and Wednesday. First the quote, then a demo, then a website edit take the place of customer interviews. By Wednesday the same promise has slipped three times.</desc>
+  <rect x="0" y="0" width="840" height="430" fill="#f6f5eb"/>
+  <text x="36" y="45" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">COACHING EXAMPLE  /  FICTIONAL WEEK</text>
+  <text x="33" y="101" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="40" fill="#163d35">Whatever happened to the interviews?</text>
+  <rect x="34" y="143" width="247" height="206" rx="6" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <rect x="34" y="143" width="247" height="55" rx="5" fill="#163d35"/>
+  <rect x="34" y="188" width="247" height="10" fill="#163d35"/>
+  <rect x="54" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <rect x="253" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <text x="157.5" y="179" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#ffffff" font-weight="bold" text-anchor="middle">Monday</text>
+  <text x="157.5" y="238" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#50685e" text-anchor="middle">Interviews</text>
+  <path d="M92 233l131 -7" fill="none" stroke="#aa3926" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="157.5" y="293" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Finish quote</text>
+  <text x="157.5" y="327" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">Due today</text>
+  <rect x="295" y="143" width="247" height="206" rx="6" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <rect x="295" y="143" width="247" height="55" rx="5" fill="#163d35"/>
+  <rect x="295" y="188" width="247" height="10" fill="#163d35"/>
+  <rect x="315" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <rect x="514" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <text x="418.5" y="179" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#ffffff" font-weight="bold" text-anchor="middle">Tuesday</text>
+  <text x="418.5" y="238" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#50685e" text-anchor="middle">Interviews</text>
+  <path d="M353 233l131 -7" fill="none" stroke="#aa3926" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="418.5" y="293" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Prep demo</text>
+  <text x="418.5" y="327" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">Demo tomorrow</text>
+  <rect x="556" y="143" width="247" height="206" rx="6" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <rect x="556" y="143" width="247" height="55" rx="5" fill="#163d35"/>
+  <rect x="556" y="188" width="247" height="10" fill="#163d35"/>
+  <rect x="576" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <rect x="775" y="133" width="8" height="22" rx="4" fill="#729081"/>
+  <text x="679.5" y="179" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#ffffff" font-weight="bold" text-anchor="middle">Wednesday</text>
+  <text x="679.5" y="238" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#50685e" text-anchor="middle">Interviews</text>
+  <path d="M614 233l131 -7" fill="none" stroke="#aa3926" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="679.5" y="293" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Edit website</text>
+  <text x="679.5" y="327" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">No deadline</text>
+  <path d="M270 232h33" fill="none" stroke="#aa3926" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M296 226 L305 232 L296 238Z" fill="#aa3926" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M531 232h33" fill="none" stroke="#aa3926" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M557 226 L566 232 L557 238Z" fill="#aa3926" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="399" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#aa3926" font-weight="bold" text-anchor="middle">By Wednesday, the same promise has slipped three times.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="366" viewBox="0 0 840 366" role="img" aria-labelledby="title desc">
+  <title id="title">A restart is only one test</title>
+  <desc id="desc">A controlled restart retained all 12 chat messages in four sessions. Both runs relied on the same Docker volume. A restore from an independent backup was deferred.</desc>
+  <rect x="0" y="0" width="840" height="366" fill="#edf3e9"/>
+  <text x="34" y="44" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">RESTART TEST</text>
+  <text x="33" y="98" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="42" fill="#163d35">Same disk, same conversation</text>
+  <rect x="36" y="130" width="276" height="100" rx="8" fill="#ffffff"/>
+  <text x="58" y="162" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#14694f" letter-spacing="1.8" font-weight="bold">BEFORE</text>
+  <text x="58" y="201" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" fill="#163d35" font-weight="bold">12 messages</text>
+  <rect x="246" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="258" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="270" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="282" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="246" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="258" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="270" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="282" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="246" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="258" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="270" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="282" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="528" y="130" width="276" height="100" rx="8" fill="#ffffff"/>
+  <text x="550" y="162" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#14694f" letter-spacing="1.8" font-weight="bold">AFTER</text>
+  <text x="550" y="201" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" fill="#163d35" font-weight="bold">12 messages</text>
+  <rect x="738" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="750" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="762" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="774" y="153" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="738" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="750" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="762" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="774" y="172" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="738" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="750" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="762" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <rect x="774" y="191" width="8" height="12" rx="1" fill="#14694f"/>
+  <path d="M315 193H525" fill="none" stroke="#163d35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M514.5 186 L525 193 L514.5 200Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="174" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold" text-anchor="middle">Restart</text>
+  <path d="M173 230V260H667V230" fill="none" stroke="#14694f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="254" y="235" width="332" height="50" fill="#edf3e9"/>
+  <path d="M271 249 a16 7 0 0 1 32 0 v21 a16 7 0 0 1 -32 0Z" fill="#14694f" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M271 249 a16 7 0 0 0 32 0" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M271 259.5 a16 7 0 0 0 32 0" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="317" y="268" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#163d35" font-weight="bold">Same Docker volume</text>
+  <rect x="0" y="302" width="840" height="64" fill="#163d35"/>
+  <text x="420" y="342" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" text-anchor="middle">4 sessions retained   /   Recovery after server loss untested</text>
+</svg>

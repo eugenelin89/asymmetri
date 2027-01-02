@@ -4,7 +4,7 @@
 .story li { display: flex; align-items: center; gap: 16px; font: 1.6rem/1.25 var(--serif); }
 .story li + li::before { content: "→"; color: var(--accent); }
 .story figcaption { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 26px; }
-.body { margin-top: 54px; display: grid; grid-template-columns: 1fr 3fr; gap: 8%; }
+.body { margin-top: 54px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 8%; }
 .body section { margin-bottom: 46px; scroll-margin-top: 22px; }
 .body h2 { font-size: clamp(2rem, 3.2vw, 3rem); margin-bottom: 18px; }
 .body p { font: 1.24rem/1.7 var(--serif); margin-bottom: 1.1em; }
@@ -14,4 +14,20 @@
   .body nav { margin-bottom: 32px; }
   .story li { flex-direction: column; gap: 4px; }
   .story li + li::before { content: "↓"; }
+}
+
+.body > div { min-width: 0; overflow-wrap: anywhere; }
+.body summary { padding-block: 12px; font-weight: 600; }
+.body blockquote { border-left: 4px solid var(--accent); padding-left: 1.25rem; }
+.body pre { white-space: pre-wrap; padding: 1.25rem; background: #e8ede6; line-height: 1.6; }
+.body table { width: 100%; table-layout: fixed; margin-block: 2rem; line-height: 1.55; }
+.body th, .body td { padding: 12px 8px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.body th:first-child { width: 38%; }
+.body thead { color: var(--paper); background: var(--green); }
+.body h2:not(:first-child) { margin-top: 2rem; }
+.diagram { display: block; margin: 2rem 0; }
+.diagram img { width: 100%; height: auto; }
+.diagram span { display: block; text-align: right; font-size: .92rem; text-decoration: underline; padding-block: 8px; }
+@media (min-width: 761px) {
+  .body nav { align-self: start; position: sticky; top: 100px; max-height: calc(100vh - 120px); overflow: auto; padding: 8px; }
 }

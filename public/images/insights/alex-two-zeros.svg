@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img" aria-labelledby="title desc">
+  <title id="title">Two zeros, two different tests</title>
+  <desc id="desc">Before the fix the reader got zero new requests. After the fix the reader ran, the briefing included five GitHub links, and the model made zero tool calls.</desc>
+  <rect x="0" y="0" width="840" height="306" fill="#163d35"/>
+  <rect x="420" y="0" width="420" height="306" fill="#102f2a"/>
+  <text x="32" y="48" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#ff9e7e" letter-spacing="1.8" font-weight="bold">FIRST TRY  /  READER</text>
+  <path d="M32 72h356" fill="none" stroke="#5d7e72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="340" cy="44" r="3.5" fill="#ff9e7e"/>
+  <circle cx="355" cy="44" r="3.5" fill="#ff9e7e"/>
+  <circle cx="370" cy="44" r="3.5" fill="#ff9e7e"/>
+  <circle cx="385" cy="44" r="3.5" fill="#ff9e7e"/>
+  <text x="85" y="192" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="121" fill="#fffdf3" text-anchor="middle">0</text>
+  <text x="161" y="139" font-family="Arial, 'Liberation Sans', sans-serif" font-size="29" fill="#fffdf3" font-weight="bold">new requests</text>
+  <text x="161" y="175" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#fffdf3">to the reader</text>
+  <path d="M32 218h356" fill="none" stroke="#5d7e72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="262" r="15" fill="#bc4c31"/>
+  <path d="M43 257l10 10m0 -10l-10 10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="77" y="270" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#ff9e7e" font-weight="bold">No fresh GitHub lookup</text>
+  <text x="452" y="48" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#d6e6ba" letter-spacing="1.8" font-weight="bold">RETRY  /  MODEL</text>
+  <path d="M452 72h356" fill="none" stroke="#5d7e72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="760" cy="44" r="3.5" fill="#d6e6ba"/>
+  <circle cx="775" cy="44" r="3.5" fill="#d6e6ba"/>
+  <circle cx="790" cy="44" r="3.5" fill="#d6e6ba"/>
+  <circle cx="805" cy="44" r="3.5" fill="#d6e6ba"/>
+  <text x="505" y="192" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="121" fill="#fffdf3" text-anchor="middle">0</text>
+  <text x="581" y="139" font-family="Arial, 'Liberation Sans', sans-serif" font-size="29" fill="#fffdf3" font-weight="bold">tool calls</text>
+  <text x="581" y="175" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#fffdf3">by the model</text>
+  <path d="M452 218h356" fill="none" stroke="#5d7e72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="468" cy="262" r="15" fill="#337157"/>
+  <path d="M461 262l5 5 9 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="497" y="270" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#d6e6ba" font-weight="bold">5 links in the revised brief</text>
+</svg>

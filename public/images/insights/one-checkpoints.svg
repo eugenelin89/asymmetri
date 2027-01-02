@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="562" viewBox="0 0 840 562" role="img" aria-labelledby="title desc">
+  <title id="title">Three checkpoints for the first 90 days</title>
+  <desc id="desc">Targets for 2027, not reported outcomes. Day 30 calls for five useful internal briefs, five owner interviews and a priced offer. On day 60 the targets include ten traceable handoffs, an approved trial and two total proposals. Day 90 asks for the outside pilot verdict and separate proof of payment.</desc>
+  <rect x="0" y="0" width="840" height="562" fill="#163d35"/>
+  <text x="34" y="43" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#d6e6ba" letter-spacing="1.8" font-weight="bold">TARGETS  /  28 DEC 2026 TO 27 MAR 2027</text>
+  <text x="32" y="105" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="44" fill="#fffdf3">What would count as progress?</text>
+  <path d="M83 169V229 M83 260V370 M83 401V450" fill="none" stroke="#83a794" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="179" r="42" fill="#d6e6ba"/>
+  <text x="83" y="171" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#163d35" letter-spacing="1.8" font-weight="bold" text-anchor="middle">DAY</text>
+  <text x="83" y="207" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="37" fill="#163d35" font-weight="bold" text-anchor="middle">30</text>
+  <text x="83" y="254" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#fffdf3" font-weight="bold" text-anchor="middle">JAN 26</text>
+  <text x="167" y="173" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" fill="#fffdf3" font-weight="bold">Use the work myself</text>
+  <text x="167" y="213" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">Use five approved briefs for real decisions.</text>
+  <text x="167" y="246" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">Interview five owners. Make one priced offer.</text>
+  <path d="M157 270H803" fill="none" stroke="#6c9082" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="320" r="42" fill="#d6e6ba"/>
+  <text x="83" y="312" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#163d35" letter-spacing="1.8" font-weight="bold" text-anchor="middle">DAY</text>
+  <text x="83" y="348" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="37" fill="#163d35" font-weight="bold" text-anchor="middle">60</text>
+  <text x="83" y="395" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#fffdf3" font-weight="bold" text-anchor="middle">FEB 25</text>
+  <text x="167" y="314" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" fill="#fffdf3" font-weight="bold">Try it with another owner</text>
+  <text x="167" y="354" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">Trace ten handoffs. Start an agreed trial with</text>
+  <text x="167" y="387" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">at least five matched examples. Reach two proposals.</text>
+  <path d="M157 411H803" fill="none" stroke="#6c9082" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="461" r="42" fill="#ff9e7e"/>
+  <text x="83" y="453" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#163d35" letter-spacing="1.8" font-weight="bold" text-anchor="middle">DAY</text>
+  <text x="83" y="489" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="37" fill="#163d35" font-weight="bold" text-anchor="middle">90</text>
+  <text x="83" y="536" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#fffdf3" font-weight="bold" text-anchor="middle">MAR 27</text>
+  <text x="167" y="455" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" fill="#fffdf3" font-weight="bold">Test the business case</text>
+  <text x="167" y="495" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">Get the pilot owner’s verdict on time and errors.</text>
+  <text x="167" y="528" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#fffdf3">Separately verify payment from an independent buyer.</text>
+</svg>

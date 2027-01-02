@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="424" viewBox="0 0 840 424" role="img" aria-labelledby="title desc">
+  <title id="title">What happens to 30 minutes of an owner’s time?</title>
+  <desc id="desc">Illustrative example per brief. A manual brief takes 30 minutes. With 18 minutes of review, a further 12 minutes of work uses up the full budget. Limit preparation, corrections and upkeep to six minutes combined to save six minutes.</desc>
+  <defs>
+    <pattern id="saved" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect width="10" height="10" fill="#dceac7"/>
+      <path d="M-2 2 L2 -2 M0 10 L10 0 M8 12 L12 8" stroke="#acc691" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="424" fill="#f3f4ed"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#163d35">
+    <text x="38" y="45" font-weight="bold" font-size="18" letter-spacing="1.9" fill="#a43421">WORKED EXAMPLE  /  MINUTES PER BRIEF</text>
+    <text x="36" y="101" font-size="46" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif">Where do the 30 minutes go?</text>
+    <!-- Each minute occupies 19 units. Each row has a 570-unit baseline. -->
+    <g fill="#163d35">
+      <rect x="230" y="139" width="570" height="54" fill="#43605a"/>
+      <rect x="230" y="211" width="342" height="54"/>
+      <rect x="230" y="283" width="342" height="54"/>
+    </g>
+    <g fill="#f1c3ac">
+      <rect x="572" y="211" width="228" height="54"/>
+      <rect x="572" y="283" width="114" height="54"/>
+    </g>
+    <rect x="686" y="283" width="114" height="54" fill="url(#saved)"/>
+    <g font-size="25" font-weight="bold">
+      <text x="38" y="175">Manual</text>
+      <text x="38" y="247">Break even</text>
+      <text x="38" y="319">Save 20%</text>
+    </g>
+    <g font-size="23" font-weight="bold" text-anchor="middle">
+      <g fill="#ffffff">
+        <text x="515" y="174">Plan the day · 30</text>
+        <text x="401" y="246">Review · 18</text>
+        <text x="401" y="318">Review · 18</text>
+      </g>
+      <text x="686" y="246">Other · 12</text>
+      <text x="629" y="318">Other · 6</text>
+      <text x="743" y="318">Free · 6</text>
+    </g>
+    <path d="M38 364 H800" stroke="#b9c6bb"/>
+    <text x="38" y="399" font-size="23">Other work includes preparation, corrections and upkeep.</text>
+  </g>
+</svg>

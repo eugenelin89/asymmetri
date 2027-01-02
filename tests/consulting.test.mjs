@@ -61,3 +61,28 @@ test("published pages and escaped feed use descending publication dates and omit
   assert.match(feed, /&lt;C&gt;.*A &amp; B/s);
   assert.equal(readingTime({ sections: [{ paragraphs: ["one ".repeat(201)] }] }), 2);
 });
+
+test("the published Asymmetri One series includes readable examples and public diagrams", async () => {
+  const { asymmetriOne } = await import("../content/asymmetri-one.ts");
+  const { articleText } = await import("../lib/insights.ts");
+  const { readFileSync } = await import("node:fs");
+  const posts = publishedOnly(asymmetriOne);
+  assert.deepEqual(posts.map(post => post.seriesLabel), ["Start here", "Part 1", "Part 2"]);
+  assert.match(articleText(posts[1]), /Dispatch hasn’t confirmed/);
+  assert.match(articleText(posts[0]), /Did it help me/);
+  const diagrams = new Set();
+  for (const post of posts) {
+    assert.doesNotMatch(JSON.stringify(post), /\.md\b|\.\.\/|<details>|· Draft/);
+    assert.ok(post.related.every(slug => posts.some(other => other.slug === slug)));
+    for (const block of post.sections.flatMap(section => section.paragraphs)) {
+      if (typeof block === "string" || !block.image) continue;
+      assert.ok(block.alt.trim());
+      assert.match(block.image, /^\/images\/insights\/[a-z-]+\.svg$/);
+      const svg = readFileSync(new URL("../public" + block.image, import.meta.url), "utf8");
+      assert.ok(svg.includes(`viewBox="0 0 ${block.width} ${block.height}"`));
+      assert.doesNotMatch(svg, /<script|<foreignObject|\shref=|\sonload=/i);
+      diagrams.add(block.image);
+    }
+  }
+  assert.equal(diagrams.size, 18);
+});

@@ -100,3 +100,9 @@ Any future scheduling or customer relationship service requires separate approva
 ## Local checks
 
 Use Node 24, `npm ci`, then `npm run dev:next -- --webpack --hostname 127.0.0.1 --port 4317`. Open [the local website](http://127.0.0.1:4317/). Run `node --test tests/assessment.test.mjs` and the [website checks](TESTING.md). The assessment needs no environment variables or service subscriptions.
+
+### Asymmetri One
+
+The January 2, 2027 series lives in `content/asymmetri-one.ts` in reading order. Keep its introduction, assignment and implementation together for equal publication dates. This is the founder’s supervised experiment. Its scorecard includes targets, and the assessment follow-up is hypothetical. Keep these field notes separate from formal Project One findings.
+
+Use the typed blocks in `lib/insights.ts` for quotations, prompts, accessible tables and local diagrams. An empty first heading introduces the article. Inline emphasis and code are rendered as text elements. Store no private links, source appendices or draft PDFs. Topic buttons and client-side search combine terms across the public title, description, tags, category and body, including diagram alternatives. The development-only preview rules still apply.

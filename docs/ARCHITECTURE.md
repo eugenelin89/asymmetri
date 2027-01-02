@@ -36,7 +36,7 @@ The `app/court-damage/play` route owns the server-rendered page, its scoped styl
 | `/assessment` | Client-side questionnaire using `lib/assessment.ts` |
 | `/readiness` | Separate control checks and scoring in `lib/readiness.ts` |
 | `/how-we-use-ai`, `/faq` | Role explorer and grouped disclosures |
-| `/insights`, `/insights/[slug]`, `/rss.xml` | Server catalogue, article metadata, static feed and published-only sitemap |
+| `/insights`, `/insights/[slug]`, `/rss.xml` | Server catalogue with typed article blocks, local full-text and topic filtering, article metadata, static feed and published-only sitemap |
 | `/resources`, `/resources/[slug]` | Four static guides from the same JSON used by the offline PDF generator |
 | `/get-in-touch` | Email guide and clipboard fallback |
 | `/jobs` | `app/jobs/page.tsx` renders the partnership posting and email link on the server |

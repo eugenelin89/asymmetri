@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="696" viewBox="0 0 840 696" role="img" aria-labelledby="title desc">
+  <title id="title">One acceptable briefing for the fictional print shop</title>
+  <desc id="desc">Check the missing personal calendar before using either time. Tentatively call dispatch at 9 and prepare the quote at 10 if the driver is covered. Confirming a driver has the earlier deadline. If dispatch already confirmed one, start the quote. Escalate at 9:30 if unresolved. Two interview invitations can wait.</desc>
+  <rect width="840" height="696" fill="#f6f5eb"/>
+  <g stroke="#163d35" stroke-width="1.5">
+    <path d="M18 32 H44 M31 19 V45 M796 32 H822 M809 19 V45 M18 664 H44 M31 651 V677 M796 664 H822 M809 651 V677"/>
+    <path d="M48 112 H792 M48 117 H792"/>
+    <path d="M48 303 H792 M48 459 H792 M48 553 H792" stroke="#7e9084" stroke-dasharray="5 5"/>
+  </g>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#163d35">
+    <text x="54" y="49" font-size="18" font-weight="bold" letter-spacing="2">WORKED EXAMPLE</text>
+    <text x="51" y="94" font-size="44" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif">Print shop briefing</text>
+    <g fill="#007c84">
+      <circle cx="706" cy="42" r="8"/>
+      <circle cx="731" cy="42" r="8" fill="#b53e30"/>
+      <circle cx="756" cy="42" r="8" fill="#e1aa24"/>
+      <circle cx="781" cy="42" r="8" fill="#163d35"/>
+    </g>
+    <text text-anchor="end" x="789" y="90" font-size="23" font-weight="bold">TUESDAY  /  9 AM</text>
+    <g font-weight="bold" font-size="20" fill="#a43421" letter-spacing="1.6">
+      <text x="54" y="156">01   TENTATIVE SCHEDULE</text>
+      <text x="54" y="340">02   PRIORITIES</text>
+      <text x="54" y="495">03   URGENT EXCEPTION</text>
+      <text x="54" y="589">04   JOB STATUS</text>
+    </g>
+    <g font-size="24">
+      <text x="54" y="193">Personal calendar missing. Check it before using either slot. [A]</text>
+      <path d="M66 224 V271" stroke="#5e8475" stroke-width="2"/>
+      <g stroke="#163d35" fill="#f6f5eb" stroke-width="3">
+        <circle cx="66" cy="228" r="6"/>
+        <circle cx="66" cy="269" r="6"/>
+      </g>
+      <g font-weight="bold">
+        <text x="89" y="236">9 am</text>
+        <text x="89" y="277">10–11 am</text>
+      </g>
+      <text x="258" y="236">Call dispatch about Order 17. [C]</text>
+      <text x="258" y="277">Draft the quote if a driver is confirmed. [B, C]</text>
+    </g>
+    <g fill="#163d35">
+      <circle cx="71" cy="376" r="17"/><circle cx="306" cy="376" r="17"/><circle cx="542" cy="376" r="17"/>
+      <path d="M202 376 H275 M266 369 L275 376 L266 383 M441 376 H510 M501 369 L510 376 L501 383" fill="none" stroke="#5e8475" stroke-width="2.5"/>
+    </g>
+    <g fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">
+      <text x="71" y="383">1</text><text x="306" y="383">2</text><text x="542" y="383">3</text>
+    </g>
+    <g font-size="25" font-weight="bold">
+      <text x="99" y="385">Driver</text><text x="334" y="385">Quote</text><text x="570" y="385">Invitations</text>
+    </g>
+    <g font-size="24">
+      <text x="54" y="423">Driver deadline first. If covered, start the quote. Invites wait. [B–D]</text>
+      <text x="54" y="531">No driver by 9:30? Alert the owner. The deadline is 10:45. [C]</text>
+      <text x="54" y="622">Quote due at noon [B] · Driver unconfirmed [C]</text>
+      <text x="54" y="652">Two interview invitations unsent [D]</text>
+    </g>
+  </g>
+</svg>

@@ -1019,3 +1019,7 @@ loads must leave the previous address intact.
 ## Court Damage Web
 
 On `/court-damage/play`, check desktop and phone-width views, keyboard focus, reduced motion, landscape rotation, the real asset download, failure and retry. In the running game, move while taking a shot, switch tabs while moving, resume with one gesture and check that score and inputs were preserved or cleared as appropriate. Test court sound, voice off with captions, fullscreen when supported, first to five, Rematch and the new serve. Compare the release manifest and compiled bytes to the tested player on the actual public URL. Confirm the existing support/privacy and protected Motion pages on apex and www. Record each browser, version and input method.
+
+### Knowledge Base series
+
+Run `node --experimental-strip-types --test tests/consulting.test.mjs`. On the published index choose Asymmetri One and verify the three entries appear in reading order. Search for “dispatch” and check the morning brief. Try an absent term and clear both filters. Check full-size diagrams, prompt wrapping, scorecard columns, table headings, keyboard contents links, canonicals, feed, homepage and sitemap on mobile and desktop.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="510" viewBox="0 0 840 510" role="img" aria-labelledby="title desc">
+  <title id="title">How the request reaches the model</title>
+  <desc id="desc">The adapter checks the final user message. An ordinary message stays in conversation. For Alex brief, a restricted reader first fetches selected evidence. Both paths lead to a model request. The model itself has no executable tools.</desc>
+  <rect x="0" y="0" width="840" height="510" fill="#163d35"/>
+  <text x="36" y="45" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#d6e6ba" letter-spacing="1.8" font-weight="bold">INSIDE HERMES</text>
+  <text x="34" y="98" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="41" fill="#fffdf3">Which messages need a lookup?</text>
+  <rect x="174" y="128" width="492" height="62" rx="8" fill="#fffdf3"/>
+  <text x="420" y="168" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">The adapter checks my message</text>
+  <path d="M420 190V215H209V246 M420 215H631V246" fill="none" stroke="#d6e6ba" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 239.5 L209 250 L202 239.5Z" fill="#d6e6ba" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M638 239.5 L631 250 L624 239.5Z" fill="#d6e6ba" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="30" y="252" width="358" height="106" rx="8" fill="#102f2a" stroke="#678774" stroke-width="1.5"/>
+  <rect x="452" y="252" width="358" height="106" rx="8" fill="#d6e6ba"/>
+  <text x="209" y="293" font-family="Arial, 'Liberation Sans', sans-serif" font-size="27" fill="#fffdf3" font-weight="bold" text-anchor="middle">Ordinary chat</text>
+  <text x="209" y="331" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3" text-anchor="middle">No new source lookup</text>
+  <text x="631" y="293" font-family="'Courier New', 'Liberation Mono', monospace" font-size="27" fill="#163d35" font-weight="bold" text-anchor="middle">Alex brief</text>
+  <text x="631" y="331" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#163d35" text-anchor="middle">Reader adds facts and gaps</text>
+  <path d="M209 358V388H631V358 M420 388V416" fill="none" stroke="#d6e6ba" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M427 410.5 L420 421 L413 410.5Z" fill="#d6e6ba" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="83" y="423" width="674" height="60" rx="7" fill="#fffdf3"/>
+  <text x="420" y="462" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Model writes the reply  ·  No tool calls</text>
+</svg>

@@ -8,6 +8,8 @@ Follow the [consulting guide](CONSULTING_WEBSITE.md). Edit `capabilities`, `cons
 
 Keep [Project One](CONSULTING_WEBSITE.md#project-one) in development until evidence changes. Its proposed roles, fictional reports and published findings have different sources. Use the five decisions in `consulting.decisions` for service order. Keep the free exercise separate from the paid review.
 
+For the [Asymmetri One series](CONSULTING_WEBSITE.md#asymmetri-one), edit the approved field notes in `content/asymmetri-one.ts` and update the asset manifest when diagrams change.
+
 The consulting guide covers [publishing and localization](CONSULTING_WEBSITE.md#insights-and-local-drafts). Edit `content/practice.ts` for reviewed founder roles, `content/faq.ts` for questions, `content/readiness.ts` for the separate implementation check and `content/resources.json` for the four guides. Keep private drafts and translations outside Git.
 
 The consulting footer and Projects directory link to `/jobs`. Edit `jobs` in `content/site.ts` for the position, proposed terms, responsibilities and goals. The page introduction and invitation live in `app/jobs/page.tsx`. Keep the 90-day proposal, absence of base salary, negotiated revenue sharing and possible future equity explicit. Labs is recruiting for a collaboration focused on Motion, the Sports product. Applications open the shared company inbox in the visitor’s email app.

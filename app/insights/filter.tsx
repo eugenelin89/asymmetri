@@ -5,25 +5,35 @@ import { useState } from "react";
 import { categories, type Article } from "@/lib/insights";
 import s from "../consulting.module.css";
 
-type Listing = Pick<Article, "title" | "description" | "slug" | "category"> & { label: string };
+type Listing = Pick<Article, "title" | "description" | "slug" | "category"> & {
+  label: string;
+  searchText: string;
+};
 
 export function Filter({ entries }: { entries: Listing[] }) {
   const [category, setCategory] = useState("");
-  const matches = entries.filter(item => !category || item.category === category);
-  return <section className={s.detail}>
+  const [query, setQuery] = useState("");
+  const terms = query.toLowerCase().trim().split(/\s+/);
+  const matches = entries.filter(item => (!category || item.category === category) &&
+    terms.every(term => item.searchText.includes(term)));
+  const topics = categories.filter(name => entries.some(entry => entry.category === name));
+
+  return <section className={s.detail} aria-label="Browse articles">
     <div className={s.inquiry}>
-      <h2>Browse articles</h2>
-      <label>Category<select value={category} onChange={e => setCategory(e.target.value)}>
-        <option value="">All categories</option>
-        {categories.filter(name => entries.some(entry => entry.category === name)).map(name => <option key={name}>{name}</option>)}
-      </select></label>
+      <input type="search" aria-label="Search articles" placeholder="Search articles and tags"
+        value={query} onChange={event => setQuery(event.target.value)} />
+      <div className={s.sectors} role="group" aria-label="Filter by topic">
+        {["", ...topics].map(name => <button key={name} type="button"
+          aria-pressed={category === name} onClick={() => setCategory(name)}>{name || "All"}</button>)}
+      </div>
     </div>
-    <div aria-live="polite">
-      {matches.map(item => <a className={s.sample} key={item.slug} href={`/insights/${item.slug}`}>
-        <p className={s.eyebrow}>{item.category} · {item.label}</p>
-        <h3>{item.title} →</h3><p>{item.description}</p>
-      </a>)}
-      {!matches.length && <p>No articles published {category && "in this category "}yet. Explore the <Link prefetch={false} href="/resources">free checklists and sample report</Link> or see <a href="/how-we-use-ai">how we use AI</a>.</p>}
-    </div>
+    <p role="status">{matches.length} {matches.length === 1 ? "article" : "articles"}</p>
+    {matches.map(item => <a className={s.sample} key={item.slug} href={`/insights/${item.slug}`}>
+      <p className={s.eyebrow}>{item.category} · {item.label}</p>
+      <h2>{item.title} →</h2><p>{item.description}</p>
+    </a>)}
+    {!matches.length && (entries.length ?
+      <button className={s.button} onClick={() => { setQuery(""); setCategory(""); }}>Clear search and filters</button> :
+      <p>Explore the <Link prefetch={false} href="/resources">free checklists and sample report</Link>.</p>)}
   </section>;
 }

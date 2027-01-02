@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="408" viewBox="0 0 840 408" role="img" aria-labelledby="title desc">
+  <title id="title">The click and the evidence</title>
+  <desc id="desc">In two early expired reviews there was no ledger entry or new Drive file. A later frozen-looking approval page corresponded to one accepted batch and three Drive items. Check both the ledger and Google before retrying.</desc>
+  <rect x="0" y="0" width="840" height="408" fill="#f6f5eb"/>
+  <text x="36" y="45" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">GOOGLE DRIVE  /  WHAT WE FOUND</text>
+  <text x="34" y="101" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="43" fill="#163d35">Did the change go through?</text>
+  <path d="M33 130H807 M33 192H807 M33 254H807 M33 316H807" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M225 130V316 M502 130V316" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="168" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold">CHECK</text>
+  <text x="363" y="169" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#aa3926" font-weight="bold" text-anchor="middle">Expired review</text>
+  <text x="655" y="169" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold" text-anchor="middle">Page looked frozen</text>
+  <text x="38" y="231" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold">Server ledger</text>
+  <text x="363" y="232" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" text-anchor="middle">No entry</text>
+  <text x="655" y="232" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" text-anchor="middle">1 accepted batch</text>
+  <text x="38" y="294" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold">Drive folder</text>
+  <text x="363" y="294" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" text-anchor="middle">Empty</text>
+  <text x="655" y="294" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" text-anchor="middle">3 verified items</text>
+  <rect x="0" y="344" width="840" height="64" fill="#163d35"/>
+  <text x="420" y="384" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">If the two records disagree, pause and investigate.</text>
+</svg>

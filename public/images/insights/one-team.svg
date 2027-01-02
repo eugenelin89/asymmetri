@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="442" viewBox="0 0 840 442" role="img" aria-labelledby="title desc">
+  <title id="title">Three proposed jobs, one active assistant</title>
+  <desc id="desc">Eugene reviews and decides. Alex is the active chief of staff. The plan starts Morgan’s research work as a reusable procedure. Riley remains unassigned.</desc>
+  <rect x="0" y="0" width="840" height="442" fill="#163d35"/>
+  <text x="36" y="46" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#d6e6ba" letter-spacing="1.8" font-weight="bold">ASYMMETRI ONE   /   1 JANUARY 2027</text>
+  <text x="33" y="106" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="46" fill="#fffdf3">Who’s doing the work?</text>
+  <path d="M35 132H805" fill="none" stroke="#709082" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 203H806" fill="none" stroke="#476c5e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="170" r="11" fill="#fffdf3"/>
+  <circle cx="49" cy="170" r="4" fill="#163d35"/>
+  <text x="733" y="178" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#fffdf3" font-weight="bold" text-anchor="middle">OWNER</text>
+  <text x="79" y="180" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="31" fill="#fffdf3">Eugene</text>
+  <text x="218" y="179" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3" font-weight="bold">Founder</text>
+  <text x="408" y="179" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3">Final decisions</text>
+  <path d="M34 275H806" fill="none" stroke="#476c5e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="242" r="11" fill="#d6e6ba"/>
+  <circle cx="49" cy="242" r="4" fill="#163d35"/>
+  <text x="733" y="250" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#d6e6ba" font-weight="bold" text-anchor="middle">ACTIVE</text>
+  <text x="79" y="252" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="31" fill="#fffdf3">Alex</text>
+  <text x="218" y="251" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3" font-weight="bold">Chief of staff</text>
+  <text x="408" y="251" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3">Morning brief</text>
+  <path d="M34 347H806" fill="none" stroke="#476c5e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="314" r="10" fill="none" stroke="#ff9e7e" stroke-width="2.5"/>
+  <text x="733" y="322" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#ff9e7e" font-weight="bold" text-anchor="middle">PLANNED</text>
+  <text x="79" y="324" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="31" fill="#fffdf3">Morgan</text>
+  <text x="218" y="323" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3" font-weight="bold">Research</text>
+  <text x="408" y="323" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3">Reusable instructions</text>
+  <circle cx="49" cy="386" r="10" fill="none" stroke="#b9c8bc" stroke-width="2.5"/>
+  <text x="733" y="394" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#fffdf3" font-weight="bold" text-anchor="middle">OPEN</text>
+  <text x="79" y="396" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="31" fill="#fffdf3">Riley</text>
+  <text x="218" y="395" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3" font-weight="bold">Role on hold</text>
+  <text x="408" y="395" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#fffdf3">No duties assigned</text>
+</svg>

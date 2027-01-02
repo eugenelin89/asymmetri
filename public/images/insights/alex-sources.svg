@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="439" viewBox="0 0 840 439" role="img" aria-labelledby="title desc">
+  <title id="title">Three accounts, seven inputs</title>
+  <desc id="desc">The combined read check retrieved GitHub documents, issues and commits, business Gmail, Calendar and Drive, and only personal busy intervals. Personal mail and files were excluded.</desc>
+  <rect x="0" y="0" width="840" height="439" fill="#f6f5eb"/>
+  <text x="36" y="43" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">COMBINED READ TEST</text>
+  <text x="34" y="98" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="42" fill="#163d35">Seven inputs for a morning brief</text>
+  <path d="M35 126H805" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="172" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold">GitHub</text>
+  <rect x="253" y="136" width="172" height="54" rx="6" fill="#163d35"/>
+  <text x="339" y="171" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">Documents</text>
+  <rect x="440" y="136" width="172" height="54" rx="6" fill="#163d35"/>
+  <text x="526" y="171" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">Issues</text>
+  <rect x="627" y="136" width="172" height="54" rx="6" fill="#163d35"/>
+  <text x="713" y="171" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">Commits</text>
+  <path d="M35 202H805" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="248" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold">Work Google</text>
+  <rect x="253" y="212" width="172" height="54" rx="6" fill="#c9e1d7"/>
+  <text x="339" y="247" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold" text-anchor="middle">Calendar</text>
+  <rect x="440" y="212" width="172" height="54" rx="6" fill="#c9e1d7"/>
+  <text x="526" y="247" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold" text-anchor="middle">Gmail</text>
+  <rect x="627" y="212" width="172" height="54" rx="6" fill="#c9e1d7"/>
+  <text x="713" y="247" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold" text-anchor="middle">Drive</text>
+  <path d="M35 278H805" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="324" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold">Personal Google</text>
+  <rect x="253" y="288" width="172" height="54" rx="6" fill="#d6e6ba"/>
+  <text x="339" y="323" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold" text-anchor="middle">Busy times</text>
+  <rect x="440" y="288" width="359" height="54" rx="6" fill="none" stroke="#ac7566" stroke-width="1.5"/>
+  <text x="619" y="323" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#aa3926" font-weight="bold" text-anchor="middle">No personal email or files</text>
+  <path d="M35 354H805" fill="none" stroke="#becdc1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="396" r="9" fill="#163d35"/>
+  <circle cx="79" cy="396" r="9" fill="#163d35"/>
+  <circle cx="106" cy="396" r="9" fill="#163d35"/>
+  <circle cx="133" cy="396" r="9" fill="#42816c"/>
+  <circle cx="160" cy="396" r="9" fill="#42816c"/>
+  <circle cx="187" cy="396" r="9" fill="#42816c"/>
+  <circle cx="214" cy="396" r="9" fill="#82a34e"/>
+  <text x="249" y="404" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35">3 from GitHub, 3 from work, 1 personal calendar</text>
+</svg>

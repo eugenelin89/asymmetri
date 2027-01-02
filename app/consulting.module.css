@@ -86,7 +86,7 @@
 .page .textLink, .email, .index a, .address, .inner p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .textLink { margin-top: 16px; }
 .actions > *, .copy .textLink { margin-top: 0; }
-.textLink:hover, .serviceList a:hover h3, .index a:hover, .sample:hover h3, .email:hover { color: var(--accent); }
+.textLink:hover, .serviceList a:hover h3, .index a:hover, .sample:hover :is(h2,h3), .email:hover { color: var(--accent); }
 .updates, .services, .faq, .contact {
   padding: clamp(44px, 5vw, 76px) max(5%, calc((100% - 1152px)/2));
   text-align: center;
@@ -256,12 +256,14 @@
 .inquiry { min-width: 0; }
 .inquiry legend { font: 500 2rem/1.2 var(--serif); margin-bottom: 14px; }
 .inquiry label { display: block; margin-block: 18px; font-weight: 600; }
-.inquiry :is(select,textarea) { width: 100%; padding: 12px; background: white; border: 1px solid var(--muted); margin-top: 6px; font-weight: 400; }
+.inquiry :is(select,textarea,input[type="search"]) { width: 100%; padding: 12px; background: white; border: 1px solid var(--muted); margin-top: 6px; font-weight: 400; }
 .page select:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .inquiry .sample { margin: 0; padding: 16px 0; }
 .inquiry .sample span { display: block; font-weight: 400; color: var(--muted); }
 .inquiry .sample input[type="text"] { width: 100%; max-width: 260px; padding: 10px; border: 1px solid var(--muted); margin-top: 6px; }
 .inquiry .sample input[type="checkbox"] { width: 20px; height: 20px; vertical-align: middle; accent-color: var(--green); }
+.inquiry .sectors { flex-direction: row; gap: 6px; margin: 16px 0 20px; }
+.inquiry .sectors button { padding: 7px 12px; min-height: 44px; font-size: .92rem; border: 1px solid #778c81; }
 .sample h3 { font-size: 1.3rem; }
 @media print {
   .inquiry .sample { break-inside: avoid; }

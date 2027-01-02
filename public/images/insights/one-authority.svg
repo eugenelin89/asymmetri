@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="355" viewBox="0 0 840 355" role="img" aria-labelledby="title desc">
+  <title id="title">How far does permission go?</title>
+  <desc id="desc">A fictional request to see a demo allows checking availability and suggesting times. A booking requires agreement on a time and authority to put it on the calendar. Nothing was booked.</desc>
+  <rect x="0" y="0" width="840" height="355" fill="#edf3e9"/>
+  <text x="34" y="46" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">PRACTICE REQUEST  /  NO MEETING BOOKED</text>
+  <text x="31" y="102" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="43" fill="#163d35">“Can we arrange a demo?”</text>
+  <path d="M65 144V302" fill="none" stroke="#7f9d8c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="65" cy="153" r="19" fill="#163d35"/>
+  <text x="65" y="161" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+  <text x="105" y="161" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#163d35" font-weight="bold">Check</text>
+  <text x="257" y="161" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35">Which times could work for me?</text>
+  <path d="M105 189 H804" fill="none" stroke="#becdc1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="65" cy="226" r="19" fill="#163d35"/>
+  <text x="65" y="234" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+  <text x="105" y="234" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#163d35" font-weight="bold">Suggest</text>
+  <text x="257" y="234" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35">Offer options for the customer to consider.</text>
+  <path d="M105 262 H804" fill="none" stroke="#becdc1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="65" cy="299" r="19" fill="#aa3926"/>
+  <path d="M56 299h18" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="105" y="307" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#aa3926" font-weight="bold">Stop</text>
+  <text x="257" y="307" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#aa3926">Agree on a time and get approval to book.</text>
+</svg>

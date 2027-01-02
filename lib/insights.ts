@@ -1,5 +1,5 @@
 export const categories = [
-  "Practical AI", "Business Automation", "AI Engineering", "AI Operations",
+  "Asymmetri One", "Practical AI", "Business Automation", "AI Engineering", "AI Operations",
   "Small Business Technology", "AI Experiments", "Founder Notes",
 ] as const;
 
@@ -14,6 +14,12 @@ export type Finding = {
   limitations: string;
 };
 
+export type ArticleBlock = string
+  | { image: string; alt: string; width: number; height: number }
+  | { quote: string }
+  | { prompt: string }
+  | { headers: string[]; rows: string[][] };
+
 export type Article = {
   finding?: Finding;
   slug: string;
@@ -23,8 +29,9 @@ export type Article = {
   updated: string;
   category: typeof categories[number];
   tags: string[];
-  illustration: { caption: string; stages: string[] };
-  sections: { heading: string; paragraphs: string[] }[];
+  seriesLabel?: string;
+  illustration?: { caption: string; stages: string[] };
+  sections: { heading: string; paragraphs: ArticleBlock[] }[];
   sources: { title: string; url: string }[];
   related: string[];
   services: string[];
@@ -40,8 +47,20 @@ export function publishedOnly(items: Article[]) {
     .sort((a, b) => b.published.localeCompare(a.published));
 }
 
+export function articleText(article: Article) {
+  return article.sections.flatMap(({ heading, paragraphs }) => [
+    heading, ...paragraphs.map(block => {
+      if (typeof block === "string") return block;
+      if ("prompt" in block) return block.prompt;
+      if ("quote" in block) return block.quote;
+      if ("image" in block) return block.alt;
+      return [...block.headers, ...block.rows.flat()].join(" ");
+    }),
+  ]).join(" ").replace(/[*`]/g, "").trim();
+}
+
 export function readingTime(article: Article) {
-  const words = article.sections.flatMap(part => part.paragraphs).join(" ").trim().split(/\s+/);
+  const words = articleText(article).split(/\s+/);
   return Math.max(1, Math.ceil(words.length / 200));
 }
 

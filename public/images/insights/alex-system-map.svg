@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="662" viewBox="0 0 840 662" role="img" aria-labelledby="title desc">
+  <title id="title">Where Alex runs and where data goes</title>
+  <desc id="desc">A mobile app or browser reaches Nginx over HTTPS. The Hermes gateway in Docker uses Nous sign-in, an external model and a persistent volume. Only explicit source requests use the host reader to fetch data from GitHub or Google. The separate approval system is omitted.</desc>
+  <rect x="0" y="0" width="840" height="662" fill="#f6f5eb"/>
+  <text x="34" y="43" font-family="Arial, 'Liberation Sans', sans-serif" font-size="18" fill="#aa3926" letter-spacing="1.8" font-weight="bold">CHAT AND SOURCE LOOKUPS</text>
+  <rect x="43" y="74" width="26" height="43" rx="5" fill="none" stroke="#163d35" stroke-width="2.5"/>
+  <path d="M52 79h8" fill="none" stroke="#163d35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="56" cy="111" r="1.7" fill="#163d35"/>
+  <text x="86" y="104" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold">iPhone app</text>
+  <rect x="274" y="75" width="49" height="31" rx="4" fill="none" stroke="#163d35" stroke-width="2.5"/>
+  <path d="M298.5 106v9m-12 0h24" fill="none" stroke="#163d35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="343" y="104" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#163d35" font-weight="bold">Browser</text>
+  <path d="M131 128 V140 H355 V128 M245 140 V215" fill="none" stroke="#163d35" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="165" width="459" height="470" rx="14" fill="#dde9dc" stroke="#becdc1" stroke-width="1.5"/>
+  <path d="M245 149 V206" fill="none" stroke="#163d35" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M252 203.5 L245 214 L238 203.5Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="266" y="188" font-family="Arial, 'Liberation Sans', sans-serif" font-size="19" fill="#50685e" font-weight="bold">HTTPS</text>
+  <rect x="52" y="215" width="411" height="68" rx="7" fill="#ffffff"/>
+  <text x="257" y="257" font-family="Arial, 'Liberation Sans', sans-serif" font-size="29" fill="#163d35" font-weight="bold" text-anchor="middle">Nginx</text>
+  <path d="M257 283V321" fill="none" stroke="#163d35" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M264 313.5 L257 324 L250 313.5Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="275" y="311" font-family="Arial, 'Liberation Sans', sans-serif" font-size="19" fill="#50685e">Local connection</text>
+  <rect x="52" y="325" width="411" height="114" rx="7" fill="#163d35"/>
+  <text x="257" y="372" font-family="Arial, 'Liberation Sans', sans-serif" font-size="32" fill="#ffffff" font-weight="bold" text-anchor="middle">Hermes gateway</text>
+  <text x="257" y="406" font-family="Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#d6e6ba" text-anchor="middle">Executive container</text>
+  <path d="M153 442V484 M365 442V484" fill="none" stroke="#163d35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M147 450 L153 441 L159 450Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159 476 L153 485 L147 476Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M359 450 L365 441 L371 450Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M371 476 L365 485 L359 476Z" fill="#163d35" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="52" y="487" width="201" height="88" rx="7" fill="#ffffff"/>
+  <rect x="266" y="487" width="197" height="88" rx="7" fill="#ffffff"/>
+  <text x="152.5" y="522" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold" text-anchor="middle">Volume</text>
+  <text x="152.5" y="553" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#163d35" text-anchor="middle">Role and chats</text>
+  <text x="364.5" y="522" font-family="Arial, 'Liberation Sans', sans-serif" font-size="24" fill="#163d35" font-weight="bold" text-anchor="middle">Reader</text>
+  <text x="364.5" y="553" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#163d35" text-anchor="middle">Selected facts</text>
+  <text x="257" y="613" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#163d35" letter-spacing="1.8" font-weight="bold" text-anchor="middle">MY DIGITALOCEAN SERVER</text>
+  <text x="668" y="185" font-family="Arial, 'Liberation Sans', sans-serif" font-size="17" fill="#50685e" letter-spacing="1.8" font-weight="bold" text-anchor="middle">EXTERNAL SERVICES</text>
+  <rect x="531" y="216" width="278" height="88" rx="7" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <text x="670" y="252" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Nous Portal</text>
+  <text x="670" y="282" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">Owner sign-in</text>
+  <rect x="531" y="353" width="278" height="88" rx="7" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <text x="670" y="389" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">Model provider</text>
+  <text x="670" y="419" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">Writes the brief</text>
+  <rect x="531" y="487" width="278" height="88" rx="7" fill="#ffffff" stroke="#becdc1" stroke-width="1.5"/>
+  <text x="670" y="523" font-family="Arial, 'Liberation Sans', sans-serif" font-size="25" fill="#163d35" font-weight="bold" text-anchor="middle">GitHub + Google</text>
+  <text x="670" y="553" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e" text-anchor="middle">Supply records</text>
+  <path d="M465 350H501V260H529 M465 397H529 M465 531H529" fill="none" stroke="#14694f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M474 356 L465 350 L474 344Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M520 254 L529 260 L520 266Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M474 403 L465 397 L474 391Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M520 391 L529 397 L520 403Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M474 537 L465 531 L474 525Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M520 525 L529 531 L520 537Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529 620H579" fill="none" stroke="#14694f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M538 626 L529 620 L538 614Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M570 614 L579 620 L570 626Z" fill="#14694f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="591" y="627" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21" fill="#50685e">Request and reply</text>
+</svg>

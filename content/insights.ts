@@ -1,7 +1,9 @@
+import { asymmetriOne } from "./asymmetri-one";
 import { publishedOnly, type Article } from "@/lib/insights";
 
 // Add approved, dated articles here. Private drafts live outside the checkout.
 const catalogue: Article[] = [
+  ...asymmetriOne,
   {
     "status": "published",
     "slug": "n8n-or-python",
