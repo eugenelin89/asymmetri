@@ -27,6 +27,9 @@ export default function Services() {
       <p>Start with a paid review of one workflow. You decide after each step whether to go further.</p>
       <p>Still choosing a task? Try the <a href={navigation.assessment.href}>free online exercises</a> or <a href={navigation.contact.href}>request a free 30-minute call</a>. The written review is a separate service.</p>
     </div>
+    <nav className={s.index} aria-label="Jump to a service area">
+      {capabilities.map(item => <a key={item.id} href={`#${item.id}`}>{item.title} ↓</a>)}
+    </nav>
     <ol className={s.decisions}>
       {consulting.decisions.map((stage, index) => <li key={stage.name}>
         <span className={s.number}>0{index + 1}</span>
@@ -41,9 +44,6 @@ export default function Services() {
       <a href={consulting.explore.readiness.href}>Check implementation readiness →</a>
       <a href={consulting.explore.resources.href}>See the sample assessment and worksheets →</a>
     </nav>
-    <nav className={s.index} aria-label="Services">{capabilities.map(item =>
-      <a key={item.id} href={`#${item.id}`}>{item.title}</a>
-    )}</nav>
     {capabilities.map((group, index) => <section key={group.id} className={s.detail} id={group.id} tabIndex={-1}>
       <div>
         <p className={s.eyebrow}>0{index + 1} / {group.verb}</p>

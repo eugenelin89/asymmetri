@@ -36,7 +36,7 @@ try {
       assert.equal(new URL(await page.locator("link[rel=canonical]").getAttribute("href")).href, "https://asymmetri.co" + path);
       assert.equal(await page.locator('meta[property="og:title"]').getAttribute("content"), await page.title());
       await fit();
-      assert.deepEqual(await page.locator("header nav a, main button, main label, main a:not(p a)").evaluateAll(elements =>
+      assert.deepEqual(await page.locator("header nav a:visible, main button, main label, main a:not(p a)").evaluateAll(elements =>
         elements.filter(el => el.getBoundingClientRect().height < 44).map(el => el.innerText)), []);
       await shot((path.slice(1) || "home") + "-" + width);
       await page.keyboard.press("Tab");
@@ -76,7 +76,7 @@ try {
     "personal-assistant", "automation", "integration", "custom-applications", "knowledge", "project-management",
     "agents", "workflow-monitoring", "maintenance", "systems", "recovery", "application-monitoring", "quality",
     "cost", "handover", "advisory"];
-  assert.deepEqual(await page.locator("details").evaluateAll(items => items.map(el => el.id)), ids);
+  assert.deepEqual(await page.locator("main details").evaluateAll(items => items.map(el => el.id)), ids);
   assert.deepEqual(await page.locator("main script[type='application/ld+json']").evaluate(el =>
     JSON.parse(el.textContent)["@graph"].map(item => item.url.split("#")[1])), ids);
   for (const id of ids) assert.equal(await page.locator(`#${id} a[href^='mailto:']`).count(), 1);

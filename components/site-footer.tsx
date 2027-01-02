@@ -1,4 +1,4 @@
-import { site } from "@/content/site";
+import { site, consulting } from "@/content/site";
 import { Logo } from "@/components/logo";
 
 export function SiteFooter({ contactId }: { contactId?: string }) {
@@ -11,6 +11,7 @@ export function SiteFooter({ contactId }: { contactId?: string }) {
         </div>
         <div className="site-footer__meta">
           <nav className="site-footer__links" aria-label="Company and products">
+            <a href={consulting.projects.href}>{consulting.projects.label}</a>
             {site.companyNavigation.map((item) => (
               <a key={item.href} href={item.href}>{item.label}</a>
             ))}

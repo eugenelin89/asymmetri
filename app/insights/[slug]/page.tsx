@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ConsultingPage, ContactActions } from "@/components/consulting-shell";
 import { published, reviewArticles } from "@/content/insights";
-import { capabilities, site } from "@/content/site";
+import { capabilities, consulting, site } from "@/content/site";
 import { readingTime } from "@/lib/insights";
 import { pageMetadata } from "@/lib/metadata";
 import s from "../../consulting.module.css";
@@ -46,6 +46,7 @@ export default async function ArticlePage({ params }: Props) {
     {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />}
     <article className={a.story}>
       <header className={s.intro}>
+        <a className={s.textLink} href={consulting.navigation.insights.href}>← All insights</a>
         <p className={s.eyebrow}>{item.status === "draft" ? "Local draft · Awaiting approval" : item.published} / {item.category}</p>
         <h1>{item.title}</h1>
         <p>{item.description}</p>

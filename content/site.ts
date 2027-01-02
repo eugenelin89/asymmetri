@@ -231,8 +231,6 @@ export const site = {
         { label: gisApps.name, href: gisApps.path },
       ],
     },
-    { label: "About", href: "/about" },
-    { label: "Contact", href: `mailto:${contactEmail}` },
   ] satisfies PrimaryNavItem[],
   companyNavigation: [
     { label: "About Asymmetri", href: "/about" },
@@ -2043,8 +2041,8 @@ export const consulting = {
   projects,
   navigation: {
     services: { label: "Services", href: "/services" },
-    work: { label: "Work", href: "/portfolio" },
-    insights: { label: "Insights", href: "/insights" },
+    work: { label: "Portfolio", href: "/portfolio" },
+    insights: { label: "Insights & articles", href: "/insights" },
     about: { label: "About", href: "/about" },
     contact: { label: "Contact", href: "/get-in-touch" },
     assessment: { label: "Free AI Assessment", href: "/assessment" },
@@ -2077,8 +2075,8 @@ export const consulting = {
   },
   explore: {
     projectOne: { label: "Project One", href: "/project-one" },
-    resources: { label: "Resources", href: "/resources" },
-    readiness: { label: "AI readiness", href: "/readiness" },
+    resources: { label: "Guides & downloads", href: "/resources" },
+    readiness: { label: "AI readiness check", href: "/readiness" },
     practice: { label: "How we use AI", href: "/how-we-use-ai" },
     faq: { label: "FAQ", href: "/faq" },
     projects,
@@ -2395,8 +2393,39 @@ export const jobs = {
   ],
 } as const;
 
+const { navigation: main, explore } = consulting;
+
+export const menuGroups = {
+  work: { label: "Work", items: [main.work, explore.projectOne, explore.practice] },
+  learn: { label: "Learn", items: [main.insights, explore.resources, explore.readiness, explore.faq] },
+  company: { label: "Company", items: [main.about, jobs, main.contact] },
+} as const;
+
+export const productNavigation: PrimaryNavItem[] = [
+  ...site.navigation,
+  { label: "More", href: projects.href, children: [
+    projects, main.services, ...menuGroups.learn.items, main.about,
+  ] },
+  main.contact,
+];
+
+const projectLinks = [
+  { label: "All projects", href: projects.href },
+  { label: divisions.sports.name, href: divisions.sports.path },
+  { label: motion.name, href: motion.path },
+  { label: divisions.labs.name, href: divisions.labs.path },
+  { label: gisApps.name, href: gisApps.path },
+];
+
+export const footerGroups = [
+  { label: "Consulting", items: [main.services, main.assessment, ...menuGroups.work.items] },
+  menuGroups.learn,
+  { label: "Projects", items: projectLinks },
+  menuGroups.company,
+];
+
 export const pageDirectory = [
-  { title: "Products & their resources", description: "Each product has its own story, support and privacy information.", pages: [
+  { title: "Apps, games & support", description: "Each product has its own story, support and privacy information.", pages: [
     { title: "Asymmetri Motion", href: "/motion", description: "Pitching video review for iPhone.", links: [{ label: "Tutorial", href: "/tutorial" }, { label: "Support", href: "/support" }, { label: "Privacy", href: "/privacy" }] },
     { title: "OpenMP3", href: "/mymusic/openmp3", description: "The OpenMP3 product page and app resources.", links: [{ label: "Support", href: "/mymusic/openmp3/support" }, { label: "Privacy", href: "/mymusic/openmp3/privacy" }] },
     { title: "My Music", href: "/mymusic", description: "A browser music player for public Google Drive folders.", links: [] },
@@ -2404,7 +2433,7 @@ export const pageDirectory = [
     { title: "Court Damage", href: "/court-damage/play", description: "Play an arcade doubles match in your browser.", links: [{ label: "Support", href: "/court-damage/support" }, { label: "Privacy", href: "/court-damage/privacy" }] },
     { title: "Creekside Courier", href: "/creekside-courier/support.html", description: "Resources for the Creekside Courier game.", links: [{ label: "Privacy", href: "/creekside-courier/privacy.html" }, { label: "Map data", href: "/creekside-courier/creekside-map-data.zip" }] },
   ] },
-  { title: "Places to explore", description: "Independent, experimental worlds. The campus projects are unofficial.", pages: [
+  { title: "Virtual worlds", description: "Independent, experimental worlds. The campus projects are unofficial.", pages: [
     { title: "Virtual Worlds", href: "/labs/gis", description: "The collection of city and campus experiments.", links: [] },
     { title: "Vancouver, City in Progress", href: "/labs/vancouver", description: "Explore False Creek.", links: [] },
     { title: "Surrey, City of Adventure", href: "/labs/surrey", description: "Explore a fictionalized Surrey City Centre.", links: [] },
@@ -2418,15 +2447,14 @@ export const pageDirectory = [
     { title: "BotSquad", href: "/botsquad", description: "An experiment in persistent AI teams.", links: [{ label: "Research", href: "/botsquad/research" }, { label: "Ask BotSquad", href: "/botsquad/ask" }] },
     { title: "BotSquad Trade", href: "/botsquad/trade", description: "Research, decisions and the public archive. Individual records are available within the archive.", links: [{ label: "Technical guide", href: "/botsquad/trade/guide" }, { label: "HQ guide", href: "/botsquad/trade/hq-guide" }, { label: "Methodology", href: "/botsquad/trade/methodology" }] },
   ] },
-  { title: "Background & collections", description: "The existing Sports, Labs and company pages.", pages: [
+  { title: "Company & divisions", description: "Meet the founder, explore the two divisions or find current openings.", pages: [
     { title: "Asymmetri Sports", href: "/sports", description: "Sports technology and the Motion family.", links: [] },
     { title: "Asymmetri Labs", href: "/labs", description: "An open-source playground.", links: [] },
     { title: "About Asymmetri", href: "/about", description: "Meet Eugene Lin and read how Asymmetri began.", links: [] },
     { title: jobs.label, href: jobs.href, description: jobs.title, links: [] },
   ] },
   { title: "Consulting resources", description: "Explore a workflow or plan a supervised trial.", pages: [
-    ...[consulting.navigation.insights, consulting.navigation.assessment, consulting.explore.readiness,
-      consulting.explore.projectOne, consulting.explore.practice, consulting.explore.resources, consulting.explore.faq].map(item => ({
+    ...[main.services, main.assessment, ...menuGroups.work.items, ...menuGroups.learn.items, main.contact].map(item => ({
         title: item.label, href: item.href, description: "", links: [],
       })),
   ] },

@@ -17,7 +17,10 @@ export default function FAQ() {
       <h1>Before you <em>commit.</em></h1>
       <p>Compare <a href="/services">services</a>, check your assumptions with the <Link prefetch={false} href="/resources/roi">ROI worksheet</Link> or explore <Link href="/insights">Insights</Link>.</p>
     </div>
-    {questions.map(([group, entries]) => <section className={s.detail} key={group}>
+    <nav className={s.index} aria-label="Question topics">
+      {questions.map(([group], index) => <a key={group} href={`#topic-${index + 1}`}>{group} ↓</a>)}
+    </nav>
+    {questions.map(([group, entries], index) => <section className={s.detail} key={group} id={`topic-${index + 1}`}>
       <h2>{group}</h2>
       <div>{entries.map(([question, answer]) => <details key={question} className={s.disclosure}>
         <summary>{question}</summary><p>{answer}</p>

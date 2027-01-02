@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/content/site";
+import { site, productNavigation } from "@/content/site";
 import { Logo } from "@/components/logo";
 import { SiteNavigation } from "@/components/site-navigation";
 
@@ -13,7 +13,7 @@ export function SiteHeader() {
         <Link href="/" className="site-header__brand" aria-label={`${site.company.name} home`}>
           <Logo tone="ink" />
         </Link>
-        <SiteNavigation items={site.navigation} />
+        <SiteNavigation items={productNavigation} />
       </div>
     </header>
   );

@@ -2,6 +2,12 @@
 
 Asymmetri specializes in AI Workforce Consulting & Engineering for small businesses. Sports and Labs remain peer collections. Projects and Jobs retain their URLs and share the consulting header and footer. Product routes keep their own navigation and content.
 
+## Navigation and future publishing
+
+Services and Projects open directly. Work groups portfolio examples, Project One and current AI practices. Learn links to articles, downloadable guides, the readiness check and FAQs. Company groups About and Jobs, with Contact inside it on small screens. Sports and Labs keep their own menus and offer a return path through More and the footer. Preserve the existing numbered directory fragments when adding collections.
+
+The knowledge base can grow under Learn, using topics for long-lived answers and the existing URLs for articles and downloads. Keep dated news (即時動態) separate from reference material. When the first announcement is approved, give updates a chronological index and a short homepage list linking back to it. A news item about a guide should link to the canonical guide. Until then the homepage shows published Insights, with no empty news section or speculative links.
+
 ## Routes and rendering
 
 | URL | Responsibility |

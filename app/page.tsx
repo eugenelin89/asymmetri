@@ -56,6 +56,15 @@ export default function HomePage() {
         </div>
         <AdvantageStudy />
       </section>
+      <nav className={styles.shortcuts} aria-label="On this page">
+        <span className={styles.eyebrow}>On this page</span>
+        <a href="#services">Services</a>
+        <a href="#examples-title">Demos</a>
+        <a href="#experience">Experience</a>
+        <a href="#latest">Latest insights</a>
+        <a href="#engagement">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
       <section className={styles.handoff} aria-labelledby="inquiry-example">
         <div><p className={styles.eyebrow}>A missed follow-up</p>
           <h2 id="inquiry-example">Who’s replying <em>to this one?</em></h2>
@@ -130,7 +139,11 @@ export default function HomePage() {
       <section className={styles.split} aria-labelledby="latest">
         <div><p className={styles.eyebrow}>For business owners</p>
           <h2 id="latest">{published.length ? "Latest insights" : "Practical resources"}</h2>
-          <a className={styles.textLink} href={nav.insights.href}>Explore Insights →</a>
+          <nav className={styles.library} aria-label="Learning resources">
+            <a className={styles.textLink} href={nav.insights.href}>Browse all articles →</a>
+            <a className={styles.textLink} href={consulting.explore.resources.href}>Get checklists and worksheets →</a>
+            <a className={styles.textLink} href={consulting.explore.faq.href}>Read common questions →</a>
+          </nav>
         </div>
         <div>{published.length ? published.slice(0, 3).map(post =>
           <a key={post.slug} className={styles.sample} href={`/insights/${post.slug}`}>

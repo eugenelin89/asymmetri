@@ -15,7 +15,7 @@ export function Filter({ entries }: { entries: Listing[] }) {
       <h2>Browse articles</h2>
       <label>Category<select value={category} onChange={e => setCategory(e.target.value)}>
         <option value="">All categories</option>
-        {categories.map(name => <option key={name}>{name}</option>)}
+        {categories.filter(name => entries.some(entry => entry.category === name)).map(name => <option key={name}>{name}</option>)}
       </select></label>
     </div>
     <div aria-live="polite">

@@ -25,6 +25,7 @@ export default function Portfolio() {
       <h1>Practical experience <em>with AI.</em></h1>
       <p>My first internal case study is <a href={consulting.explore.projectOne.href}>Project One</a>. I’m testing how much work I can delegate in my own consultancy. The pilot is still in development.</p>
       <p>The projects below are my own products, demonstrations and experiments. The proposed business uses are untested. There are no client case studies here.</p>
+      <a className={s.textLink} href={consulting.projects.href}>Browse all projects and product support →</a>
     </div>
     <nav className={s.index} aria-label="Selected work">{consulting.work.map(item =>
       <a href={`#${item.id}`} key={item.id}>{item.title}</a>

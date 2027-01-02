@@ -335,6 +335,8 @@ p {
 .nav-domain summary span { color: var(--theme-primary); }
 .nav-domain[open] summary { color: var(--theme-primary); }
 .nav-domain__links {
+  max-height: 70dvh;
+  overflow-y: auto;
   position: absolute;
   right: 0;
   top: calc(100% + 0.75rem);

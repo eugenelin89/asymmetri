@@ -1,3 +1,6 @@
+import { Directory } from "./directory";
+import { published } from "@/content/insights";
+import resources from "@/content/resources.json";
 import type { Viewport } from "next";
 import { ConsultingHeader, ConsultingFooter } from "@/components/consulting-shell";
 import { consulting, pageDirectory } from "@/content/site";
@@ -15,12 +18,23 @@ export default function ProjectsPage() {
   return <div className={styles.page}>
     <ConsultingHeader current="projects" />
     <main id="main-content" tabIndex={-1} className={styles.directory}>
-      <div className={styles.directoryIntro}><p className={styles.eyebrow}>The directory</p><h1>Different ideas.<br/><em>Their own space.</em></h1><p>Products, experiments and useful resources. Each page stands on its own. Find what you came for below.</p></div>
-      <nav className={styles.directoryNav} aria-label="Directory sections">{pageDirectory.map((group, index) => <a key={group.title} href={`#collection-${index}`}>{group.title}</a>)}</nav>
-      {pageDirectory.map((group, index) => <section className={styles.directoryGroup} id={`collection-${index}`} key={group.title} aria-labelledby={`heading-${index}`}>
-        <div><h2 id={`heading-${index}`}>{group.title}</h2><p>{group.description}</p></div>
-        <div>{group.pages.map(page => <article key={page.href} className={styles.directoryEntry}><h3><a href={page.href}>{page.title}</a></h3>{page.description && <p>{page.description}</p>}{page.links.length > 0 && <nav aria-label={`${page.title} resources`}>{page.links.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}</nav>}</article>)}</div>
-      </section>)}
+      <div className={styles.directoryIntro}>
+        <p className={styles.eyebrow}>Directory</p>
+        <h1>Projects <em>&amp; support.</em></h1>
+        <p>Find an app, open a virtual world or look up a support page. You can also search our articles and guides.</p>
+      </div>
+      <Directory collections={pageDirectory.map(group => ({
+        ...group,
+        pages: group.pages.map(page => {
+          if (page.href === consulting.navigation.insights.href) {
+            return { ...page, links: published.map(post => ({ label: post.title, href: `/insights/${post.slug}` })) };
+          }
+          if (page.href === consulting.explore.resources.href) {
+            return { ...page, links: resources.map(guide => ({ label: guide.title, href: `/resources/${guide.slug}` })) };
+          }
+          return page;
+        }),
+      }))} />
     </main><ConsultingFooter />
   </div>;
 }
