@@ -1,5 +1,13 @@
 # DigitalOcean production deployment
 
+## January 2, 2027 navigation release
+
+The [navigation and directory release](prompts/240-design.md) went live from [8b85ec4](https://github.com/eugenelin89/asymmetri/commit/8b85ec46f07f16acfda0feae21d1d0f494bdfa47) with the [verified Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/53238292242). Both public domains passed 55 routes. Check the directory search, keyboard menus, product return links, Motion originals, guide downloads and Court Damage on each host. Run the [navigation browser checks](TESTING.md#consulting-homepage-and-directory-acceptance) for the grouped menus.
+
+The independently started December 27 workforce release is the immediate rollback. Its 54 loopback checks passed. Preserve the complete serving and rollback directories. The owner approved removing older redundant website backups during this release. Treat older archive paths and restoration claims below as historical. Consult the current private receipt before recovery. Pushed history preserves source. It excludes two campus recordings, the compiled Court Damage game and private operating data. This cleanup does not change retention for other services or authorize future deletions.
+
+## Earlier releases
+
 The [December 27 workforce release](prompts/239-design.md) went live from [1e5c3c7](https://github.com/eugenelin89/asymmetri/commit/1e5c3c7def91436a5a524d43fbe02e32d4d1146f) with the [verified Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/52079001286). Verify both homepage actions, the fictional backup check and the private task exercise alongside the protected Motion routes. Both hosts passed 49 routes. The founder update passed independent startup as the immediate rollback. Pre-Phase 2 and the linked pre-Jobs and pre-Mini-SAT copies now have verified on-host archives. Restore the linked pair together. Consult the private receipt and recheck capacity before staging another full release.
 
 The [December 27 founder update](prompts/238-design.md) went live from [a8b98eb](https://github.com/eugenelin89/asymmetri/commit/a8b98eb47d1ff67fc111808eedafea1450d143df) with the [verified Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/52061513218). Check that the homepage link opens `/tutorial#compare-frames` with the original comparison visible. Both hosts and the independently started December 26 predecessor passed all 48 route checks. The older pre-assessment and pre-Projects runtimes now have verified on-host archives. Consult the private receipt for restoration details. Recheck space before staging another full release.
