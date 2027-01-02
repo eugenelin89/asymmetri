@@ -61,3 +61,9 @@ Measure the lower edge of dynamic results against the following controls. Testin
 ## Follow-up ideas
 
 Use this check as the collection grows.
+
+## Release verification and cleanup
+
+The [Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/53255260324) passed and the correction went live at 05:47 UTC. Both public hosts passed all 45 layout cases. The three desktop, tablet and phone captures on the apex domain matched the local results. Each host passed 23 page and feed checks, protected Motion text and 24 originals, all 18 diagrams and the versioned game checks. The live match reached 0–5 and Rematch returned to 0–0. The previous release passed the independent startup and route checks. Service, peer, store and maintenance checks passed after cleanup.
+
+Server free bytes changed from 12,410,183,680 to 11,919,773,696 including staging. Removing the verified transfer recovered 5,795,840 bytes. Mac free bytes changed from 78582071296 to 78077161472. Removing temporary dependencies, build output, downloads and verification scratch recovered 1551286272 bytes during cleanup. Net disk changes include unrelated activity. Preserved the serving and rollback runtimes, previous recovery files, existing worktrees and private evidence. No pending release cleanup.
