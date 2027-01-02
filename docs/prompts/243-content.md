@@ -63,3 +63,9 @@ Check the first visible article on phones. A vertical topic list can consume the
 ## Follow-up ideas
 
 Keep the reading order when extending the series. Only distribute downloadable editions after review of their private references and draft markings.
+
+## Publication and cleanup
+
+[Linux build 53252809706](https://github.com/eugenelin89/asymmetri/actions/runs/53252809706) passed. Activated at 05:20 UTC. The independent candidate, serving process and both public domains passed 35 route, feed and download requests, all 18 figure checksums, 24 tutorial original comparisons and the game package checks. Both public origins passed Brave at all four widths. Intermittent connection and game loading timeouts cleared on retry. The live game finished 0–5 and Rematch reset to 0–0. The independently started predecessor passed 32 requests, the tutorial originals and game integrity checks. Peer services, stores, maintenance and the tested rollback remained intact.
+
+Free bytes on the server changed from 12,900,966,400 to 12,410,273,792 including the new runtime. Removing the verified inactive transfer recovered 5,881,856 bytes. Mac free bytes changed from 78,988,603,392 to 78,587,183,104. Removing temporary dependencies, builds, source downloads and test scratch recovered 2,063,880,192 bytes across cleanup windows. Other disk activity affected net space. Preserved existing worktrees, retained recovery files and release evidence. No pending cleanup from this publication.

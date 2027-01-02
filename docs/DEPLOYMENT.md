@@ -1,5 +1,9 @@
 # DigitalOcean production deployment
 
+## January 2, 2027 Knowledge Base publication
+
+The [three illustrated articles](prompts/243-content.md) went live from [219df1a](https://github.com/eugenelin89/asymmetri/commit/219df1aa9da8822594bd64764185128b6041ad87) using the [verified Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/53252809706). Both hosts passed search, filters, reading order, diagram, feed and sitemap checks. The simplified homepage release is the independently tested immediate rollback. See the private receipt for runtime identities and recovery.
+
 ## January 2, 2027 simplified homepage
 
 The [direct navigation release](prompts/242-design.md) went live from [4f8f331](https://github.com/eugenelin89/asymmetri/commit/4f8f33133c68e8aecfcbc448dbf0b4f55c362287) with the [verified Linux build](https://github.com/eugenelin89/asymmetri/actions/runs/53243137309). Verify consultation, Knowledge Base, dated articles, mobile menu and expandable demos. Both domains passed 55 routes. The earlier January 2 navigation release passed independent startup as the immediate rollback.
