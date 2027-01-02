@@ -2042,7 +2042,7 @@ export const consulting = {
   navigation: {
     services: { label: "Services", href: "/services" },
     work: { label: "Portfolio", href: "/portfolio" },
-    insights: { label: "Insights & articles", href: "/insights" },
+    insights: { label: "Knowledge Base", href: "/insights" },
     about: { label: "About", href: "/about" },
     contact: { label: "Contact", href: "/get-in-touch" },
     assessment: { label: "Free AI Assessment", href: "/assessment" },
@@ -2075,7 +2075,7 @@ export const consulting = {
   },
   explore: {
     projectOne: { label: "Project One", href: "/project-one" },
-    resources: { label: "Guides & downloads", href: "/resources" },
+    resources: { label: "Downloads", href: "/resources" },
     readiness: { label: "AI readiness check", href: "/readiness" },
     practice: { label: "How we use AI", href: "/how-we-use-ai" },
     faq: { label: "FAQ", href: "/faq" },
@@ -2133,7 +2133,6 @@ export const consulting = {
     ["Training and handover", "Practise real tasks together and leave staff with instructions they can follow."],
     ["Optional ongoing support", "Arrange maintenance and periodic reviews if your team would like help as the work changes."],
   ],
-  featured: ["motion", "systems", "briefing", "adaptive-planning"],
   work: [
     {
       id: "motion", title: motion.name, status: "Released product · Asymmetri Sports",
@@ -2395,33 +2394,31 @@ export const jobs = {
 
 const { navigation: main, explore } = consulting;
 
-export const menuGroups = {
-  work: { label: "Work", items: [main.work, explore.projectOne, explore.practice] },
-  learn: { label: "Learn", items: [main.insights, explore.resources, explore.readiness, explore.faq] },
-  company: { label: "Company", items: [main.about, jobs, main.contact] },
-} as const;
+export const consultingLinks = [
+  main.services, main.about, main.insights, explore.faq, explore.resources, projects,
+  { label: "Free consultation", href: main.contact.href },
+];
+
+const reading = [main.insights, explore.resources, explore.faq, explore.readiness];
+const work = [main.work, explore.projectOne, explore.practice];
 
 export const productNavigation: PrimaryNavItem[] = [
   ...site.navigation,
-  { label: "More", href: projects.href, children: [
-    projects, main.services, ...menuGroups.learn.items, main.about,
-  ] },
+  { label: "More", href: projects.href, children: [projects, main.services, ...reading, main.about] },
   main.contact,
 ];
 
-const projectLinks = [
-  { label: "All projects", href: projects.href },
-  { label: divisions.sports.name, href: divisions.sports.path },
-  { label: motion.name, href: motion.path },
-  { label: divisions.labs.name, href: divisions.labs.path },
-  { label: gisApps.name, href: gisApps.path },
-];
-
 export const footerGroups = [
-  { label: "Consulting", items: [main.services, main.assessment, ...menuGroups.work.items] },
-  menuGroups.learn,
-  { label: "Projects", items: projectLinks },
-  menuGroups.company,
+  { label: "Consulting", items: [main.services, main.assessment, ...work] },
+  { label: "Resources", items: reading },
+  { label: "Projects", items: [
+    { label: "All projects", href: projects.href },
+    { label: divisions.sports.name, href: divisions.sports.path },
+    { label: motion.name, href: motion.path },
+    { label: divisions.labs.name, href: divisions.labs.path },
+    { label: gisApps.name, href: gisApps.path },
+  ] },
+  { label: "Company", items: [main.about, jobs, main.contact] },
 ];
 
 export const pageDirectory = [
@@ -2454,7 +2451,7 @@ export const pageDirectory = [
     { title: jobs.label, href: jobs.href, description: jobs.title, links: [] },
   ] },
   { title: "Consulting resources", description: "Explore a workflow or plan a supervised trial.", pages: [
-    ...[main.services, main.assessment, ...menuGroups.work.items, ...menuGroups.learn.items, main.contact].map(item => ({
+    ...[main.services, main.assessment, ...work, ...reading, main.contact].map(item => ({
         title: item.label, href: item.href, description: "", links: [],
       })),
   ] },

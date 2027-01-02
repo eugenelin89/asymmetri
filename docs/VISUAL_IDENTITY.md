@@ -2,7 +2,7 @@
 
 ## Consulting homepage and directory (December 11, 2026)
 
-The [consulting pages](CONSULTING_WEBSITE.md), `/projects` and `/jobs` use an isolated editorial treatment: neutral paper `#f7f8f5`, forest green `#163d35`, vermilion `#ac3c27`, local system serif headlines and the existing Avenir sans-serif stack. A custom vector lever illustration explains asymmetric advantage without military imagery. Fine rules, generous space and simple links replace the old homepage division panels. Tokens live in `app/consulting.module.css` and do not recolor any product page. No external fonts or animation dependencies are introduced. The Graphite + Teal guidance below continues to govern the preserved subpages.
+The [consulting pages](CONSULTING_WEBSITE.md), `/projects` and `/jobs` use an isolated editorial treatment: neutral paper `#f7f8f5`, forest green `#163d35`, vermilion `#ac3c27`, local system serif headlines and the existing Avenir sans-serif stack. The consulting homepage uses a forest green opening section with light lettering and a warm accent. Its desktop lever illustration explains asymmetric advantage. On small screens the text and actions stand alone. Fine rules, generous space and simple links replace the old homepage division panels. Tokens live in `app/consulting.module.css` and do not recolor any product page. No external fonts or animation dependencies are introduced. The Graphite + Teal guidance below continues to govern the preserved subpages.
 
 ## Current authority: Graphite + Teal
 

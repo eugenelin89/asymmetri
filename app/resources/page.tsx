@@ -11,8 +11,7 @@ export const metadata = pageMetadata({
 export default function Resources() {
   return <ConsultingPage current="resources">
     <div className={s.intro}>
-      <p className={s.eyebrow}>Free resources</p>
-      <h1>Bring a question. <em>Leave with a plan.</em></h1>
+      <h1>Free <em>downloads</em></h1>
       <p>Read online or download a PDF to use with your team. No sign-up required. For a guided review, try the <a href="/readiness">AI readiness assessment</a>.</p>
     </div>
     {resources.map((item, i) => <section className={s.detail} key={item.slug}>

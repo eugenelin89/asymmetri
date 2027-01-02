@@ -2,7 +2,7 @@
 
 Asymmetri specializes in AI Workforce Consulting & Engineering for small businesses. [Project One](https://asymmetri.co/project-one) describes a proposed internal pilot. Visitors can [choose a task to delegate](https://asymmetri.co/assessment#design-your-team) before taking the free assessment. See the [consulting guide](docs/CONSULTING_WEBSITE.md) for the service catalogue, founder portfolio, publishing workflow and two private browser-based self-assessments. [Projects](https://asymmetri.co/projects) indexes the independent product pages, experiments and resources. Product pages retain their content, design, metadata and URLs.
 
-The [project directory](https://asymmetri.co/projects) searches public entries, including support links and published reading titles. **Work** covers the portfolio and internal examples. **Learn** collects articles, guides, the readiness check and FAQs. **Company** covers About, Jobs and contact.
+The [project directory](https://asymmetri.co/projects) searches public entries, including support links and published reading titles. The header links directly to Services, About, the [Knowledge Base](https://asymmetri.co/insights), FAQ, Downloads, Projects and a free consultation. Phones show the same links in a single menu.
 
 [Consulting homepage release and verification](docs/CONSULTING_HOMEPAGE_RELEASE_2026-12-11.md).
 

@@ -36,7 +36,7 @@ try {
       assert.equal(new URL(await page.locator("link[rel=canonical]").getAttribute("href")).href, "https://asymmetri.co" + path);
       assert.equal(await page.locator('meta[property="og:title"]').getAttribute("content"), await page.title());
       await fit();
-      assert.deepEqual(await page.locator("header nav a:visible, main button, main label, main a:not(p a)").evaluateAll(elements =>
+      assert.deepEqual(await page.locator("header nav a:visible, main button:visible, main label:visible, main a:not(p a):visible, main summary:visible").evaluateAll(elements =>
         elements.filter(el => el.getBoundingClientRect().height < 44).map(el => el.innerText)), []);
       await shot((path.slice(1) || "home") + "-" + width);
       await page.keyboard.press("Tab");
@@ -84,6 +84,10 @@ try {
     assert.equal(await page.locator(await link.getAttribute("href")).count(), 1);
   }
   await go("/");
+  await page.locator("#examples-title summary").click();
+  await page.getByRole("button", { name: /Next step/ }).click();
+  assert.equal(await page.locator("#examples-title ol button").nth(1).getAttribute("aria-current"), "step");
+  await page.locator("#problems summary").click();
   await page.getByRole("link", { name: /Design your AI team/ }).click();
   await page.waitForURL(baseURL + "/assessment#design-your-team");
   await page.waitForLoadState("networkidle");

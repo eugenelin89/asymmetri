@@ -34,27 +34,33 @@ try {
     await page.setViewportSize({ width, height: 900 });
     await visit("/");
     const nav = page.locator("header nav").first();
-    const learn = nav.locator("summary", { hasText: "Learn" });
-    await learn.focus();
-    await page.keyboard.press("Enter");
-    await page.keyboard.press("Tab");
-    assert.equal(await page.locator(":focus").getAttribute("href"), "/insights");
-    assert.ok(await page.locator(":focus").evaluate(el => getComputedStyle(el).outlineStyle !== "none"));
-    await page.keyboard.press("Escape");
-    assert.ok(await learn.evaluate(el => el === document.activeElement));
-    assert.equal(await nav.locator("details[open]").count(), 0);
-    for (const summary of await nav.locator("summary").all()) {
-      await summary.click();
-      assert.equal(await nav.locator("details[open]").count(), 1);
-      assert.ok(await nav.locator("details[open] a:visible").evaluateAll(items =>
-        items.length > 0 && items.every(el => {
-          const box = el.getBoundingClientRect();
-          return box.left >= 0 && box.right <= innerWidth && box.height >= 44;
-        })));
+    const menu = nav.locator("summary");
+    assert.equal(await page.locator("main > section").count(), 6);
+    assert.ok(await page.locator("main time").count() <= 3);
+    assert.equal(await page.locator("main section:first-of-type a").first().getAttribute("href"), "/get-in-touch");
+    if (width <= 1050) {
+      await menu.focus();
+      await page.keyboard.press("Enter");
+      await page.keyboard.press("Tab");
+      assert.equal(await page.locator(":focus").getAttribute("href"), "/services");
+      assert.ok(await page.locator(":focus").evaluate(el => getComputedStyle(el).outlineStyle !== "none"));
+      await page.keyboard.press("Escape");
+      assert.ok(await menu.evaluate(el => el === document.activeElement));
+      assert.equal(await nav.locator("details[open]").count(), 0);
+      await menu.click();
+      await page.locator("main").click({ position: { x: 8, y: 500 } });
+      assert.equal(await nav.locator("details[open]").count(), 0);
+      await menu.click();
+    } else {
+      assert.equal(await menu.isVisible(), false);
     }
-    await page.locator("h1").click();
-    assert.equal(await nav.locator("details[open]").count(), 0);
-    await nav.locator('a[href="/projects"]').click();
+    assert.deepEqual(await nav.locator("a:visible").evaluateAll(items => items.map(item => item.pathname)),
+      ["/services", "/about", "/insights", "/faq", "/resources", "/projects", "/get-in-touch"]);
+    assert.ok(await nav.locator("a:visible").evaluateAll(items => items.every(el => {
+      const box = el.getBoundingClientRect();
+      return box.left >= 0 && box.right <= innerWidth && box.height >= 44;
+    })));
+    await nav.locator('a[href="/projects"]:visible').click();
     await page.waitForURL("**/projects");
     const search = page.getByRole("searchbox");
     await search.fill("motion support");

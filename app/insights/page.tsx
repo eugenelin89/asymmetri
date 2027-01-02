@@ -7,7 +7,7 @@ import { Filter } from "./filter";
 import s from "../consulting.module.css";
 
 const meta = pageMetadata({
-  title: "Insights on AI and automation for small businesses | Asymmetri",
+  title: "Knowledge Base for small businesses | Asymmetri",
   description: "Practical writing on choosing, building and maintaining small-business technology from Metro Vancouver consultant Eugene Lin.",
 }, "/insights", "/images/consulting-social.png");
 
@@ -24,12 +24,11 @@ export default function Insights() {
   }));
   return <ConsultingPage current="insights">
     <div className={s.intro}>
-      <p className={s.eyebrow}>Insights</p>
-      <h1>Notes from <em>the work.</em></h1>
+      <h1>Knowledge <em>Base</em></h1>
       <p>How to choose a tool, test it on a difficult case and keep it useful after launch.</p>
       <div className={s.actions}>
         <a className={s.textLink} href="/rss.xml">RSS feed ↗</a>
-        <Link prefetch={false} className={s.textLink} href="/resources">Resources →</Link>
+        <Link prefetch={false} className={s.textLink} href="/resources">Downloads →</Link>
         <a className={s.textLink} href="/faq">Common questions →</a>
       </div>
     </div>

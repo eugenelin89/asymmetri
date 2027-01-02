@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { Navigation } from "./site-navigation";
-import { consulting, jobs, site, menuGroups, footerGroups, type NavItem } from "@/content/site";
+import { consulting, jobs, site, consultingLinks, footerGroups } from "@/content/site";
 import styles from "@/app/consulting.module.css";
 
 const nav = consulting.navigation;
@@ -10,14 +10,10 @@ type Current = keyof typeof destinations;
 
 export function ConsultingHeader({ current }: { current?: Current }) {
   const path = current && destinations[current].href;
-  const link = (item: NavItem, className?: string) =>
-    <a key={item.href} href={item.href} className={className}
-      aria-current={path === item.href ? "page" : undefined}>{item.label}</a>;
-  const menu = (group: typeof menuGroups[keyof typeof menuGroups]) =>
-    <details name="main-menu">
-      <summary>{group.label}</summary>
-      <div>{group.items.map(item => link(item, item === nav.contact ? styles.contactLink : undefined))}</div>
-    </details>;
+  const links = consultingLinks.map(item =>
+    <a key={item.href} href={item.href} className={item.href === nav.contact.href ? styles.navContact : undefined}
+      aria-current={path === item.href ? "page" : undefined}>{item.label}</a>
+  );
   return <header className={styles.header}>
     <a className={styles.skip} href="#main-content">Skip to content</a>
     <Link prefetch={false} className={styles.wordmark} href="/" aria-label="Asymmetri home">
@@ -25,13 +21,11 @@ export function ConsultingHeader({ current }: { current?: Current }) {
       asymmetri<span>.co</span>
     </Link>
     <Navigation className={styles.navigation}>
-      {link(nav.services)}
-      {menu(menuGroups.work)}
-      {menu(menuGroups.learn)}
-      {link(consulting.projects)}
-      {menu(menuGroups.company)}
-      {link(nav.contact, styles.contactLink)}
-      {link(nav.assessment, styles.navContact)}
+      <div className={styles.desktopLinks}>{links}</div>
+      <details className={styles.mobileMenu}>
+        <summary>Menu <span aria-hidden="true" /></summary>
+        <div>{links}</div>
+      </details>
     </Navigation>
   </header>;
 }

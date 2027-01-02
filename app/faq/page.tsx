@@ -15,7 +15,7 @@ export default function FAQ() {
     <div className={s.intro}>
       <p className={s.eyebrow}>Frequently asked questions</p>
       <h1>Before you <em>commit.</em></h1>
-      <p>Compare <a href="/services">services</a>, check your assumptions with the <Link prefetch={false} href="/resources/roi">ROI worksheet</Link> or explore <Link href="/insights">Insights</Link>.</p>
+      <p>Compare <a href="/services">services</a>, check your assumptions with the <Link prefetch={false} href="/resources/roi">ROI worksheet</Link> or browse the <Link href="/insights">Knowledge Base</Link>.</p>
     </div>
     <nav className={s.index} aria-label="Question topics">
       {questions.map(([group], index) => <a key={group} href={`#topic-${index + 1}`}>{group} ↓</a>)}

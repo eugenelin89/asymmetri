@@ -2,7 +2,7 @@
 
 ## Consulting and Projects
 
-Edit `menuGroups`, `footerGroups` and `productNavigation` in `content/site.ts` for shared navigation. Keep Projects for finding products or support and Work for the portfolio and demonstrations. Use the existing Learn group for reference material. See [navigation and future publishing](CONSULTING_WEBSITE.md#navigation-and-future-publishing) before adding dated announcements.
+Edit `consultingLinks`, `footerGroups` and `productNavigation` in `content/site.ts` for shared navigation. Use the same direct destinations on desktop and in the mobile menu. Keep the Knowledge Base for published articles and Downloads for printable materials. See [navigation and future publishing](CONSULTING_WEBSITE.md#navigation-and-future-publishing) before adding dated announcements.
 
 Follow the [consulting guide](CONSULTING_WEBSITE.md). Edit `capabilities`, `consulting` and `pageDirectory` in `content/site.ts` for services, portfolio, navigation, contact and directory. Edit the examples in `content/workflows.ts` and questions in `content/assessment.ts`. The homepage serves small and midsize businesses; examples are possibilities, not client results. Do not invent client names, results or testimonials. Use `consulting.projects` for the shared Projects label, URL and description. The directory at `/projects` makes standalone products, resources and experiments findable, including pages previously omitted from navigation. Existing noindex policies, product copy and all destination routes remain unchanged. Add future public pages to the appropriate directory group. Dynamic Trade records remain accessible through the archive.
 

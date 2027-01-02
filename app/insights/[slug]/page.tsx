@@ -46,7 +46,7 @@ export default async function ArticlePage({ params }: Props) {
     {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />}
     <article className={a.story}>
       <header className={s.intro}>
-        <a className={s.textLink} href={consulting.navigation.insights.href}>← All insights</a>
+        <a className={s.textLink} href={consulting.navigation.insights.href}>← Knowledge Base</a>
         <p className={s.eyebrow}>{item.status === "draft" ? "Local draft · Awaiting approval" : item.published} / {item.category}</p>
         <h1>{item.title}</h1>
         <p>{item.description}</p>
