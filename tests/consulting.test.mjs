@@ -69,10 +69,16 @@ test("the published Asymmetri One series includes readable examples and public d
   const posts = publishedOnly(asymmetriOne);
   assert.deepEqual(posts.map(post => post.seriesLabel), ["Start here", "Part 1", "Part 2"]);
   assert.match(articleText(posts[1]), /Dispatch hasn’t confirmed/);
-  assert.match(articleText(posts[0]), /Did it help me/);
+  assert.match(articleText(posts[0]), /08 · My time/);
+  assert.match(articleText(posts[1]), /24\.325 seconds/);
+  assert.match(articleText(posts[2]), /2016 iMac/);
   const diagrams = new Set();
   for (const post of posts) {
     assert.doesNotMatch(JSON.stringify(post), /\.md\b|\.\.\/|<details>|· Draft/);
+    assert.doesNotMatch(articleText(post), /\/insights\/|\]\(/);
+    for (const [, slug] of JSON.stringify(post).matchAll(/\]\(\/insights\/([a-z0-9-]+)\)/g)) {
+      assert.ok(post.related.includes(slug), slug);
+    }
     assert.ok(post.related.every(slug => posts.some(other => other.slug === slug)));
     for (const block of post.sections.flatMap(section => section.paragraphs)) {
       if (typeof block === "string" || !block.image) continue;

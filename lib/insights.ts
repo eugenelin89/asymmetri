@@ -47,6 +47,9 @@ export function publishedOnly(items: Article[]) {
     .sort((a, b) => b.published.localeCompare(a.published));
 }
 
+// Restrict manuscript links to local article slugs.
+export const articleLink = /\[([^\]\n]+)\]\((\/insights\/[a-z0-9-]+)\)/g;
+
 export function articleText(article: Article) {
   return article.sections.flatMap(({ heading, paragraphs }) => [
     heading, ...paragraphs.map(block => {
@@ -56,7 +59,7 @@ export function articleText(article: Article) {
       if ("image" in block) return block.alt;
       return [...block.headers, ...block.rows.flat()].join(" ");
     }),
-  ]).join(" ").replace(/[*`]/g, "").trim();
+  ]).join(" ").replace(articleLink, "$1").replace(/[*`]/g, "").trim();
 }
 
 export function readingTime(article: Article) {

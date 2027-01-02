@@ -8,6 +8,7 @@
 .body section { margin-bottom: 46px; scroll-margin-top: 22px; }
 .body h2 { font-size: clamp(2rem, 3.2vw, 3rem); margin-bottom: 18px; }
 .body p { font: 1.24rem/1.7 var(--serif); margin-bottom: 1.1em; }
+.body p a { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
 .body nav a, .body > div > a { display: block; min-height: 44px; padding-block: 10px; text-decoration: underline; }
 @media (max-width: 760px) {
   .body, .story ol { display: block; }

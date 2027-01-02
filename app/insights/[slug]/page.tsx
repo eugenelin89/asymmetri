@@ -4,15 +4,26 @@ import { notFound } from "next/navigation";
 import { ConsultingPage, ContactActions } from "@/components/consulting-shell";
 import { published, reviewArticles } from "@/content/insights";
 import { capabilities, consulting, site } from "@/content/site";
-import { readingTime, type ArticleBlock } from "@/lib/insights";
+import { articleLink, readingTime, type ArticleBlock } from "@/lib/insights";
 import { pageMetadata } from "@/lib/metadata";
 import s from "../../consulting.module.css";
 import a from "./article.module.css";
 
-function inline(text: string) {
+function emphasis(text: string) {
   return text.split(/(\*\*.+?\*\*|`[^`]+`)/g).map((part, i) =>
     part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> :
     part.startsWith("`") ? <code key={i}>{part.slice(1, -1)}</code> : part);
+}
+
+function inline(text: string) {
+  const parts = [];
+  let start = 0;
+  for (const match of text.matchAll(articleLink)) {
+    const [markup, label, href] = match;
+    parts.push(emphasis(text.slice(start, match.index)), <a key={match.index} href={href}>{label}</a>);
+    start = match.index + markup.length;
+  }
+  return [...parts, emphasis(text.slice(start))];
 }
 
 function Block({ block }: { block: ArticleBlock }) {
