@@ -86,7 +86,7 @@
 .page .textLink, .email, .index a, .address, .inner p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .textLink { margin-top: 16px; }
 .actions > *, .copy .textLink { margin-top: 0; }
-.textLink:hover, .serviceList a:hover h3, .index a:hover, .sample:hover :is(h2,h3), .email:hover { color: var(--accent); }
+.textLink:hover, .serviceList a:hover h3, .index a:hover, .sample:hover h3, .articleRow:hover h2, .email:hover { color: var(--accent); }
 .updates, .services, .faq, .contact {
   padding: clamp(44px, 5vw, 76px) max(5%, calc((100% - 1152px)/2));
   text-align: center;
@@ -117,6 +117,20 @@
 .split { padding-block: clamp(44px, 5vw, 76px); }
 .split .actions { margin: 8px 0 22px; }
 .split div > p:not(.eyebrow), .demo p, .detail p, .detail dd, .intro p:not(.eyebrow) { color: var(--muted); }
+.articleList { border-top: 1px solid var(--green); padding-top: 24px; }
+.articleList p:not(.eyebrow) { color: var(--muted); }
+.articleList [role="status"] { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.articleRow {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 12px 4%;
+  padding-block: clamp(24px, 3vw, 40px); border-bottom: 1px solid var(--rule);
+}
+.articleRow h2 { font-size: clamp(1.6rem, 2.4vw, 2.25rem); line-height: 1.15; margin-bottom: 10px; }
+.articleRow h2 span { color: var(--accent); }
+.articleRow p { max-width: 68ch; }
+.articleRow .eyebrow + p { margin-top: 4px; font-size: .94rem; }
+@media (max-width: 760px) {
+  .articleRow { grid-template-columns: minmax(0, 1fr); }
+}
 .sample { display: block; padding: 24px 0; border-bottom: 1px solid var(--rule); }
 .sectors { display: flex; flex-wrap: wrap; gap: 6px; margin: 32px 0 0; }
 .sectors button { padding: 10px 20px; min-height: 48px; border: 1px solid #778c81; }

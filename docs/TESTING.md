@@ -1023,3 +1023,5 @@ On `/court-damage/play`, check desktop and phone-width views, keyboard focus, re
 ### Knowledge Base series
 
 Run `node --experimental-strip-types --test tests/consulting.test.mjs`. On the published index choose Asymmetri One and verify the three entries appear in reading order. Search for “dispatch” and check the morning brief. Try an absent term and clear both filters. Check full-size diagrams, prompt wrapping, scorecard columns, table headings, keyboard contents links, canonicals, feed, homepage and sitemap on mobile and desktop.
+
+Run `node tests/insights-layout-browser.mjs` with the same Playwright environment and `REVIEW_URL` as the navigation checks. At nine widths, verify that the article list contains its last result and clears the links and contact actions below it. Repeat with the full catalogue, a single search result, no matches, the series filter and a reset.

@@ -6,7 +6,7 @@ Asymmetri specializes in AI Workforce Consulting & Engineering for small busines
 
 The desktop header links directly to the primary pages. Small screens use one Menu disclosure. The homepage leads with a consultation and the Knowledge Base, followed by the three latest published articles, services, founder, common questions and contact. The examples, recurring tasks and engagement steps expand within Services. The founder section links to Project One, the portfolio and Motion. Preserve all section IDs and the directory fragments. Sports and Labs keep their product menus.
 
-The Knowledge Base uses the existing article catalogue at `/insights`. Downloads uses `/resources`. Dated news (即時動態) remains separate from this material. Until announcements are approved, the homepage dates refer to published articles only.
+The Knowledge Base uses the existing article catalogue at `/insights`. Keep results in document order with one row per article. The metadata stacks above the headline on phones. Resource and contact links follow the entire list. Downloads uses `/resources`. Dated news (即時動態) remains separate from this material. Until announcements are approved, the homepage dates refer to published articles only.
 
 ## Routes and rendering
 

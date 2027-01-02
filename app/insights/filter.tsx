@@ -18,7 +18,7 @@ export function Filter({ entries }: { entries: Listing[] }) {
     terms.every(term => item.searchText.includes(term)));
   const topics = categories.filter(name => entries.some(entry => entry.category === name));
 
-  return <section className={s.detail} aria-label="Browse articles">
+  return <section className={s.articleList} aria-label="Browse articles">
     <div className={s.inquiry}>
       <input type="search" aria-label="Search articles" placeholder="Search articles and tags"
         value={query} onChange={event => setQuery(event.target.value)} />
@@ -28,9 +28,15 @@ export function Filter({ entries }: { entries: Listing[] }) {
       </div>
     </div>
     <p role="status">{matches.length} {matches.length === 1 ? "article" : "articles"}</p>
-    {matches.map(item => <a className={s.sample} key={item.slug} href={`/insights/${item.slug}`}>
-      <p className={s.eyebrow}>{item.category} · {item.label}</p>
-      <h2>{item.title} →</h2><p>{item.description}</p>
+    {matches.map(item => <a className={s.articleRow} key={item.slug} href={`/insights/${item.slug}`}>
+      <div>
+        <p className={s.eyebrow}>{item.category}</p>
+        <p>{item.label}</p>
+      </div>
+      <div>
+        <h2>{item.title} <span aria-hidden="true">→</span></h2>
+        <p>{item.description}</p>
+      </div>
     </a>)}
     {!matches.length && (entries.length ?
       <button className={s.button} onClick={() => { setQuery(""); setCategory(""); }}>Clear search and filters</button> :
